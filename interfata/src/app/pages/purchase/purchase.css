@@ -1,0 +1,106 @@
+/* 2.8.0 · Costul de achiziție al produselor cumpărate */
+.zone-divider-purchase{color:#6b4f8f}
+.zone-divider-purchase:after{background:#e2d9ee}
+.expense-zone-purchase{border-left:3px solid #9b7fc4}
+.purchase-status{display:inline-flex;align-items:center;font-size:11px;font-weight:600;line-height:1.3;padding:2px 8px;border-radius:10px;white-space:nowrap;background:#f1f1f2;color:#5b5e62}
+.purchase-status.small{font-size:10px;padding:1px 6px}
+.purchase-status.ok{background:#e3f4e8;color:#1f6b3a}
+.purchase-status.warn{background:#fbf1de;color:#8a5a14}
+.purchase-status.info{background:#eff1f3;color:#2f5b98}
+.purchase-status.bad{background:#fbe9e6;color:#9b2f1f}
+.purchase-summary{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 12px;align-items:center;border:1px solid #e7e8ea;border-radius:10px;padding:8px 12px;background:#fafbfd}
+.purchase-summary-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.purchase-summary-main b{font-size:14px;font-weight:650;color:#2b2e31}
+.purchase-summary-main small{font-size:11.5px;color:#74777c;overflow-wrap:anywhere}
+.purchase-pending-line{color:#8a5a14!important}
+.purchase-banner{display:flex;gap:12px;align-items:center;justify-content:space-between;border:1px solid #ecd9b3;background:#fdf8ee;border-radius:10px;padding:8px 12px;margin:8px 0}
+.purchase-banner b{display:block;font-size:13px;color:#6d4810}
+.purchase-banner small{font-size:11.5px;color:#7b6440}
+.purchase-index-table td{vertical-align:top}
+.purchase-index-add{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.purchase-index-add input{max-width:260px}
+@media (max-width:900px){.purchase-summary{grid-template-columns:1fr}}
+
+/* Pagina „Costuri de achiziție” */
+.purchase-page{display:flex;flex-direction:column;gap:12px}
+.purchase-kpis{display:flex;flex-wrap:wrap;gap:6px}
+.purchase-kpis button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;border:1px solid #e7e8ea;background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer;min-width:120px;text-align:left}
+.purchase-kpis button b{font-size:18px;font-weight:700;color:#2b2e31;line-height:1.1}
+.purchase-kpis button span{font-size:11px;color:#74777c}
+.purchase-kpis button[aria-pressed="true"]{border-color:#6f93c8;background:#f6f7f8}
+.purchase-kpis button.warn b{color:#8a5a14}
+.purchase-kpis button.bad b{color:#9b2f1f}
+.purchase-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid #f0f0f1}
+.purchase-tools input{max-width:280px}
+.purchase-table{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}
+.purchase-table th{font-size:10.5px;font-weight:600;color:#74777c;text-align:left;padding:4px 8px;border-bottom:1px solid #e7e8ea}
+.purchase-table td{padding:5px 8px;border-bottom:1px solid #f2f2f3;vertical-align:top;overflow-wrap:anywhere}
+.purchase-table td b{font-weight:600;color:#36393d}
+.purchase-table td small{display:block;color:#84878a;font-size:10.5px;line-height:1.35}
+.purchase-table .num{text-align:right}
+.purchase-table tr.clickable{cursor:pointer}
+.purchase-table tr.clickable:hover td{background:#f9f9fa}
+.purchase-table tr.focus td{background:#fff8e6}
+.purchase-table .check{width:28px}
+.purchase-preview{border:1px solid #ecd9b3;border-radius:12px;background:#fffdf8;overflow:hidden}
+.purchase-preview-head{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid #f1e6cf;background:#fdf8ee}
+.purchase-preview-head h3{margin:0;font-size:14px;font-weight:650;color:#5f3f0d}
+.purchase-preview-head small{display:block;font-size:11.5px;color:#7b6440}
+.purchase-preview-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.purchase-up{color:#9b2f1f}
+.purchase-down{color:#1f6b3a}
+.purchase-rules{width:100%;border-collapse:collapse;font-size:12px}
+.purchase-rules th{font-size:10.5px;font-weight:600;color:#74777c;text-align:left;padding:4px 8px;border-bottom:1px solid #e7e8ea}
+.purchase-rules td{padding:4px 8px;border-bottom:1px solid #f2f2f3;vertical-align:middle}
+.purchase-rules td:first-child{font-weight:600;color:#36393d}
+.purchase-rules .number-with-unit{max-width:120px}
+.purchase-rules input[type="text"]{min-width:0}
+.purchase-empty{padding:14px 12px;margin:0;font-size:12.5px}
+
+/* Dialogul produsului */
+.purchase-dialog{max-width:1200px!important;width:calc(100% - 32px)!important}
+.purchase-dialog-body{display:flex;flex-direction:column;gap:10px}
+.purchase-offers{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.purchase-offers button.offer-chip{display:flex;flex-direction:column;align-items:flex-start;border:1px solid #e7e8ea;background:#fff;border-radius:8px;padding:4px 10px;cursor:pointer;font-size:12px}
+.purchase-offers button.offer-chip[aria-pressed="true"]{border-color:#6f93c8;background:#f6f7f8}
+.purchase-offers button.offer-chip small{font-size:10.5px;color:#74777c}
+.purchase-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 10px}
+.purchase-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px}
+.purchase-box{border:1px solid #e7e8ea;border-radius:10px;padding:8px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.purchase-box h4{margin:0;font-size:12.5px;font-weight:650;color:#36393d}
+.purchase-box .help-text{margin:0}
+.purchase-from{font-size:10.5px;color:#84878a}
+.purchase-result{border:1px solid #dde1e5;background:#f9fafb;border-radius:10px;padding:8px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:start}
+.purchase-result dl{margin:0;display:grid;grid-template-columns:150px minmax(0,1fr);gap:3px 10px;font-size:12.5px}
+.purchase-result dt{color:#74777c}
+.purchase-result dd{margin:0;font-weight:600;color:#2b2e31;overflow-wrap:anywhere}
+.purchase-result dd small{font-weight:400;color:#74777c}
+.purchase-formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px;font-weight:400!important;color:#484b4f!important}
+.purchase-actions{display:flex;flex-direction:column;gap:6px;align-items:stretch;min-width:210px}
+.purchase-manual{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;border:1px dashed #d3d6d9;border-radius:8px;padding:8px}
+.purchase-manual .field{min-width:160px}
+.purchase-history{width:100%;border-collapse:collapse;font-size:11.5px;table-layout:fixed}
+.purchase-history th{font-size:10.5px;font-weight:600;color:#74777c;text-align:left;padding:3px 6px;border-bottom:1px solid #e7e8ea}
+.purchase-history td{padding:4px 6px;border-bottom:1px solid #f2f2f3;vertical-align:top;overflow-wrap:anywhere}
+.purchase-history td small{display:block;color:#84878a;font-size:10.5px}
+.purchase-history .num{text-align:right}
+.purchase-history-wrap{max-height:260px;overflow-y:auto;overflow-x:hidden;border:1px solid #f0f0f1;border-radius:8px}
+@media (max-width:980px){.purchase-cols{grid-template-columns:1fr}.purchase-result{grid-template-columns:1fr}}
+.purchase-filter{width:220px;max-width:100%}
+.purchase-page .panel-title p{margin:0}
+.purchase-preview-list{scroll-margin-top:72px;display:flex;flex-direction:column;gap:10px}
+.purchase-preview-list:empty{display:none}
+.purchase-card{padding:10px 14px;margin-bottom:12px}
+.purchase-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.purchase-card-head h2{font-size:15px;margin:0}
+.purchase-card-head p{margin:0;font-size:12px}
+.purchase-list{scroll-margin-top:72px}
+.purchase-dialog-body .rec-header{box-shadow:none}
+.rec-related .purchase-offers{flex-direction:column;align-items:stretch;gap:6px}
+.rec-related .purchase-offers button.offer-chip{width:100%;padding:7px 10px;border-radius:8px}
+.rec-related .purchase-offers button.offer-chip b{font-size:12.5px;font-weight:650}
+.purchase-dialog .purchase-result{display:block;border:0;background:none;padding:0}
+.purchase-dialog .purchase-result dl{grid-template-columns:130px minmax(0,1fr)}
+.purchase-tl-values{display:block;font-size:12.5px}
+.purchase-history-card .rec-related-body{max-height:520px;overflow-y:auto}
+@media (max-width:767px){.purchase-dialog .purchase-result dl{grid-template-columns:minmax(0,1fr)}.purchase-dialog .purchase-result dt{margin-top:6px}}

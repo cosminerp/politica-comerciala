@@ -1,0 +1,39 @@
+/* Densitate (cerința administratorului): câmpuri mai joase, spații mai mici, tabele fără derulare laterală. */
+
+/* Câmpuri de introducere */
+[data-slot=input]{height:28px;padding-top:2px;padding-bottom:2px}
+[data-slot=select-trigger]{height:28px!important;min-height:28px!important;padding-top:2px!important;padding-bottom:2px!important}
+.number-with-unit input{height:26px!important;padding-top:1px;padding-bottom:1px}
+.number-with-unit{min-height:0}
+.native-choice{height:28px;padding-top:1px;padding-bottom:1px}
+.field{gap:3px;margin-bottom:6px}
+.field>span{min-height:0!important;line-height:1.3}
+.form-grid{gap:6px 12px}
+.form-section{padding-top:8px;padding-bottom:8px}
+.expense-grid{gap:8px}
+.expense-card{padding:8px 10px}
+.expense-card .check-label{margin-top:2px;font-size:11.5px}
+
+/* Tabelele de costuri din Produse: încap pe ecran, fără derulare stânga–dreapta */
+.factory-table{min-width:0!important;font-size:11.5px}
+.factory-table [data-slot=table-head]{padding:4px 5px!important;height:auto!important;font-size:10px!important;line-height:1.2!important;letter-spacing:0!important;vertical-align:bottom}
+.factory-table [data-slot=table-cell]{padding:3px 5px!important}
+.factory-table .factory-number{min-width:0!important;max-width:none!important;font-size:11.5px}
+.factory-table [data-slot=table-head].factory-number{font-size:10px!important}
+.factory-table .factory-total{min-width:0!important}
+.factory-table .factory-product-col{width:150px!important;min-width:140px!important;max-width:170px!important}
+.factory-table .factory-machine-col{width:136px!important;min-width:128px!important}
+.factory-table .factory-pack-col{white-space:nowrap}
+.factory-table .factory-money b{font-weight:600}
+.factory-table .native-choice{height:26px;font-size:11px}
+.factory-table .factory-machine-note,.factory-table .factory-machine-specs{font-size:10px;line-height:1.3}
+.factory-section-heading{padding-top:6px!important;padding-bottom:6px!important}
+.factory-table [data-slot=table-head]{text-transform:none!important}
+.factory-table .factory-review-head,.factory-table .factory-review-cell{min-width:0!important;width:56px!important}
+.factory-table .factory-total,.factory-table .factory-total-head{min-width:0!important;width:76px}
+.factory-table .factory-pack-col,.factory-table th:nth-child(4){min-width:0!important;width:84px}
+.factory-table .factory-pack-col{white-space:normal}
+.factory-table .factory-total,.factory-table .factory-total-head{width:76px!important;min-width:0!important;right:56px!important}
+.factory-table .factory-review-cell,.factory-table .factory-review-head{width:56px!important;min-width:0!important;padding:4px 5px!important}
+.factory-table .factory-review-cell .check-label{font-size:11px;gap:4px}
+.factory-table .factory-na{color:#abadb0}

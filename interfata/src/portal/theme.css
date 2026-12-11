@@ -1,0 +1,230 @@
+/* 2.13.0 · Portalurile (clienți, furnizori) în aceeași temă ca platforma: alb și gri neutru, roșul ELECTRIC din logo
+   pentru acțiunea principală și elementul activ, același font, titluri compacte, fără benzi închise la culoare. */
+:root {
+  --ink: #1b1f24;
+  --ink-2: #2a313a;
+  --ink-3: #3b4450;
+  --muted: #5b6571;
+  --line: #e0e4e9;
+  --line-2: #eceff2;
+  --paper: #f4f5f7;
+  --accent: #e02a00;
+  --accent-2: #bd2300;
+  --gold: #b52200;
+  --gold-bg: #fdf0ec;
+  --r: 12px;
+  --r-sm: 8px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --serif: var(--sans);
+}
+:focus-visible {
+  outline-color: #1b6ac9;
+}
+.p-eyebrow.light {
+  color: var(--accent);
+}
+.p-chip.gold {
+  background: #fbf1de;
+  color: #7a4e10;
+}
+
+/* Antetul: alb, meniul pe file cu fila activă subliniată cu roșu (ca în platformă). */
+.p-header {
+  background: #fff;
+  backdrop-filter: none;
+}
+.p-header-in {
+  height: 60px;
+}
+.p-brand-tag {
+  color: var(--muted);
+}
+.p-nav a {
+  border-radius: 0;
+  padding: 0 14px;
+  height: 60px;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.p-nav a:hover {
+  background: #f7f8fa;
+}
+.p-nav a[aria-current='page'] {
+  background: none;
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+.p-avatar {
+  background: #fdf0ec;
+  color: #bd2300;
+  border-radius: 50%;
+  font-family: var(--sans);
+}
+.p-tabbar a[aria-current='page'] {
+  color: var(--accent-2);
+  background: #fdf0ec;
+}
+.p-pills button[aria-selected='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+/* Bun venit: bandă albă, compactă (fără fundal închis), indicatorii dedesubt. */
+.p-hero {
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+.p-hero-in {
+  padding: 24px 24px 22px;
+}
+.p-hero h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 4px 0 6px;
+}
+.p-hero p {
+  color: var(--muted);
+  font-size: 15px;
+}
+.p-btn.ghost-light {
+  background: #fff;
+  border-color: var(--line);
+  color: var(--ink);
+}
+.p-btn.ghost-light:hover {
+  background: #f7f8fa;
+}
+.p-btn.primary {
+  box-shadow: none;
+}
+.p-btn {
+  border-radius: 8px;
+}
+.p-btn:hover {
+  border-color: #cbd2da;
+  background: #f7f8fa;
+}
+.p-stats {
+  margin-top: 0;
+}
+.p-stat b {
+  font-size: 24px;
+  font-weight: 700;
+}
+.p-stat svg {
+  color: var(--accent);
+}
+
+/* Titlurile paginilor: compacte. */
+.p-wrap {
+  padding-top: 20px;
+}
+.p-pagehead {
+  margin-bottom: 16px;
+}
+.p-pagehead h1 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 2px 0 4px;
+}
+.p-section-head h2,
+.p-card h2,
+.p-empty h3 {
+  font-size: 19px;
+  font-weight: 700;
+}
+.p-product h3 {
+  font-size: 17px;
+  font-weight: 700;
+}
+.p-price.big b,
+.p-totals .total dd,
+.p-line-total {
+  font-weight: 700;
+}
+.p-modal h2,
+.p-success h1,
+.p-onboard-card h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+.p-skeleton-list span,
+.p-shimmer {
+  background: linear-gradient(90deg, #eceff2, #f7f8fa, #eceff2);
+  background-size: 200% 100%;
+}
+.p-company-id {
+  border-color: #f3d3c9;
+}
+.p-delivery button[aria-checked='true'] {
+  background: #fff;
+}
+
+/* Autentificarea: aceeași pagină luminoasă ca platforma, logo-ul pe fundal deschis. */
+.p-auth-brand {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border-right: 1px solid var(--line);
+  box-shadow: inset 0 4px 0 var(--accent);
+}
+.p-auth-brand::after {
+  display: none;
+}
+.p-auth-logo {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+.p-auth-copy h1 {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.p-auth-copy li {
+  color: var(--muted);
+}
+.p-auth-copy li b {
+  color: var(--ink);
+}
+.p-auth-copy li svg {
+  color: var(--accent);
+}
+.p-auth-foot {
+  color: var(--muted);
+}
+.p-auth-card h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+@media (max-width: 900px) {
+  .p-auth-copy h1 {
+    font-size: 26px;
+  }
+  .p-auth-brand {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+}
+@media (max-width: 560px) {
+  .p-hero-in {
+    padding: 18px 16px 16px;
+  }
+  .p-hero h1 {
+    font-size: 24px;
+  }
+  .p-pagehead h1 {
+    font-size: 23px;
+  }
+}
+.p-auth-logo img,
+.p-auth-brand .p-logo img {
+  height: 56px;
+}
+.p-auth-form {
+  background: #fff;
+}

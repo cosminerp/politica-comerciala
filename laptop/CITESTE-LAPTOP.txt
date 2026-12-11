@@ -1,0 +1,108 @@
+ELECTRIC {{VERSIUNE}} PE LAPTOP · TOATĂ PLATFORMA, FĂRĂ INTERNET
+================================================================
+
+Pe laptop rulează toată platforma, exact ca pe server: politica comercială,
+ofertarea, clienții, portalul clienților, achizițiile, documentele, utilajele,
+conturile. Fără internet.
+
+  - Nu se instalează alte programe (fără Docker, fără XAMPP) și nu se cere
+    niciun cont în altă aplicație.
+  - Vă autentificați cu același utilizator și aceeași parolă ca pe server.
+  - Datele se mută între server și laptop cu „copia completă” (un singur
+    fișier .electric-copie: toate datele și documentele încărcate).
+
+IMPORTANT: pe server trebuie să fie tot {{VERSIUNE}} (arhiva
+ELECTRIC-comercial-{{VERSIUNE}}.zip, urcată prin FTP).
+
+
+1. INSTALAREA (O SINGURĂ DATĂ · WINDOWS 10 / 11)
+------------------------------------------------
+1. Clic dreapta pe arhivă -> „Extragere totală”.
+2. Dublu-clic pe INSTALEAZA.bat. Dacă Windows întreabă („Windows a protejat
+   PC-ul” / „Executare?”): „Mai multe informații” -> „Executare oricum”.
+   Durează un minut:
+     - copiază programul în %LOCALAPPDATA%\ELECTRIC-laptop\program;
+     - pune iconița „ELECTRIC (laptop)” pe Desktop și în meniul Start;
+     - pornește platforma.
+3. De acum: dublu-clic pe iconița „ELECTRIC (laptop)”. Se deschide direct
+   fereastra platformei (în Edge, fără bara de adrese).
+
+După instalare, dosarul dezarhivat se poate șterge.
+
+
+2. PRIMA DATĂ: DATELE DE PE SERVER -> LAPTOP
+--------------------------------------------
+1. Pe server (online): Administrare -> Export & import ->
+   „Exportă copia completă”. Se descarcă un fișier .electric-copie (tot,
+   cu documentele încărcate; poate avea sute de MB).
+2. Duceți fișierul pe laptop (stick USB, rețea etc.).
+3. Pe laptop, la prima pornire apare „Adu datele de pe server”: alegeți
+   fișierul -> vedeți ce conține -> bifați -> „Adu datele pe laptop” ->
+   „Continuă”.
+4. Autentificare: același utilizator și aceeași parolă ca pe server.
+
+
+3. LUCRUL PE LAPTOP
+-------------------
+Totul funcționează ca pe server. Sus, lângă dată, apare eticheta „Laptop”.
+Fără internet nu merg: verificarea CUI la ANAF (clienții noi), trimiterea
+e-mailurilor și asistentul AI.
+
+
+4. LAPTOP -> SERVER (LA ÎNTOARCERE)
+-----------------------------------
+1. Pe laptop: Administrare -> Export & import -> „Exportă copia completă”.
+2. Pe server: Administrare -> Export & import -> „Importă copia completă”
+   -> fișierul de pe laptop -> verificați ce conține -> bifați ->
+   „Înlocuiește tot cu copia”.
+
+Înainte de înlocuire, serverul face singur o copie de siguranță a datelor
+lui (lista „Copiile de siguranță făcute înainte de import”, cu
+„Descarcă” și „Restaurează”; se păstrează ultimele 3).
+
+ATENȚIE: importul ÎNLOCUIEȘTE TOT de pe server cu ce este pe laptop.
+Lucrați într-un singur loc odată: server -> laptop -> server. Dacă pe
+server s-a schimbat ceva după ce ați luat copia (o ofertă, un client, o
+cerere din portal), la import apare un avertisment care spune ce se pierde.
+Setările de e-mail și cheia AI ale serverului rămân neschimbate.
+
+
+5. DE FIECARE DATĂ CÂND PLECAȚI
+-------------------------------
+La fel ca prima dată: pe server „Exportă copia completă”, pe laptop
+„Importă copia completă” (Administrare -> Export & import). Dacă pe laptop
+sunt modificări care nu au fost duse pe server, apare avertismentul.
+
+
+6. UNDE STAU DATELE
+-------------------
+%LOCALAPPDATA%\ELECTRIC-laptop\date (baza de date, documentele, jurnalul).
+Rămân la reinstalare și la versiune nouă.
+
+Fișierul .electric-copie conține TOATE datele firmei (inclusiv conturile).
+Păstrați-l în siguranță și ștergeți-l din Descărcări după import.
+
+
+7. VERSIUNE NOUĂ
+----------------
+Când serverul trece pe o versiune nouă, folosiți pachetul de laptop al
+aceleiași versiuni: dezarhivați, apoi INSTALEAZA.bat. Datele rămân.
+O copie completă se importă doar în aceeași versiune sau într-una mai nouă.
+
+
+8. OPRIRE ȘI DEZINSTALARE
+-------------------------
+Închiderea ferestrei nu oprește serverul local (este mic și nu încarcă
+laptopul). Oprire: meniul Start -> „Opreste ELECTRIC (laptop)”, sau
+repornirea laptopului.
+
+DEZINSTALEAZA.bat scoate programul și iconițele. Datele rămân, dacă nu
+scrieți STERG când vă întreabă.
+
+
+9. DACĂ CEVA NU MERGE
+---------------------
+- Iconița nu deschide nimic: rulați din nou INSTALEAZA.bat.
+- Mesajul „Platforma nu a pornit”: jurnalul este în
+  %LOCALAPPDATA%\ELECTRIC-laptop\date\jurnal\server.log.
+- Dacă Edge lipsește, platforma se deschide în browserul implicit.

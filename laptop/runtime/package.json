@@ -1,0 +1,15 @@
+{
+  "name": "electric-laptop-runtime",
+  "private": true,
+  "version": "2.27.0",
+  "description": "ELECTRIC pe laptop: serverul local (PHP 8.2 WebAssembly + SQLite) pentru platforma comercială",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=24.18.0"
+  },
+  "dependencies": {
+    "@php-wasm/node": "3.1.60",
+    "@php-wasm/universal": "3.1.60"
+  }
+}

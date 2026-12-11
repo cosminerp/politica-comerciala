@@ -1,0 +1,1049 @@
+/* 2.21.0 · Portalurile (clienți și furnizori) în tema platformei Injecție, aceeași cu platforma internă: bara de sus
+   albă cu numele portalului cu majuscule, meniul pe file cu pictograme și subliniere roșie scurtă, antetul paginii cu
+   pictograma secțiunii, indicatori cu cifra mare, carduri cu bandă gri la titlu, liste și tabele compacte (13 px),
+   butoane și câmpuri de 32 px, insigne rotunde. Se încarcă ultima și nu schimbă nimic din funcționare. Pe telefon
+   rămân bara de jos cu file, țintele de atingere mari și câmpurile de 16 px. */
+
+:root {
+  --ink: #1b1f24;
+  --ink-2: #2a313a;
+  --ink-3: #3b4450;
+  --muted: #5b6571;
+  --faint: #8a939e;
+  --line: #e0e4e9;
+  --line-2: #eceff2;
+  --line-strong: #cbd2da;
+  --paper: #f4f5f7;
+  --soft: #f7f8fa;
+  --accent: #e02a00;
+  --accent-2: #bd2300;
+  --accent-soft: #fdf0ec;
+  --gold: #bd2300;
+  --gold-bg: #fdf0ec;
+  --good: #1f7a4d;
+  --good-bg: #e8f5ee;
+  --bad: #b42318;
+  --bad-bg: #fdecea;
+  --link: #0b5cab;
+  --focus: #1b6ac9;
+  --r: 12px;
+  --r-sm: 8px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-pop: 0 8px 24px rgba(16, 24, 40, 0.14);
+  --serif: var(--sans);
+  --p-max: 1440px;
+}
+body {
+  font-size: 14px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: 0;
+}
+
+/* ── Bara de sus: logo, numele portalului (majuscule, gri), contul ────────────────────────────────────── */
+.p-header {
+  background: #fff;
+  backdrop-filter: none;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
+}
+.p-header-in {
+  max-width: none;
+  height: 52px;
+  padding: 0 16px;
+  gap: 12px;
+}
+.p-brand {
+  align-self: stretch;
+  gap: 12px;
+  min-width: 0;
+}
+.p-brand .p-logo img {
+  height: 30px;
+}
+.p-brand-tag {
+  display: inline;
+  max-width: none;
+  padding-left: 12px;
+  border-left: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.p-account {
+  margin-left: auto;
+  gap: 4px;
+}
+.p-company {
+  gap: 8px;
+  padding: 4px 8px 4px 4px;
+  border-radius: var(--r-sm);
+}
+.p-company:hover,
+.p-company[aria-current='page'] {
+  background: var(--soft);
+}
+.p-company b {
+  font-size: 13.5px;
+  font-weight: 650;
+}
+.p-company small {
+  font-size: 11.5px;
+}
+.p-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-2);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.p-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-sm);
+  color: var(--muted);
+}
+.p-icon-btn:hover {
+  background: var(--soft);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+/* ── Meniul pe file: un rând al lui, pictograme, fila activă cu subliniere roșie ───────────────────────── */
+.p-header > .p-nav {
+  flex: none;
+  justify-content: flex-start;
+  gap: 2px;
+  height: 42px;
+  padding: 0 10px;
+  border-top: 1px solid var(--line-2);
+}
+.p-header > .p-nav a {
+  position: relative;
+  gap: 6px;
+  height: 42px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.p-header > .p-nav a:hover {
+  background: var(--soft);
+  color: var(--ink);
+}
+.p-header > .p-nav a[aria-current='page'] {
+  background: none;
+  color: var(--ink);
+}
+.p-header > .p-nav a[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: -1px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--accent);
+}
+.p-nav-icon {
+  flex: none;
+  opacity: 0.85;
+}
+.p-header > .p-nav a[aria-current='page'] .p-nav-icon {
+  color: var(--accent);
+  opacity: 1;
+}
+.p-badge {
+  min-width: 18px;
+  height: 18px;
+  margin-left: 2px;
+  font-size: 10.5px;
+}
+
+/* ── Pagina: lățimea platformei, antetul cu pictogramă (34 px), titlul 19 px ───────────────────────────── */
+.p-wrap {
+  max-width: var(--p-max);
+  padding: 14px 16px 40px;
+}
+.p-wrap.narrow {
+  max-width: var(--p-max);
+}
+.p-pagehead {
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.p-pagehead h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.p-pagehead p {
+  margin: 1px 0 0;
+  max-width: 900px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.p-pagehead-actions {
+  align-self: center;
+}
+.p-pagehead-main {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: start;
+  min-width: 0;
+}
+.p-pagehead-main > :not(.p-pagehead-icon) {
+  grid-column: 2;
+}
+.p-pagehead-icon {
+  grid-row: 1 / span 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 2px;
+  border-radius: var(--r-sm);
+  background: var(--accent);
+  color: #fff;
+}
+.p-eyebrow,
+.p-eyebrow.light {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.4px;
+  color: var(--muted);
+}
+.s-head-meta {
+  font-size: 13px;
+}
+
+/* Acasă: același antet (pictogramă, salut, explicație), acțiunile în dreapta. */
+.p-hero {
+  background: transparent;
+  border-bottom: 0;
+}
+.p-hero-in {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  column-gap: 12px;
+  align-items: start;
+  max-width: var(--p-max);
+  padding: 14px 16px 0;
+}
+.p-hero-in > :not(.p-pagehead-icon):not(.p-hero-actions) {
+  grid-column: 2;
+}
+.p-hero-in > .p-pagehead-icon {
+  grid-column: 1;
+}
+.p-hero h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.p-hero p {
+  margin: 1px 0 0;
+  max-width: 900px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.p-hero-actions {
+  grid-column: 3;
+  grid-row: 1 / span 3;
+  align-self: center;
+  margin-top: 0;
+  gap: 8px;
+}
+
+/* ── Indicatori: cifra mare (22 px), eticheta, pictograma discretă în colț ─────────────────────────────── */
+.p-stats {
+  gap: 10px;
+  margin: 12px 0 0;
+}
+.p-stat {
+  position: relative;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: var(--r);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+.p-stat:hover {
+  transform: none;
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow);
+}
+.p-stat svg {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  color: var(--faint);
+}
+.p-stat b {
+  padding-right: 22px;
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.15;
+}
+.p-stat span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* ── Secțiuni și carduri: titlul pe o bandă gri ────────────────────────────────────────────────────────── */
+.p-section-head {
+  align-items: center;
+  margin: 18px 0 10px;
+}
+.p-section-head h2 {
+  font-size: 15px;
+  font-weight: 700;
+}
+.p-more {
+  font-size: 13px;
+  color: var(--link);
+}
+.p-more:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+.p-card {
+  border-color: var(--line);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+.p-pad {
+  padding: 12px 14px 14px;
+}
+.p-card h2 {
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.p-card.p-pad > h2:first-child,
+.p-card.p-pad > .p-section-head:first-child,
+.p-card.p-pad > .p-company-card-head:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  margin: -12px -14px 10px;
+  padding: 6px 14px;
+  border-bottom: 1px solid var(--line-2);
+  border-radius: var(--r) var(--r) 0 0;
+  background: var(--soft);
+}
+.p-card.p-pad > .p-section-head:first-child h2,
+.p-card.p-pad > .p-company-card-head:first-child h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+.p-card.p-pad > .p-section-head:first-child,
+.p-card.p-pad > .p-company-card-head:first-child {
+  justify-content: space-between;
+}
+.p-two {
+  gap: 12px;
+  margin-top: 12px;
+}
+.p-two.wide-left {
+  margin-top: 0;
+}
+.p-howto ol {
+  margin-bottom: 12px;
+  font-size: 13.5px;
+}
+.p-howto li {
+  margin-bottom: 6px;
+}
+
+/* ── Butoane: 32 px, colțuri de 8 px, 13 px ────────────────────────────────────────────────────────────── */
+.p-btn {
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+  font-size: 13px;
+  font-weight: 600;
+}
+.p-btn:hover {
+  border-color: var(--line-strong);
+  background: var(--soft);
+}
+.p-btn.primary,
+.p-btn.primary:hover {
+  border-color: var(--accent);
+}
+.p-btn.primary:hover {
+  background: var(--accent-2);
+  border-color: var(--accent-2);
+}
+.p-btn.small {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--r-sm);
+  font-size: 12.5px;
+}
+.p-btn svg {
+  width: 15px;
+  height: 15px;
+}
+.p-btn:active {
+  transform: none;
+}
+.p-link {
+  color: var(--link);
+  font-weight: 600;
+}
+
+/* ── Câmpuri: 34 px, chenar gri, focus albastru ────────────────────────────────────────────────────────── */
+.p-field {
+  gap: 4px;
+}
+.p-field > span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.p-field input,
+.p-field textarea,
+.p-field .p-select {
+  height: 34px;
+  padding: 0 10px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+  font-size: 14px;
+}
+.p-field textarea {
+  height: auto;
+  padding: 8px 10px;
+}
+.p-field input:focus,
+.p-field textarea:focus,
+.p-search:focus-within,
+.p-qty:focus-within {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px rgba(27, 106, 201, 0.15);
+}
+.p-field small {
+  font-size: 11.5px;
+}
+.p-form {
+  gap: 10px;
+  margin-top: 10px;
+}
+.p-search {
+  height: 32px;
+  min-width: 260px;
+  padding: 0 10px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+}
+.p-search input {
+  font-size: 13.5px;
+}
+.p-inline-select select,
+.p-select {
+  height: 32px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+  font-size: 13px;
+}
+.p-qty {
+  height: 34px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+}
+.p-qty input {
+  font-size: 14px;
+}
+.p-qty select,
+.p-qty span {
+  background: var(--soft);
+  font-size: 12.5px;
+}
+.p-line-controls .p-select {
+  height: 34px;
+}
+.p-check {
+  font-size: 13.5px;
+}
+.p-check-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  border-color: var(--line-strong);
+}
+.p-check input:checked + .p-check-box {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ── Filtre: pastile ca în Injecție (alesul pe roz deschis, cu cifra) ──────────────────────────────────── */
+.p-pills {
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.p-pills button,
+.p-subpills button {
+  height: 28px;
+  padding: 0 11px;
+  border-color: var(--line-strong);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.p-pills button:hover {
+  color: var(--ink);
+}
+.p-pills button small {
+  font-size: 11px;
+  font-weight: 600;
+  color: inherit;
+  opacity: 0.8;
+}
+.p-pills button[aria-selected='true'] {
+  background: var(--accent-soft);
+  border-color: #f4b8a8;
+  color: var(--accent-2);
+}
+.p-pills button[aria-selected='true'] small {
+  color: inherit;
+}
+
+/* ── Insigne ───────────────────────────────────────────────────────────────────────────────────────────── */
+.p-chip {
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+.p-chip.gold {
+  background: #fdf3e0;
+  color: #8a5a0b;
+}
+
+/* ── Catalogul și listele: rânduri compacte, 13–14 px ──────────────────────────────────────────────────── */
+.p-catalog {
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+.p-row {
+  gap: 14px;
+  padding: 9px 14px;
+}
+.p-row:hover {
+  background: var(--soft);
+}
+.p-row-fam {
+  font-size: 10.5px;
+  font-weight: 650;
+  letter-spacing: 0.4px;
+  color: var(--muted);
+}
+.p-row h3 {
+  font-size: 14px;
+  font-weight: 650;
+}
+.p-spec {
+  font-size: 12.5px;
+}
+.p-request-price b {
+  font-size: 13px;
+  color: var(--accent-2);
+}
+
+/* Produsele mele: carduri compacte, prețul de 22 px. */
+.p-grid {
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.p-grid.p-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.p-product {
+  gap: 6px;
+  padding: 12px 14px;
+}
+.p-product:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow);
+}
+.p-product h3 {
+  font-size: 15px;
+  font-weight: 700;
+}
+.p-price b {
+  font-size: 15px;
+}
+.p-price.big b {
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 750;
+}
+.p-product-price {
+  padding-top: 8px;
+}
+.p-min {
+  color: var(--accent-2);
+}
+.p-thumb {
+  border-color: var(--line);
+  border-radius: 6px;
+}
+
+/* Lista mea: pozițiile și rezumatul. */
+.p-list-layout {
+  gap: 12px;
+}
+.p-list {
+  gap: 10px;
+}
+.p-line {
+  padding: 12px 14px;
+}
+.p-line-head h3 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+}
+.p-line-body {
+  margin-top: 10px;
+}
+.p-line-total {
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 750;
+}
+.p-summary {
+  top: 106px;
+  padding: 12px 14px 14px;
+}
+.p-delivery button {
+  padding: 8px 12px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+  font-size: 13.5px;
+}
+.p-delivery button[aria-checked='true'] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+  background: var(--accent-soft);
+}
+.p-totals dt {
+  font-size: 13px;
+}
+.p-totals .total dd {
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 750;
+}
+.p-success {
+  padding: 28px 24px;
+}
+.p-success h1 {
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Ofertele, cererile, documentele: rânduri de 13 px, pictograma în pătrat roz. */
+.p-offer-list li {
+  gap: 12px;
+  padding: 9px 0;
+}
+.p-offer-list b {
+  font-size: 13.5px;
+  font-weight: 650;
+}
+.p-offer-list small,
+.p-requests small {
+  font-size: 12px;
+}
+.p-offer-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-sm);
+  background: var(--accent-soft);
+  color: var(--accent-2);
+}
+.p-offer-icon svg {
+  width: 16px;
+  height: 16px;
+}
+.p-offer-lines {
+  margin-left: 44px;
+}
+.p-prev-revs {
+  margin-left: 44px;
+}
+.p-requests > li {
+  padding: 10px 0;
+}
+.p-requests ul {
+  font-size: 13px;
+}
+.p-dossier {
+  border-radius: var(--r-sm);
+  padding: 10px 12px;
+}
+.p-spec-rows {
+  font-size: 12.5px;
+}
+.p-sheet-price {
+  border-radius: var(--r-sm);
+}
+.p-company-sum dt {
+  font-size: 12.5px;
+}
+.p-company-sum dd {
+  font-size: 13.5px;
+}
+.p-contact a {
+  height: 32px;
+  padding: 0 12px;
+  border-color: var(--line-strong);
+  border-radius: var(--r-sm);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Tabele (evoluția prețului): antet gri, 13 px. */
+.p-table {
+  font-size: 13px;
+}
+.p-table th {
+  padding: 7px 10px;
+  background: var(--soft);
+  font-size: 11.5px;
+  font-weight: 650;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+}
+.p-table td {
+  padding: 7px 10px;
+  border-color: var(--line-2);
+}
+
+/* Stări goale, dialoguri, notificări. */
+.p-empty {
+  padding: 28px 20px;
+  border-color: var(--line-strong);
+  border-radius: var(--r);
+}
+.p-empty-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-2);
+}
+.p-empty h3 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+}
+.p-empty p {
+  font-size: 13px;
+}
+.p-modal-back {
+  background: rgba(16, 24, 40, 0.45);
+  backdrop-filter: none;
+}
+.p-modal {
+  padding: 16px 18px;
+  border-radius: var(--r);
+  box-shadow: var(--shadow-pop);
+}
+.p-modal h2 {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 700;
+}
+.p-toast {
+  border-radius: var(--r-sm);
+  font-size: 13.5px;
+}
+.p-error {
+  font-size: 13px;
+}
+
+/* Subsolul: o linie fină, 12,5 px. */
+.p-footer {
+  padding: 12px max(16px, calc((100vw - var(--p-max)) / 2 + 16px));
+}
+.p-footer .p-logo img {
+  height: 24px;
+}
+.p-footer p {
+  font-size: 12.5px;
+}
+.p-footer-contact a {
+  font-size: 13px;
+}
+
+/* ── Autentificarea: ca în Injecție (stânga gri cu logo-ul mare, dreapta formularul) ───────────────────── */
+.p-auth-brand {
+  justify-content: flex-start;
+  gap: 22px;
+  padding: 40px 48px;
+  border-right: 1px solid var(--line-2);
+  box-shadow: none;
+}
+.p-auth-logo img,
+.p-auth-brand .p-logo img {
+  width: min(340px, 100%);
+  height: auto;
+}
+.p-auth-copy h1 {
+  margin: 4px 0 18px;
+  max-width: 460px;
+  font-size: 26px;
+  font-weight: 750;
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+}
+.p-auth-copy ul {
+  gap: 10px;
+  max-width: 460px;
+}
+.p-auth-copy li {
+  gap: 10px;
+  font-size: 13.5px;
+}
+.p-auth-copy li svg {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-2);
+}
+.p-auth-foot {
+  margin-top: auto;
+  font-size: 12px;
+}
+.p-auth-card {
+  max-width: 380px;
+  gap: 14px;
+}
+.p-auth-card h2 {
+  font-family: var(--sans);
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.4px;
+}
+.p-auth-card .p-field input {
+  height: 46px;
+  font-size: 16px;
+}
+.p-auth-card .p-btn {
+  height: 46px;
+  font-size: 15px;
+}
+
+/* Confirmarea datelor firmei (prima intrare). */
+.p-onboard {
+  background: var(--paper);
+}
+.p-onboard-card {
+  padding: 20px 22px;
+}
+.p-onboard-card h1 {
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 700;
+}
+.p-company-form legend {
+  font-size: 14px;
+}
+.p-company-id {
+  border-radius: var(--r-sm);
+  border-color: #f3d3c9;
+}
+.p-company-id b {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ── Portalul furnizorilor: condițiile comenzii, produsele comenzii, prețurile ──────────────────────────── */
+.s-card-head {
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-bottom: 1px solid var(--line-2);
+  border-radius: var(--r) var(--r) 0 0;
+  background: var(--soft);
+}
+.s-card-head h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+.s-card-head .p-muted {
+  font-size: 12.5px;
+}
+.s-terms > div {
+  padding: 10px 14px;
+}
+.s-note {
+  border-radius: var(--r-sm);
+  font-size: 13px;
+}
+
+/* ── Ecrane mai mici ───────────────────────────────────────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .p-brand-tag {
+    display: inline;
+  }
+}
+@media (max-width: 900px) {
+  .p-grid.p-grid-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .p-header-in {
+    height: 52px;
+    padding: 0 12px;
+  }
+  .p-wrap {
+    padding: 12px 12px 32px;
+  }
+  .p-hero-in {
+    grid-template-columns: 34px minmax(0, 1fr);
+    padding: 12px 12px 0;
+  }
+  .p-hero-actions {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    margin-top: 10px;
+  }
+  .p-hero h1,
+  .p-pagehead h1 {
+    font-size: 19px;
+  }
+  .p-pagehead {
+    gap: 10px;
+  }
+  .p-pagehead-actions {
+    align-self: stretch;
+  }
+  .p-stats {
+    gap: 8px;
+  }
+  .p-search {
+    min-width: 0;
+  }
+  .p-footer {
+    padding: 12px 12px 90px;
+  }
+  .p-auth-brand {
+    padding: 24px 20px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line-2);
+  }
+  .p-auth-logo img,
+  .p-auth-brand .p-logo img {
+    width: min(220px, 70%);
+  }
+  .p-auth-copy h1 {
+    margin-bottom: 0;
+    font-size: 21px;
+  }
+  .p-tabbar a {
+    font-weight: 600;
+  }
+}
+@media (max-width: 560px) {
+  .p-pad {
+    padding: 12px 12px 14px;
+  }
+  .p-card.p-pad > h2:first-child,
+  .p-card.p-pad > .p-section-head:first-child,
+  .p-card.p-pad > .p-company-card-head:first-child {
+    margin: -12px -12px 10px;
+    padding: 6px 12px;
+  }
+  .p-stat b {
+    font-size: 20px;
+  }
+  .p-offer-lines,
+  .p-prev-revs {
+    margin-left: 0;
+  }
+  .p-offer-actions {
+    padding-left: 44px;
+  }
+}
+@media (max-width: 420px) {
+  .p-brand-tag {
+    display: none;
+  }
+}
+
+/* Ecrane tactile: ținte de atingere comode (butoanele 40 px, filtrele 36 px). */
+@media (pointer: coarse) {
+  .p-btn {
+    min-height: 40px;
+  }
+  .p-btn.small,
+  .p-pills button,
+  .p-subpills button,
+  .p-contact a {
+    min-height: 36px;
+  }
+  .p-icon-btn {
+    width: 40px;
+    height: 40px;
+  }
+  .p-prev-revs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 0 6px;
+  }
+  .p-prev-revs summary {
+    min-height: 32px;
+    line-height: 32px;
+  }
+  .p-field input,
+  .p-field .p-select,
+  .p-qty,
+  .p-select,
+  .p-search {
+    min-height: 42px;
+  }
+}

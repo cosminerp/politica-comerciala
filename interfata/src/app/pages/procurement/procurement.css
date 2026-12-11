@@ -1,0 +1,1697 @@
+/* Achiziții · aceeași structură ca restul platformei (liste, fișe, secțiuni), compactă, fără derulare laterală. */
+.ach-page {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.ach-link {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: var(--rec-link);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.ach-link:hover {
+  text-decoration: underline;
+}
+.ach-back {
+  margin: 0;
+}
+.ach-loading {
+  height: 120px;
+  border-radius: var(--rec-radius);
+  background: linear-gradient(90deg, #f1f1f2, #f7f8fa, #f1f1f2);
+  background-size: 200% 100%;
+  animation: ach-sh 1.2s infinite;
+}
+@keyframes ach-sh {
+  to {
+    background-position: -200% 0;
+  }
+}
+.ach-empty {
+  padding: 14px 16px;
+  margin: 0;
+}
+.ach-fine {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+  line-height: 1.45;
+}
+.ach-fine .ach-link {
+  margin-left: 6px;
+}
+.ach-sync-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  align-items: baseline;
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: var(--rec-radius-sm);
+  background: #eef3fb;
+  color: #2c4466;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.ach-sync-note span {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+.ach-warn {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: var(--rec-radius-sm);
+  background: #fbf1de;
+  color: #7a4e10;
+  font-size: 12.5px;
+}
+.ach-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: var(--rec-radius-sm);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.ach-alert svg {
+  flex: none;
+  margin-top: 2px;
+}
+.ach-alert.amber {
+  background: #fbf1de;
+  color: #6f470d;
+  border: 1px solid #f0d9ae;
+}
+.ach-alert.red {
+  background: #fbe9e6;
+  color: #8f2a1b;
+  border: 1px solid #f1c9c1;
+}
+.ach-up {
+  color: #b3261e !important;
+}
+.ach-down {
+  color: #1f6b3a !important;
+}
+.ach-late {
+  color: #b3261e;
+  font-weight: 600;
+}
+.ach-status-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.ach-inline {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ach-inline > input {
+  flex: 1 1 120px;
+  min-width: 0;
+}
+
+/* Liste */
+.ach-list .rec-list-tools .native-choice {
+  width: auto;
+  max-width: 220px;
+  flex: 0 1 190px;
+}
+/* Interval de date compact în bara listei (de la – până la). */
+.ach-date-range {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 1 auto;
+  color: var(--rec-text-weak);
+  font-size: 12px;
+}
+.ach-date-range input {
+  width: 128px;
+  padding: 0 6px;
+}
+.ach-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 4px 10px 0;
+  border-bottom: 1px solid var(--rec-border-soft);
+}
+.ach-views button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 4px 9px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: var(--rec-text-weak);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ach-views button[aria-selected='true'] {
+  color: var(--rec-text);
+  border-bottom-color: var(--rec-brand);
+}
+.ach-views small {
+  font-size: 11px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--rec-bg-soft);
+  color: var(--rec-text-weak);
+}
+.ach-views small.hot {
+  background: #fbe9e6;
+  color: #9b2f1f;
+}
+.ach-views-select {
+  display: none;
+}
+.ach-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.ach-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--rec-bg-soft);
+  color: var(--rec-text-weak);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: left;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--rec-border);
+}
+.ach-table td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--rec-border-soft);
+  vertical-align: top;
+  color: var(--rec-text);
+}
+.ach-table .num {
+  text-align: right;
+  white-space: nowrap;
+}
+/* Comparatorul de prețuri: antetele numerice se pot rupe pe două rânduri (fără derulare laterală). */
+.ach-cmp-table th.num {
+  white-space: normal;
+}
+.ach-table tr.clickable {
+  cursor: pointer;
+}
+.ach-table tr.clickable:hover td {
+  background: #fafafa;
+}
+.ach-table tfoot td {
+  background: var(--rec-bg-soft);
+  font-size: 12.5px;
+  color: var(--rec-text-weak);
+}
+.ach-table tfoot td b {
+  color: var(--rec-text);
+}
+.ach-cell-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.ach-cell-main.num {
+  align-items: flex-end;
+}
+.ach-cell-main small,
+.ach-table td small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+  line-height: 1.35;
+}
+.ach-table td small.ach-tip {
+  color: #1f6b3a;
+}
+.ach-table td small.ach-changed {
+  color: #8a5a14;
+  font-weight: 600;
+}
+.ach-table td small.ach-cost {
+  font-weight: 600;
+}
+.ach-table td small.ach-cost.cheaper {
+  color: #1f6b3a;
+}
+.ach-table td small.ach-cost.dearer {
+  color: #2f5b98;
+}
+.ach-lines-table td:first-child {
+  width: 52%;
+}
+.ach-mini-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ach-mini-list > li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rec-border-soft);
+}
+.ach-mini-list > li:last-child {
+  border-bottom: 0;
+}
+.ach-mini-list > li > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.ach-mini-list b {
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+.ach-mini-list small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+  overflow-wrap: anywhere;
+}
+
+/* Traseul comenzii */
+.ach-path {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #ededee;
+  min-width: 0;
+}
+.ach-path li {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 0 6px 0 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #5b5e62;
+  position: relative;
+  white-space: nowrap;
+  min-width: 0;
+}
+.ach-path li span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ach-path li:first-child {
+  padding-left: 8px;
+}
+.ach-path li + li::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+  background: inherit;
+  transform: skewX(-20deg);
+  border-left: 2px solid #fff;
+}
+.ach-path li.done {
+  background: #d7eadb;
+  color: #1f6b3a;
+}
+.ach-path li.current {
+  background: #0b5cab;
+  color: #fff;
+}
+.ach-path.cancelled {
+  justify-content: center;
+}
+.ach-path.cancelled .current {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 14px;
+  background: #696d71;
+  color: #fff;
+  width: 100%;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Fișa comenzii */
+.ach-record {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.ach-receipts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ach-receipts > li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rec-border-soft);
+}
+.ach-receipts > li:last-child {
+  border-bottom: 0;
+}
+.ach-receipts > li > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.ach-receipts b {
+  font-size: 13px;
+}
+.ach-receipts small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-receipts ul {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  font-size: 12.5px;
+}
+.ach-receipts li.bad {
+  color: #9b2f1f;
+}
+.ach-link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 12.5px;
+  color: var(--rec-text-weak);
+}
+.ach-link-row .ach-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.ach-comment {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.ach-comment textarea {
+  width: 100%;
+  border: 1px solid var(--rec-border-strong);
+  border-radius: var(--rec-radius-sm);
+  padding: 7px 9px;
+  font: inherit;
+  font-size: 13px;
+  resize: vertical;
+  min-height: 52px;
+}
+.ach-comment > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ach-files {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+}
+.ach-files li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 6px;
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--rec-border-soft);
+}
+.ach-files li:last-child {
+  border-bottom: 0;
+}
+.ach-files a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--rec-link);
+  overflow-wrap: anywhere;
+}
+.ach-files small {
+  grid-column: 1;
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.ach-files button {
+  grid-row: 1/3;
+  grid-column: 2;
+}
+
+/* Editorul comenzii */
+.ach-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.ach-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px 14px;
+  min-width: 0;
+}
+.ach-form-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ach-form-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ach-form-grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ach-page .field,
+.ach-dialog .field {
+  margin: 0 !important;
+  gap: 4px;
+  min-width: 0;
+}
+.ach-page .field > span,
+.ach-dialog .field > span {
+  min-height: 0 !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  color: var(--rec-text-weak);
+  display: block;
+}
+.ach-page .field > small,
+.ach-dialog .field > small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+  font-weight: 400;
+}
+.ach-page .native-choice,
+.ach-dialog .native-choice {
+  height: 36px;
+  font-size: 13px;
+}
+.ach-page .field :is(input, select, textarea),
+.ach-dialog .field :is(input, select, textarea) {
+  font-weight: 400;
+}
+.ach-page .field input[readonly] {
+  background: var(--rec-bg-soft);
+  color: var(--rec-text-weak);
+  cursor: default;
+}
+.ach-lines-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ach-line-edit {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  gap: 6px 10px;
+  padding: 10px;
+  border: 1px solid var(--rec-border);
+  border-radius: var(--rec-radius-sm);
+  background: #fff;
+}
+.ach-line-pos {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--rec-bg-soft);
+  color: var(--rec-text-weak);
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.ach-line-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2.4fr) minmax(0, 0.9fr) minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 8px 10px;
+  min-width: 0;
+}
+.ach-line-fields > .field:nth-child(n + 5) {
+  grid-column: span 1;
+}
+.ach-line-del {
+  margin-top: 18px;
+}
+.ach-line-total {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.ach-price-input {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px;
+}
+.ach-price-input .native-choice {
+  width: auto;
+  max-width: 130px;
+}
+.ach-line-hints {
+  grid-column: 2/-1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-line-hints .warn {
+  color: #8a5a14;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.ach-line-hints .tip {
+  color: #1f6b3a;
+  font-weight: 600;
+}
+.ach-line-hints .tip .ach-link {
+  margin-left: 6px;
+  font-size: 11.5px;
+}
+/* Adăugare rapidă: produsele cu preț la furnizorul ales. */
+.ach-quick-add {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  margin: 0 0 8px;
+}
+.ach-quick-add > small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-quick-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  max-width: 220px;
+  min-width: 0;
+  padding: 2px 8px;
+  border: 1px solid var(--rec-border);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--rec-text);
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ach-quick-chip:hover {
+  border-color: var(--rec-brand);
+}
+.ach-quick-chip svg {
+  flex: none;
+}
+.ach-quick-chip span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ach-quick-add .ach-link {
+  font-size: 12px;
+}
+.ach-editor-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 4px 0 12px;
+}
+
+/* Dialoguri */
+.ach-dialog {
+  max-width: 640px !important;
+}
+.ach-dialog.wide {
+  max-width: 920px !important;
+}
+.ach-dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.ach-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+.ach-segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--rec-bg-soft);
+  border: 1px solid var(--rec-border);
+}
+.ach-segmented button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--rec-text-weak);
+  cursor: pointer;
+}
+.ach-segmented button[aria-checked='true'] {
+  background: #fff;
+  color: var(--rec-text);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.12);
+}
+.ach-link-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+}
+.ach-confirm-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 46vh;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+.ach-confirm-line,
+.ach-receipt-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+  padding: 8px 10px;
+  border: 1px solid var(--rec-border);
+  border-radius: var(--rec-radius-sm);
+}
+.ach-receipt-line {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(0, 0.9fr) minmax(0, 0.8fr) minmax(0, 1fr);
+}
+.ach-receipt-line.bad {
+  border-color: #f1c9c1;
+  background: #fff8f6;
+}
+.ach-receipt-check {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: flex-end;
+}
+.ach-confirm-name {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  align-self: center;
+  min-width: 0;
+}
+.ach-confirm-name b {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.ach-confirm-name small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-fieldset {
+  border: 1px solid var(--rec-border);
+  border-radius: var(--rec-radius-sm);
+  padding: 10px 12px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.ach-fieldset legend {
+  padding: 0 4px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--rec-text);
+}
+.ach-tier,
+.ach-point {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: end;
+}
+.ach-point {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto;
+  margin-bottom: 6px;
+}
+.ach-cat-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 0.6fr) minmax(0, 1.4fr) auto;
+  gap: 8px;
+  align-items: end;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--rec-border-soft);
+}
+.ach-cat-field > button {
+  grid-column: -2;
+}
+.ach-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+/* Acasă */
+.ach-kpis {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.ach-kpi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 10px 12px;
+  border: 1px solid var(--rec-border);
+  border-radius: var(--rec-radius);
+  background: #fff;
+  box-shadow: var(--rec-shadow);
+  text-align: left;
+  font: inherit;
+  color: var(--rec-text);
+  min-width: 0;
+}
+button.ach-kpi {
+  cursor: pointer;
+}
+button.ach-kpi:hover {
+  border-color: #c2c4c6;
+}
+.ach-kpi b {
+  font-size: 21px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.ach-kpi span {
+  font-size: 12px;
+  color: var(--rec-text-weak);
+}
+.ach-kpi small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.ach-kpi.tone-amber {
+  box-shadow:
+    inset 3px 0 0 #d39b2a,
+    var(--rec-shadow);
+}
+.ach-kpi.tone-red {
+  box-shadow:
+    inset 3px 0 0 #c8241c,
+    var(--rec-shadow);
+}
+.ach-kpi.tone-blue {
+  box-shadow:
+    inset 3px 0 0 #2f6fb5,
+    var(--rec-shadow);
+}
+.ach-home-grid,
+.ach-two {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+.ach-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ach-home-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.ach-home-col > .rec-related + .rec-related {
+  margin-top: 0;
+}
+.ach-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 150px;
+  padding: 6px 0 0;
+}
+.ach-bar {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  min-width: 0;
+}
+.ach-bar i {
+  display: block;
+  width: 70%;
+  max-width: 46px;
+  border-radius: 5px 5px 0 0;
+  background: linear-gradient(180deg, #e0574f, #c8241c);
+}
+.ach-bar small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+  margin-top: 4px;
+}
+.ach-bar-val {
+  font-size: 10.5px;
+  color: var(--rec-text-weak);
+  margin-bottom: 2px;
+  white-space: nowrap;
+}
+.ach-hbars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ach-hbars li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  font-size: 12.5px;
+}
+.ach-hbars i {
+  display: block;
+  height: 10px;
+  border-radius: 5px;
+  background: #2f6fb5;
+  min-width: 2px;
+}
+.ach-hbars b {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Produse */
+.ach-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ach-chart .grid {
+  stroke: #e9eaeb;
+  stroke-dasharray: 3 4;
+}
+.ach-chart text {
+  font-size: 11px;
+  fill: #75777a;
+}
+.ach-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 12px;
+  color: var(--rec-text);
+  margin-top: 4px;
+}
+.ach-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.ach-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+.ach-legend small {
+  flex-basis: 100%;
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.ach-proposals {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+.ach-proposal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #f0d9ae;
+  border-radius: var(--rec-radius-sm);
+  background: #fffaf1;
+}
+.ach-proposal > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.ach-proposal b {
+  font-size: 13px;
+}
+.ach-proposal small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-proposal-actions,
+.ach-decide {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ach-proposal-actions input,
+.ach-decide input {
+  width: 200px;
+  max-width: 100%;
+  height: 32px;
+}
+.ach-commercial {
+  border: 1px solid #d9d0ef;
+  border-radius: var(--rec-radius);
+  background: #faf8ff;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ach-commercial-head {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  color: #5a4691;
+}
+.ach-commercial-head > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  color: var(--rec-text);
+}
+.ach-commercial-head small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-commercial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+}
+.ach-commercial-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 8px 10px;
+  border-radius: var(--rec-radius-sm);
+  background: #fff;
+  border: 1px solid #ebe5f7;
+}
+.ach-commercial-grid small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.ach-commercial-grid b {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.ach-commercial-prices {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ach-commercial-prices li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.2fr) auto auto;
+  gap: 8px;
+  align-items: center;
+  padding: 5px 0;
+  border-top: 1px solid #ebe5f7;
+  font-size: 12.5px;
+}
+.ach-commercial-prices .up {
+  color: #b3261e;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.ach-commercial-prices .down {
+  color: #1f6b3a;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.ach-commercial .ach-fine {
+  margin: 0;
+}
+
+/* Rapoarte și setări */
+.ach-reports,
+.ach-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.ach-report-head {
+  display: grid;
+  grid-template-columns: 150px 150px minmax(0, 1fr) minmax(0, 1.6fr);
+  gap: 12px;
+  align-items: end;
+  padding: 12px 14px;
+}
+.ach-report-total {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.ach-report-total b {
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.ach-report-total small,
+.ach-exports > small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-exports {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.ach-exports > small {
+  flex-basis: 100%;
+}
+.ach-settings-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.ach-settings-bar p {
+  margin: 0;
+}
+
+/* Ecran îngust */
+@media (max-width: 1100px) {
+  .ach-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ach-home-grid,
+  .ach-two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ach-report-head {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ach-line-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ach-line-fields > .field:first-child {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 767px) {
+  .ach-path li {
+    padding: 0 2px 0 10px;
+    font-size: 11.5px;
+  }
+  .ach-path li:not(.current) span {
+    display: none;
+  }
+  .ach-path li:not(.current) {
+    flex: 0 0 30px;
+  }
+  .ach-path li.current {
+    flex: 1 1 auto;
+  }
+  .ach-form-grid,
+  .ach-form-grid.two,
+  .ach-form-grid.three,
+  .ach-form-grid.four {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ach-line-edit {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 8px;
+  }
+  .ach-line-pos {
+    display: none;
+  }
+  .ach-line-fields {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-auto-flow: row dense;
+  }
+  /* Prețul (cu unitatea) pe tot rândul, ca să se vadă cifrele. */
+  .ach-line-fields > .field:has(.ach-price-input) {
+    grid-column: 1/-1;
+  }
+  .ach-line-del {
+    margin-top: 0;
+  }
+  .ach-line-hints {
+    grid-column: 1/-1;
+  }
+  .ach-confirm-line,
+  .ach-receipt-line {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ach-confirm-name {
+    grid-column: 1/-1;
+  }
+  .ach-receipt-check {
+    grid-column: 1/-1;
+  }
+  .ach-tier {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  }
+  .ach-point,
+  .ach-cat-field {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .ach-point > .field,
+  .ach-cat-field > .field {
+    grid-column: 1;
+  }
+  .ach-point > button,
+  .ach-cat-field > button {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .ach-report-head {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .ach-report-total,
+  .ach-exports {
+    grid-column: 1/-1;
+  }
+  .ach-commercial-prices li {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .ach-commercial-prices li > span:nth-child(2) {
+    grid-column: 1/-1;
+    grid-row: 2;
+    font-size: 11.5px;
+    color: var(--rec-text-weak);
+  }
+  .ach-list .rec-list-tools .native-choice {
+    flex: 1 1 140px;
+    max-width: none;
+  }
+  .ach-date-range {
+    flex: 1 1 100%;
+  }
+  .ach-date-range input {
+    flex: 1 1 0;
+    width: auto;
+  }
+  .ach-views {
+    display: none;
+  }
+  .ach-page .ach-views-select {
+    display: block;
+    width: calc(100% - 20px);
+    margin: 8px 10px 2px;
+  }
+  .ach-lines-table td:first-child {
+    width: auto;
+  }
+}
+@media (pointer: coarse) {
+  .ach-views button {
+    min-height: 40px;
+  }
+  .ach-link {
+    min-height: 28px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .ach-path li {
+    min-height: 36px;
+  }
+}
+/* Legătura cu politica comercială (fișa produsului și „Cost de achiziție”) */
+.ach-hint {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  border-radius: var(--rec-radius-sm);
+  background: #fff6eb;
+  border: 1px solid #f3dcbd;
+  color: #6f470d;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+.ach-hint svg {
+  flex: none;
+  margin-top: 2px;
+}
+.purchase-ach > li > div {
+  gap: 2px;
+}
+
+/* Bunul de tipar (BAT) pe linia comenzii */
+.ach-bat {
+  margin-top: 6px;
+  padding: 7px 9px;
+  border: 1px solid var(--rec-border-soft);
+  border-left: 3px solid #d5d6d8;
+  border-radius: var(--rec-radius-sm);
+  background: var(--rec-bg-soft);
+  display: grid;
+  gap: 4px;
+  text-align: left;
+  white-space: normal;
+}
+.ach-bat.green {
+  border-left-color: #12b76a;
+}
+.ach-bat.amber {
+  border-left-color: #f79009;
+}
+.ach-bat.red {
+  border-left-color: #f04438;
+}
+.ach-bat-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ach-bat-head b {
+  font-size: 12px;
+  font-weight: 600;
+}
+.ach-bat-chip {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #f4f4f5;
+  color: #414347;
+}
+.ach-bat-chip.green {
+  background: #ecfdf3;
+  color: #067647;
+}
+.ach-bat-chip.amber {
+  background: #fffaeb;
+  color: #b54708;
+}
+.ach-bat-chip.red {
+  background: #fef3f2;
+  color: #b42318;
+}
+.ach-bat-note {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-bat-busy {
+  font-size: 11.5px;
+  color: #175cd3;
+}
+.ach-bat-files {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.ach-bat-files li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  min-width: 0;
+}
+.ach-bat-file {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.ach-bat-files a {
+  color: var(--rec-link);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.ach-bat-files small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.ach-bat-files .rec-btn.icon {
+  padding: 2px 4px;
+  min-height: 0;
+}
+.ach-bat-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+  gap: 6px;
+}
+.ach-bat-actions .rec-btn {
+  justify-content: center;
+}
+.ach-bat-actions .rec-btn {
+  font-size: 12px;
+  padding: 3px 9px;
+  min-height: 28px;
+}
+
+/* Prețul de achiziție față de politica comercială */
+.ach-kpi.tone-green {
+  box-shadow:
+    inset 3px 0 0 #2e8b57,
+    var(--rec-shadow);
+}
+.ach-kpis.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ach-pol-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  background: #eef6f0;
+  color: #1f6b3a;
+}
+.ach-pol-tag.up {
+  background: #fdecea;
+  color: #b3261e;
+}
+.ach-pol-tag.eq {
+  background: var(--rec-bg-soft);
+  color: var(--rec-text-weak);
+}
+.ach-table td small.ach-pol-hint,
+.ach-pol-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+  line-height: 1.4;
+}
+.ach-table td small.ach-pol-hint.up,
+.ach-pol-hint.up {
+  color: #9b2f1f;
+  font-weight: 600;
+}
+.ach-table td small.ach-pol-flag {
+  color: #b3261e;
+  font-weight: 600;
+}
+.ach-status-badges .ach-pol-tag {
+  margin-left: 2px;
+}
+.ach-cell-main.num .ach-pol-tag {
+  align-self: flex-end;
+  margin-top: 2px;
+}
+.ach-proposal .ach-pol-tag {
+  align-self: flex-start;
+  margin-top: 3px;
+}
+.ach-policy {
+  border: 1px solid #cfe0d6;
+  border-radius: var(--rec-radius);
+  background: #f6fbf8;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ach-policy.above {
+  border-color: #f0c8c2;
+  background: #fff8f6;
+}
+.ach-policy.none {
+  border-style: dashed;
+  border-color: var(--rec-border);
+  background: #fff;
+}
+.ach-policy-head {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  color: #2b6e4a;
+}
+.ach-policy.above .ach-policy-head {
+  color: #b3261e;
+}
+.ach-policy-head > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+  color: var(--rec-text);
+}
+.ach-policy-head small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.ach-policy-head .ach-link {
+  flex: none;
+  font-size: 12px;
+}
+.ach-policy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.ach-policy-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 8px 10px;
+  border-radius: var(--rec-radius-sm);
+  background: #fff;
+  border: 1px solid var(--rec-border-soft);
+  min-width: 0;
+}
+.ach-policy-grid small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.ach-policy-grid b {
+  font-size: 14.5px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.ach-policy-grid b.up {
+  color: #b3261e;
+}
+.ach-policy-grid b.down {
+  color: #1f6b3a;
+}
+.ach-policy .ach-warn,
+.ach-policy .ach-fine {
+  margin: 0;
+}
+.ach-policy-suggest {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+}
+.ach-policy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ach-rfq-sups {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 210px;
+  overflow-y: auto;
+  padding: 4px 8px;
+  border: 1px solid var(--rec-border-soft);
+  border-radius: var(--rec-radius-sm);
+}
+.ach-rfq-sups small {
+  color: var(--rec-text-weak);
+  font-size: 11.5px;
+}
+.ach-rfq-sups small.ach-rfq-noemail {
+  color: #9b2f1f;
+}
+.ach-rfq-result {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ach-rfq-result-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+.ach-rfq-result-head small {
+  flex: 1 1 160px;
+  min-width: 0;
+  color: var(--rec-text-weak);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.ach-pol-report {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ach-pol-report .ach-views {
+  padding: 0;
+}
+.ach-pol-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ach-pol-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) repeat(3, minmax(0, 1fr)) minmax(0, 1.3fr);
+  gap: 6px 12px;
+  align-items: start;
+  padding: 9px 4px 9px 8px;
+  border-top: 1px solid var(--rec-border-soft);
+  border-left: 3px solid transparent;
+  font-size: 12.5px;
+}
+.ach-pol-list > li.above {
+  border-left-color: #c8241c;
+}
+.ach-pol-name,
+.ach-pol-num {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.ach-pol-name .ach-link {
+  font-weight: 600;
+  text-align: left;
+}
+.ach-pol-name small,
+.ach-pol-num small {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.ach-pol-num b {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.ach-pol-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: flex-end;
+}
+.ach-pol-actions .rec-btn {
+  font-size: 12px;
+  padding: 3px 8px;
+  min-height: 28px;
+}
+.ach-pol-reco {
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--rec-bg-soft);
+  color: var(--rec-text-weak);
+}
+.ach-pol-report > .ach-link {
+  align-self: flex-start;
+}
+@media (max-width: 1100px) {
+  .ach-pol-list > li {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ach-pol-name,
+  .ach-pol-actions {
+    grid-column: 1/-1;
+  }
+  .ach-pol-actions {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 767px) {
+  .ach-kpis.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ach-views.ach-pol-tabs {
+    display: flex;
+  }
+  .ach-policy-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .ach-policy-grid > div:last-child {
+    grid-column: 1/-1;
+  }
+  .ach-policy-suggest {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

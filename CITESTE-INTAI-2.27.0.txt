@@ -1,0 +1,2539 @@
+ELECTRIC 2.27.0
+===============
+
+
+IMPORTANT · PE SERVER RULEAZĂ ÎNCĂ 2.17.0
+  Această arhivă conține tot ce s-a făcut de atunci (2.18.0, 2.19.0, 2.20.0,
+  2.20.1, 2.21.0, 2.22.0, 2.23.0, 2.24.0, 2.25.0, 2.26.0 și 2.27.0). Se urcă
+  doar ea, o singură dată, ca de obicei (pașii de la „ACTUALIZARE PRIN FTP”).
+  Nu trebuie instalate versiunile intermediare.
+
+
+2.27.0 · PRODUSE DIN CATALOAGE (ÎNCHIDERI, FOLII, SACI MENAJERI, PUNGI,
+         FLACOANE ȘI CANISTRE HDPE); CULORI CU ACELAȘI PREȚ; ACHIZIȚII
+         ÎN DOLARI, CU AMBALAREA ȘI TRANSPORTUL DE LA FURNIZOR; DUPLICAREA
+         PRODUSELOR; PREȚURILE DIN OFERTELE HDPE (DAP IAȘI)
+
+  Produse din cataloage (Costuri -> Produse -> butonul „Din cataloage”)
+  - Trei secțiuni, fiecare cu butonul „Adaugă”. Se poate apăsa de oricâte
+    ori: ce există deja (după denumire) se completează și nu se dublează;
+    nimic completat de voi (preț, furnizor, rețetă, utilaj, denumire) nu se
+    suprascrie. Rezultatul rămâne în ciornă până la „Salvează modificările”.
+  - Închideri: cele 36 de produse din lista de prețuri (existau în
+    platformă: se completează tipul, filetul, diametrul, bucățile pe cutie
+    și cutiile pe palet) și cele 25 din cataloage care lipseau (pompițe
+    24/410, FP-2500, FP-2700, NP-33, KY-40, pulverizator E-24, triggere
+    F-6000, FT-5400 și Berry cu spumare, capace PCO 1810 tethered, Flip Top
+    28 mm de 3000 buc/cutie, Disc Top 28, pardoseală, canistre 38 / 42 / 45
+    / 60 mm, detergent / balsam 38 / 48 / 50 mm și capacele D mic, D mare și
+    2 piese din oferta de flacoane HDPE). Capacele și mânerele: „Fabricat”;
+    pompițele, pulverizatoarele și triggerele: „Cumpărat” (comutatorul din
+    fișa produsului). Cele două „Maner BRC 38” fără observație devin CPP și
+    ELE. Bifa „Și culorile din catalog” adaugă și culorile.
+    De verificat de voi:
+      * mini-triggerele: în catalog F-5100 este pe 24 mm și F-5850 pe 28 mm;
+        în lista de prețuri F-5850 este pe 24/410 și F-5800 pe 28/410;
+      * F-5450: catalogul scrie 50 buc/cutie (probabil 500) — necompletat;
+      * triggerul Berry: catalogul nu scrie filetul (pus 28/410);
+      * „Capac 18/410” nu l-am legat de Flip Top 18 mm transparent din
+        catalog, iar mânerul de 48 mm din catalog nu l-am legat de niciunul
+        dintre cele trei (Harplast, CPP, Bericap);
+      * produsele cu observația CPP, Bericap sau Harplast par cumpărate de
+        la alți producători: dacă da, treceți-le pe „Cumpărat”.
+  - Ambalaje flexibile: grupele noi „Folii construcții · mini role” (rolă
+    și kg), „Folii construcții · tub de carton” (doar kg), „Folii UV pentru
+    solarii” (doar kg), „Folii stretch pentru paletare” (rolă și kg), „Huse
+    (capișoane) pentru paleți” (bucată și kg), „Saci menajeri pe rolă” (rolă
+    și kg); pungile alimentare intră în grupa existentă „Pungi alimentare la
+    set”. Grupele noi preiau traseul, minimele, ambalarea și adaosurile
+    grupei existente (Folii, Saci, Saci menajeri). 57 de produse cu
+    dimensiuni, grosime, saci pe rolă / bucăți pe set și culorile din
+    catalog (Mr Elephant cutie și rolă, Acasă și Industrial color și negru,
+    Recycle Bin, VEXY, mini role, folii pe tub, UV, stretch, capișoane,
+    pungi alimentare). Gramajul rezultă din dimensiuni și grosime și dă
+    aceleași grame pe rolă / pe metru ca în catalog. Materia primă este pusă
+    provizoriu după catalog (HDPE virgin, rLDPE color, rLDPE negru, LDPE),
+    până alegeți rețeta fiecărui produs. De verificat: grosimea pungilor
+    alimentare (catalogul nu o scrie; calculată din gramajul setului: 24,5 /
+    23,6 / 20,4 µm) și capișoanele („1270 + (2 × 560) × 880” luat ca lățime
+    1270, pliu lateral 560, lungime 880).
+  - Unitățile în care clientul și agentul pot oferta / comanda sunt cele ale
+    grupei (Ambalaje flexibile -> grupa -> Unități): debifați „kg” la o
+    grupă dacă nu vreți să se vadă prețul pe kg. Prețul se calculează mereu
+    pe kg; pe rolă / set / bucată = preț pe kg × kg într-o rolă / set /
+    bucată.
+  - Flacoane și canistre HDPE: 32 de flacoane și 16 canistre, fiecare gramaj
+    un produs separat (același volum, alt gramaj = mai rigid / mai moale),
+    în subcategoriile „Flacoane HDPE” și „Canistre HDPE”. Utilajul îl legați
+    voi în fișa fiecărui produs; materia primă vine din rețeta familiei
+    (Flacoane PE/PP -> Rețeta implicită, granula HDPE). Prețurile EXW și DAP
+    din ofertă sunt scrise în nota fiecărui produs.
+
+  Prețurile din ofertele HDPE (Politică comercială -> Politici comerciale ->
+  familia „Flacoane PE/PP” -> fila „Adaos pe produs”)
+  - Sunt pregătite „Oferta flacoane HDPE 2026” și „Oferta canistre HDPE
+    2026” (DAP Iași = camion inclus, județul Iași, fără TVA). „Preia
+    prețurile din ofertă” la amândouă: tabelul arată prețul de acum, prețul
+    dorit și adaosul care rezultă din costurile de acum (sub cost = roșu).
+    Categoria pusă implicit este Distribuitor: alegeți altă categorie
+    înainte de „Aplică adaosurile”, dacă oferta este pentru alta. Capacele
+    D mic, D mare și 2 piese: familia „Capace & mânere”, aceeași filă.
+  - Prețul nu se poate calcula până nu legați utilajul și ambalarea
+    (Ambalaje -> bucăți în sac / husă pe volum): până atunci rândurile arată
+    ce lipsește.
+
+  Culori cu același preț (fișa produsului: capace, mânere, pompițe,
+  triggere și ambalaje flexibile -> „Culori · același preț”)
+  - Fiecare culoare este un produs (se ofertează, apare în portal și în
+    comenzi), cu prețul produsului de bază: orice culoare are același preț.
+    Costurile, furnizorul și adaosurile se completează doar la produsul de
+    bază; culorile îl urmează automat. În Produse culorile nu apar ca rânduri
+    separate. Clic pe culoare = activă / inactivă; × = ștergere. Culorile din
+    catalog se adaugă cu un clic („Din catalog: + Galben …”).
+
+  Achiziții: dolari, ambalare și transport de la furnizor (ca la preforme)
+  - Moneda prețului furnizorului: lei, € sau $. Cursul dolarului:
+    Costuri -> Cheltuieli -> Curs & costuri generale -> „Curs dolar”.
+  - Costuri de achiziție -> produsul -> „Ambalarea și transportul de la
+    furnizor”: transportul inclus în preț sau separat, bucăți într-o cutie,
+    cutii pe palet, paleți într-un transport și costul unui transport (€, $
+    sau lei). Transportul pe bucată = costul transportului ÷ bucățile dintr-un
+    transport; se adaugă la costul de achiziție și se vede în fișa de calcul.
+
+  Duplicarea produselor (fișa produsului -> „Duplică”)
+  - De exemplu un flacon HDPE cu alt gramaj: copia păstrează rețeta,
+    utilajul, ambalarea și politica; schimbați gramajul (denumirea „· 50 g”
+    se actualizează) și, dacă este cazul, rețeta.
+
+  Verificare: Administrare -> Verificare date & calcule: 0 erori, prețurile
+  din browser identice cu cele de pe server (inclusiv culorile, dolarii și
+  transportul de la furnizor). Pozele la produse vor veni într-o versiune
+  viitoare.
+
+  Baza de date NU se modifică (aceleași tabele). Pachetul de laptop are
+  aceeași versiune: ELECTRIC-laptop-2.27.0.zip.
+
+
+2.26.0 · ADAOSUL DIN PREȚUL DORIT (BORCANE PET: DISTRIBUITOR, ILFOV,
+         CAMION INCLUS); PREȚURILE TUTUROR CATEGORIILOR UNA LÂNGĂ ALTA;
+         PREVIZUALIZAREA ȘI FIȘA DE CALCUL FĂRĂ CLIENT (ADMINISTRATOR)
+
+  Adaosul din prețul dorit (Politică comercială -> Adaos pe produs)
+  - Panoul nou „Adaos din prețul dorit”: alegi categoria, județul și
+    transportul, scrii prețul final fără TVA la fiecare produs, iar
+    platforma calculează adaosul propriu al produsului din costurile de
+    acum, ca prețul să iasă exact.
+  - La Borcane PET sunt pregătite prețurile din „Oferta Borcane PET 2026”
+    (Distribuitor, Ilfov, camion inclus, fără TVA, cu capac):
+      1 L · 60 g    2,07 lei      8 L  · 145 g   3,83 lei
+      1,5 L · 60 g  2,40 lei      10 L · 155 g   4,38 lei
+      2 L · 75 g    2,43 lei      15 L · 220 g   8,67 lei
+      3 L · 83 g    2,62 lei      20 L · 220 g   9,77 lei
+      5 L · 98 g    3,17 lei
+    Pașii (o singură dată, după urcarea arhivei):
+      1. Politică comercială -> Politici comerciale -> Familia „Borcane PET”
+         -> fila „Adaos pe produs”.
+      2. „Preia prețurile din ofertă”: tabelul arată prețul de acum, prețul
+         dorit și adaosul calculat la fiecare borcan.
+      3. „Aplică adaosurile”, apoi „Salvează modificările” și „Activează
+         ediția”. În tabelul „Adaosuri proprii produselor” apare adaosul la
+         Distribuitor (marcat cu roșu deschis).
+  - Adaosul se pune ca adaos propriu al produsului, la Distribuitor: nu mai
+    vine din județ sau din familie și are prioritate și față de pragurile
+    cantitative. În alte județe prețul distribuitorului diferă doar prin
+    transport. Celelalte categorii rămân pe politica lor (verificați-le în
+    Prețuri & ofertare, cu coloanele de mai jos).
+  - Borcanele care nu se găsesc (alt volum sau alt gramaj decât în ofertă)
+    sunt arătate deasupra tabelului; prețul lor se scrie de mână, la
+    produsul potrivit.
+  - Adaosul este un procent peste cost: dacă se schimbă costurile
+    (preforme, capac, energie, transport), prețul se mișcă. Se recalculează
+    oricând din același panou.
+
+  Prețuri & ofertare (administrator)
+  - „Simplu · listă generală”: bifezi categoriile (Reprezentant,
+    Distribuitor, Producător mare, mediu, mic, Persoană fizică) și apare
+    câte o coloană de preț pentru fiecare, una lângă alta. La schimbarea
+    județului sau a transportului prețurile se recalculează pe loc. Pe
+    telefon fiecare produs este un card cu prețurile categoriilor.
+  - Administratorul previzualizează listele (PDF) și fără client, pentru
+    verificări. Emiterea listei cere în continuare clientul din Clienți;
+    pentru agenți nu se schimbă nimic (clientul rămâne obligatoriu).
+  - „fișa de calcul ↗” de sub fiecare preț deschide Fișa de calcul a
+    produsului, pe categoria coloanei (înainte nu se deschidea).
+
+  Baza de date NU se modifică (aceleași tabele). Pachetul de laptop are
+  aceeași versiune (pentru 2.26.0 era ELECTRIC-laptop-2.26.0.zip).
+
+
+2.25.0 · TOATĂ PLATFORMA PE LAPTOP, FĂRĂ INTERNET; COPIA COMPLETĂ
+         (TOATE DATELE ȘI DOCUMENTELE) ÎNTRE SERVER ȘI LAPTOP
+
+  Pe laptop rulează acum toată platforma, exact ca pe server
+  - Pachetul separat ELECTRIC-laptop (acum 2.27.0; Windows 10/11): se
+    dezarhivează, dublu-clic pe INSTALEAZA.bat, apoi iconița
+    „ELECTRIC (laptop)” de pe Desktop deschide platforma direct, într-o
+    fereastră Edge. Fără internet, fără Docker sau XAMPP, fără conturi în
+    alte aplicații. Pașii sunt în CITESTE-LAPTOP.txt din pachet.
+  - Pe laptop sunt toate paginile: politica comercială, ofertarea,
+    clienții, portalurile, achizițiile, documentele, conturile. Autentificarea
+    se face cu același utilizator și aceeași parolă ca pe server. Sus apare
+    eticheta „Laptop”.
+  - Fără internet nu merg pe laptop: verificarea CUI la ANAF, trimiterea
+    e-mailurilor și asistentul AI.
+
+  Copia completă (Administrare -> Export & import, primul panou)
+  - „Exportă copia completă”: un singur fișier .electric-copie cu TOT
+    (conturile cu parolele lor, edițiile, ofertele, clienții, comenzile,
+    cererile din portal, achizițiile, documentele clienților, documentația
+    produselor, setările și fișierele încărcate). Se scrie pe bucăți: merge
+    și cu sute de MB de documente (poate dura un minut).
+  - „Importă copia completă”: fișierul se încarcă pe bucăți, se verifică
+    (suma de control), apoi se vede ce conține față de ce este aici
+    (utilizatori, ediții, oferte, clienți, comenzi, achiziții, documente,
+    fișiere). După confirmare se face automat o copie de siguranță a
+    datelor de aici (se păstrează ultimele 3, cu „Descarcă” și
+    „Restaurează”), apoi totul se înlocuiește cu copia.
+  - Dacă pe server s-a schimbat ceva după ce datele au plecat pe laptop
+    (o ofertă, un client, o cerere din portal), importul o spune înainte:
+    „se pierd: Oferte, Clienți …”. La fel pe laptop, pentru modificările
+    care nu au fost duse pe server.
+  - Nu se mută: setările de e-mail și cheia AI (rămân cele ale fiecărei
+    instalări), sesiunile deschise, cheia instalării (settings.key).
+  - Exportul vechi „.electric.json” (fără fișiere) și exportul ediției
+    (.electric-editie.json) rămân, mai jos pe aceeași pagină.
+
+  Pe server, în folderul de date (data_dir) apar:
+    copii-complete   copiile de siguranță făcute înainte de import
+                     (ultimele 3; fiecare cât toate datele)
+    transfer-tmp     fișierele de lucru ale exportului / importului
+                     (se șterg singure: la „Renunță”, la importul următor
+                     sau după o zi)
+    instanta.id, sursa.json   de unde au venit datele (pentru avertismente)
+  Atenție la spațiul de pe server: fiecare copie de siguranță are cât
+  toate documentele încărcate, iar un import are nevoie, cât durează, de
+  încă o dată mărimea copiei.
+
+  Baza de date NU se modifică (aceleași tabele, aceeași schemă).
+
+
+2.24.0 · CHELTUIELILE PRODUSELOR PE CARE SE APASĂ (DIN CE SE COMPUN,
+         UNDE SE MODIFICĂ); FIECARE PREȚ CALCULAT CU LEGĂTURI; EXPORT /
+         IMPORT AL EDIȚIEI (LUCRU PE CALCULATOR); DOCUMENTE: CONTRACTE CU
+         ȘABLOANE, REVIZII ȘI ACTE ADIȚIONALE; PORTALUL: FIRMA, PUNCTELE DE
+         LUCRU, DOCUMENTELE ȘI TERMENUL DE PLATĂ
+
+  Cheltuielile din tabelul de prețuri (Costuri -> Produse, toate familiile)
+  - Toate cheltuielile sunt coloane, la fiecare produs: materie primă,
+    salarii, bonuri de masă, energie, amortizare mașină, indirecte,
+    ambalare (sac, tăviță, cutie, stretch, palet, taxe). Ce lipsește
+    rămâne 0, marcat „de completat”.
+  - Clic pe orice valoare: fereastra arată din ce se compune (ex. Energie
+    = 38 kW × 1,10 lei/kWh ÷ 2.400 buc/oră) și are legături directe spre
+    Personal, Energie, fișa utilajului (operatori, consum, „Amortizare +
+    întreținere”, producția bună pe oră), traseul familiei, ambalarea
+    familiei, rețeta, materia primă sau Curs & costuri generale. Legătura
+    deschide pagina cu cursorul în căsuța valorii.
+  - Clic pe un 0 (ex. ambalarea): legătura duce acolo unde se completează.
+  - Prețul de fabrică incomplet rămâne aproximativ („≈”), cu eticheta
+    „incomplet”; clic pe ea = ce lipsește, cu legătura. Erorile nu mai
+    apar la sfârșitul rândului: cheltuielile calculate rămân în tabel.
+  - La fel în fișa produsului (Defalcare) și la reperele din Injecție
+    (fiecare rând al defalcării se poate apăsa).
+
+  Fiecare preț calculat duce la valorile din care se calculează
+  - Valorile calculate (subliniate cu puncte) se pot apăsa: fereastra
+    arată formula, valorile folosite și legăturile spre căsuțele lor.
+  - Preforme & furnizori: la Capace de borcane bucățile pe palet,
+    transportul pe bucată și costul complet (ex. transport = costul cursei
+    × curs ÷ bucăți / cutie × cutii / palet × paleți); în fișa „Baxare și
+    transport” a capacului; în oferta preformei la furnizor (achiziție /
+    1.000 buc, transport / bucată, la Focșani).
+  - Cheltuieli: prețul în lei al materiilor prime, prețul rețetelor,
+    costul de ambalare pe bucată (sac, tăviță, mini) pe fiecare volum,
+    cutia și paletul complet la flexibile, transportul pe kg la flexibile,
+    transportul Pallex pe bucată la flacoane și borcane.
+  - Utilaje: costul de producție (oameni, energie, amortizare,
+    productivitate). Ambalaje flexibile: costul fiecărui pas din traseu.
+  - Fișa produsului: prețul pe kg / rolă / bucată la flexibile,
+    transportul Pallex, capacul și mânerul la persoane fizice, costul de
+    achiziție în lei pe unitate.
+  - Ofertare -> liste de prețuri: administratorul are sub fiecare preț
+    „fișa de calcul ↗” (Analiza costurilor, cu legătura fiecărei valori).
+
+  Export / import al ediției (Administrare -> Export & import)
+  - „Ediția (politica) · lucru offline”: „Exportă ediția” salvează
+    revizia aleasă într-un fișier .electric-editie.json (cheltuieli,
+    produse, utilaje, preforme, politici, rețete, transport). La import
+    fișierul se verifică (versiunea, suma de control), apoi se vede ce se
+    schimbă față de revizia de lucru; după confirmare, „Preia în revizia
+    de lucru”, apoi „Salvează modificările” și activarea, ca de obicei.
+  - Așa se lucrează pe calculator, fără internet, și se aduc apoi
+    modificările pe server (din 2.25.0: „LUCRU PE LAPTOP”).
+  - „Toate datele (copie completă)” rămâne ca înainte.
+
+  Meniul „Documentație” se numește acum „Documente”
+  - Sub-capitole: Documentație tehnică (dosarele produselor, șabloanele,
+    rapoartele, documentele generale — ca până acum), Contracte și clienți
+    (Contracte, Documentele clienților), Jurnal și setări („Setări
+    documente”). Drepturile din Conturi și acces se numesc tot „Documente”.
+
+  Contractele (Documente -> Contracte)
+  - Șabloane și revizii: textul contractului se scrie aici (titlu,
+    preambul, articole), cu același font ca celelalte documente, îngroșate
+    doar titlurile. Câmpurile automate ({{client}}, {{cuiClient}},
+    {{adresaClient}}, {{puncteLucru}}, {{termenPlata}}, {{conditiiPlata}}
+    etc.) se completează din fișa clientului. „PDF exemplu” arată ciorna;
+    „Publică revizia N” cere o notă cu ce se schimbă (de la revizia 2).
+  - Lista: toți clienții activi, cu termenul de plată, contractul, revizia
+    și ce e de semnat. Butoanele: „Contracte pentru clienții cu termen de
+    plată” (numerotate CTR-0001, CTR-0002…), „Acte adiționale pentru
+    revizia N” (pentru clienții cu contract pe o revizie mai veche: actul
+    arată articolele modificate, adăugate și scoase), „Trimite ciornele în
+    portal” și „Pe e-mail”.
+  - Jurnalul fiecărui document: emis, trimis (portal / e-mail, către
+    cine), deschis de client, semnat, semnat pe hârtie, anulat. Un document
+    semnat nu se mai anulează: se face act adițional.
+  - Semnarea în portal: clientul citește documentul, scrie numele și
+    funcția și bifează acceptarea (acceptare electronică, internă, ca la
+    DocuSign). Se păstrează data, IP-ul, browserul și amprenta
+    conținutului; la semnare primiți un e-mail. Contractele semnate pe
+    hârtie se marchează cu „Semnat pe hârtie”.
+  - Textul de pornire al șablonului este doar un model: verificați-l
+    (eventual cu juristul) înainte de a publica revizia 1.
+
+  Clienți: termenul de plată, documentele, punctele de lucru
+  - Fișa clientului (administrator): „Termen de plată (zile)” și
+    „Condiții de plată”. Apar în fișă, în contract și în portal.
+  - File noi în fișa clientului: „Documente” (contract, acte adiționale,
+    certificat CUI, documentație tehnică, alte documente; încărcate de
+    echipă sau de client; fiecare vizibil în portal sau doar intern) și
+    „Puncte de lucru”.
+  - Documente -> Documentele clienților: toate documentele, pe client și
+    pe tip.
+
+  Portalul clienților
+  - Prima pagină și „Contul firmei”: termenul de plată agreat, evidențiat,
+    și anunțul „documente de semnat”.
+  - Meniul „Documente” (în locul „Documentației”): Contracte (de semnat /
+    semnate, cu PDF), Documentele firmei (certificatul CUI și alte
+    documente: clientul le încarcă singur, PDF, imagine, Word sau Excel,
+    până la 30 MB) și Documentație tehnică (ca până acum).
+  - Contul firmei: sediul social de la ANAF (automat) și punctele de
+    lucru, pe care clientul le adaugă și le modifică singur.
+
+  Ce trebuie făcut după actualizare
+   1. Documente -> Contracte -> Șabloane și revizii: citiți și adaptați
+      textul contractului (eventual cu juristul), apoi „Publică revizia 1”.
+   2. Clienți: completați termenul de plată la clienții cu contract.
+   3. Documente -> Contracte: „Contracte pentru clienții cu termen de
+      plată”, verificați un PDF, apoi trimiteți-le în portal sau pe e-mail.
+   4. Costuri -> Produse: verificați coloanele; completați ce e marcat
+      „de completat” (clic pe valoare = locul unde se completează).
+
+  Baza de date NU se modifică: contractele, șabloanele și documentele
+  clienților sunt rânduri în tabela de setări (cdoc:…), iar fișierele
+  încărcate stau în folderul de date, subfolderul „documente-clienti”
+  (creat automat). Termenul de plată și punctele de lucru sunt în fișa
+  clientului și intră în exportul complet; contractele și documentele
+  clienților rămân pe server (ca documentația produselor).
+
+
+2.23.0 · COSTUL DE PRODUCȚIE AL UTILAJELOR (OAMENI + ENERGIE, PE KG ȘI PE
+         1.000 BUC); FIȘA UTILAJULUI DUPĂ TIP; SALVEAZĂ ȘI X MEREU SUS;
+         PREȚUL INCOMPLET CU SALT LA CĂSUȚA DE COMPLETAT; FĂRĂ ASISTENTUL
+         DE FORMULE
+
+  Costul de producție al utilajelor (Costuri -> Utilaje)
+  - Costul nu se mai introduce: se calculează din operatorii și consumul
+    utilajului, cu salariul, bonul de masă și tariful energiei din
+    Cheltuieli (cu valorile proprii ale secției, dacă există):
+      oameni      = operatori × (salariu ÷ zile ÷ ore + bon ÷ ore)
+      energie     = consum (kW) × tarif (lei / kWh)
+      cost pe oră = oameni + energie (+ amortizarea, doar dacă e completată)
+      cost pe kg (sau pe 1.000 buc) = cost pe oră ÷ producția bună pe oră
+  - Coloana nouă „Cost producție” din tabel arată costul pe kg (extrudere,
+    sudeze) sau pe 1.000 buc (PET, injecție, suflare) și costul pe oră. În
+    fișa utilajului, „Cost de producție (calculat)” arată fiecare
+    componentă, cu legături spre Personal și Energie.
+  - Familiile de utilaje au costul „utilajului mediu”, pe kg / 1.000 buc;
+    pașii din traseul ambalajelor flexibile arată costul lor pe oră și
+    pe kg.
+  - Cheltuielile indirecte nu intră aici: se adaugă la produs, în formula
+    lui (ca până acum).
+
+  Amortizare + întreținere (opțională)
+  - Câmpul „Cost orar mașină … se folosește la capace și mânere” se
+    numește acum „Amortizare + întreținere (opțional)”, în lei pe oră de
+    funcționare. Necompletat (sau 0): nu intră în calcul. Completat: se
+    adaugă la costul produselor fabricate pe utilaj, la toate familiile
+    (acum și la PET, borcane și flacoane suflate). În tabelul de prețuri
+    coloana „Cost utilaj” se numește „Amort. mașină”.
+  - La familiile de utilaje amortizarea este media (utilajele fără ea
+    contează cu 0).
+
+  Fișa utilajului după tipul lui
+  - Cavitățile și stațiile apar doar la mașinile de injecție, PET
+    (automate, semiautomate) și extrudare-suflare (flacoane PE / PP), nu
+    la extruderele de folie, sudeze sau utilități.
+  - Utilitățile (compresoare, răcitoare): fără producție, fără amortizare
+    și fără cost de producție (costul lor intră în indirecte).
+  - Un utilaj din „Alte utilaje” pus într-o categorie standard ia tipul
+    categoriei.
+
+  Salvează și X mereu sus, în toate ferestrele
+  - În toate ferestrele (produs, utilaj, familie de utilaje, client,
+    furnizor, preformă, comandă, documente, rapoarte etc.) butonul de
+    salvare și X rămân lipite sus la derulare: nu mai trebuie derulat
+    înapoi. Unde modificările intră în ediția politicii, butonul de sus
+    este „Salvează” (ediția) și devine „Salvat” după salvare.
+  - Portalul furnizorilor: „Trimite” / „Salvează” și X sus în propunerea
+    de preț și în fișa contactului. Portalul clienților: X rămâne sus în
+    fișa produsului și în evoluția prețului.
+
+  Prețul care nu se poate calcula încă
+  - Când lipsește o valoare (ex. ambalarea familiei Folii la o folie la
+    kilogram), prețul de fabrică apare cu „≈” și cu toate componentele
+    deja calculate (materie primă, salarii, bonuri, energie, amortizare,
+    indirecte), iar dedesubt „Incomplet: …”. Clic pe mesaj = salt direct
+    în căsuța de completat, cu cursorul în ea (ex. Cheltuieli -> Ambalare
+    -> Ambalaje flexibile -> Folii, „kg / cutie”). După completare prețul
+    apare întreg.
+  - La fel în fișa produsului (Preț de fabrică), în Defalcare și în Fișa
+    de calcul („Preț incomplet”, cu legătura spre valoarea lipsă).
+  - Prețul incomplet se vede doar intern, pentru verificare: în oferte,
+    liste și portaluri produsul rămâne fără preț până la completare.
+
+  Asistentul de formule
+  - „Asistent formule” nu mai apare nicăieri (meniu, Produse, Fișa de
+    calcul); analiza cu AI din Fișa de calcul, legată de el, este și ea
+    ascunsă. Formula se vede și se scrie în fișa produsului; legătura
+    „Formula” din Fișa de calcul deschide fișa produsului. Formulele
+    salvate rămân și se calculează la fel.
+
+  Verificare date & calcule
+  - Secțiune nouă „Utilaje și familii de utilaje”: produse pe utilaje fără
+    secția lor sau pe utilități, pași de traseu pe un utilaj de alt tip
+    (ex. extrudarea pe o sudeză), familii care amestecă tipuri de utilaje
+    sau unități de producție, utilaje folosite la preț fără operatori,
+    consum sau producție, coduri de utilaj repetate. Clic = utilajul sau
+    familia.
+
+  Alte remedieri
+  - Telefon: în tabelul de prețuri numele produsului ocupă tot rândul
+    cardului (nu se mai rupe pe litere); prețul incomplet la fel.
+  - Avertismente PHP eliminate (Achiziții: moneda, regimul de TVA,
+    exportul furnizorilor; ambalarea în calculul prețului).
+
+  Ce trebuie făcut după actualizare
+   1. Costuri -> Utilaje: verificați operatorii, consumul și producția
+      bună pe oră; costul pe kg / 1.000 buc apare singur. Completați
+      amortizarea doar unde o aveți.
+   2. Atenție: dacă ați completat „Cost orar mașină” la mașini PET,
+      borcane sau flacoane suflate, acum intră în preț (ca amortizare).
+      Verificați prețurile și ștergeți valoarea unde nu o doriți.
+   3. Verificare date & calcule: secțiunea „Utilaje și familii de
+      utilaje”. Salvați și activați ediția.
+
+  Baza de date NU se modifică: costul se calculează din datele existente;
+  amortizarea este același câmp ca înainte (hourlyCost).
+
+
+2.22.0 · FAMILII DE UTILAJE (MEDIA PENTRU OFERTĂ, UTILAJUL ANUME PENTRU
+         NEGOCIERE); PRODUSE LA KILOGRAM ȘI REPERE PE POLITICA PE KG
+
+  Familii de utilaje (Costuri -> Utilaje, sus: „Familii de utilaje”)
+  - Utilajele se pun în familii: extrudere, sudeze, mașini PET, mașini de
+    injecție, extrudare-suflare etc. „Familii din categorii” le face
+    dintr-un clic (câte o familie pe categorie), „Familie din selecție”
+    din utilajele bifate, „Familie nouă” cu alegerea utilajelor pe
+    categorii.
+  - Pentru fiecare familie se vede media: productivitatea (kg/oră, buc/oră),
+    operatorii, consumul (kW) și costul orar, cu câte utilaje au valoarea
+    completată (ex. „2 din 3”). Media este aritmetică, din utilajele active
+    ale familiei; utilajele inactive nu intră în medie.
+  - „Folosită la” arată membrii familiei (clic = fișa utilajului) și toate
+    produsele și pașii de traseu care o folosesc (clic = produsul).
+  - O familie folosită de produse nu se poate șterge (aplicația spune unde
+    e folosită); un utilaj șters iese automat din familii.
+
+  Produsul pe familie sau pe utilaj anume (Produse)
+  - PET, borcane, flacoane suflate: în coloana „Utilaj și producție” lista
+    are întâi familiile („Familia PET automate · medie 4 utilaje”), apoi
+    utilajele. Pe familie, productivitatea, operatorii și consumul sunt media
+    familiei (sau valorile proprii ale produsului, dacă le completați);
+    butonul „Preia media familiei” revine la medie.
+  - Injecție (capace, mânere, pompițe): mașina sau familia de mașini. Pe
+    familie, ciclul este al reperului (matrița), iar operatorii, consumul și
+    costul orar sunt media mașinilor familiei. În fișa reperului se alege
+    tot acolo („Mașina sau familia”).
+  - Ambalaje flexibile: fiecare pas al traseului (extrudare, imprimare,
+    sudare) se pune pe o familie de utilaje sau pe un utilaj, în traseul
+    familiei flexibile sau pe rândul produsului.
+  - Sub fiecare alegere apare legătura spre familie / utilaj (clic = Utilaje,
+    cu familia deschisă). Din fișa unui utilaj, „Unde se folosește” arată
+    produsele directe, prin familie și pașii flexibili.
+
+  Negocierea pe utilaj anume
+  - Prețul de listă (oferta comercială) folosește media familiei. La
+    ofertare, în „Preț negociat”, apare prețul calculat pe fiecare utilaj al
+    familiei: un clic pe un utilaj sub listă completează prețul și motivul
+    („Calculat pe utilajul PMA5 (familia PET automate)”). Utilajele peste
+    listă nu se pot alege. Regulile negocierii (minimul la renegociere,
+    drepturile) sunt aceleași.
+  - În Fișa de calcul, „Pe utilaj anume · pentru negociere” arată același
+    preț pe fiecare utilaj, față de medie.
+
+  Produse la kilogram și politica de preț pe kg (Ambalaje flexibile)
+  - În fișa produsului flexibil: „Reper cu dimensiuni” sau „La kilogram”.
+    La kilogram nu se mai cer grosimea și lățimea: alegeți rețeta (sau
+    amestecul), imprimarea și traseul de utilaje, iar prețul se calculează
+    pe kilogram. Opțional, greutatea rolei: produsul se ofertează atunci și
+    pe rolă (preț pe rolă = preț pe kg × kg pe rolă).
+    Exemplu: „Folie termocontractibilă LDPE”, rețeta LDPE, extrudere.
+  - Reperele cu dimensiuni (lățime, grosime, gramaj, lungimea sau greutatea
+    rolei) pot lua prețul pe kg din produsul la kilogram al familiei:
+    „Prețul pe kilogram: Din produsul la kg …”. Amestecul este al produsului
+    la kg, iar reperul dă doar greutatea: preț pe bucată / rolă = preț pe kg
+    × kg pe bucată / rolă. Un reper nou dintr-o familie care are produs la
+    kg pornește direct pe politica pe kg; „Calculat pe reper” revine la
+    calculul pe traseul reperului.
+  - Când schimbați amestecul produsului la kg, reperele lui îl preiau. În
+    fișa produsului la kg se văd reperele care își iau prețul din el; în
+    tabelul Produse reperul arată legătura spre produsul la kg.
+  - La ofertare (agenții): în „Reper flexibil configurat”, la un reper nou,
+    câmpul „Prețul pe kilogram” alege implicit politica pe kg a familiei
+    (același tip de imprimare). Agentul introduce dimensiunile și oferă
+    clientului pe kg sau pe rolă / bucată; la fel la „Produs al clientului”.
+    Reperele configurate înainte (ale clienților, din oferte) rămân
+    calculate pe reper, cu aceleași prețuri negociate și același istoric;
+    se trec pe politica pe kg doar dacă alegeți asta în „Prețul pe
+    kilogram”. Prețul pe kg se ia doar dintr-un produs „La kilogram”.
+  - Un client poate primi aceeași ofertă cu poziții pe kg (produsul la kg)
+    și pe rolă (reperele cu dimensiuni).
+
+  Ce trebuie făcut după actualizare
+   1. Costuri -> Utilaje: completați productivitatea, operatorii, consumul
+      și costul orar la utilaje, apoi „Familii din categorii” (sau familiile
+      voastre). Verificați mediile.
+   2. Produse: alegeți familia de utilaje la produsele (sau pașii) unde
+      vreți media; produsele rămân pe utilajul lor până le schimbați.
+   3. Ambalaje flexibile: faceți produsele la kilogram (politica pe kg) și
+      legați de ele reperele cu dimensiuni. Salvați și activați ediția.
+
+  Baza de date NU se modifică: familiile de utilaje, produsele la kg și
+  legăturile stau în ediția politicii (machineGroups, perKg, priceFromId).
+
+
+2.21.0 · TEMA PLATFORMEI INJECȚIE ÎN PLATFORMĂ ȘI ÎN PORTALURI;
+         CONTURI ȘI ACCES (COLEGI, CLIENȚI, FURNIZORI)
+
+  Tema (aceeași cu platforma Injecție · Capace)
+  - Platforma: numele aplicației cu majuscule în bara de sus, meniul pe file
+    cu pictograme și fila activă subliniată cu roșu, fontul Inter (aceeași
+    literă pe Windows, iPhone și Android), carduri cu titlul pe o bandă
+    gri, tabele compacte (antet gri, rânduri de 13 px), butoane și câmpuri
+    de 32 px, insigne rotunde, dialoguri cu colțuri de 12 px. Nicio funcție
+    nu s-a schimbat sau eliminat. Pe telefon și tabletă rămân țintele de
+    atingere mari și câmpurile de 16 px.
+  - Privirea de ansamblu are sus indicatorii, ca în Injecție: oferte emise,
+    clienți (și câți sunt de completat), produse cu preț calculat, preforme
+    cu cost, achiziții de aprobat și ediția activă a politicii. Fiecare
+    indicator deschide pagina lui. Harta fluxului de lucru rămâne dedesubt.
+  - Portalul clienților și portalul furnizorilor în aceeași temă: bara de
+    sus albă cu numele portalului, meniul pe file cu pictograme sub ea (pe
+    telefon rămâne bara de jos cu file), antetul fiecărei pagini cu
+    pictograma secțiunii, indicatori cu cifra mare, carduri cu bandă gri la
+    titlu, liste compacte, filtre pe pastile, autentificarea ca în Injecție
+    (stânga logo-ul mare, dreapta formularul). Conținutul și funcțiile
+    portalurilor sunt aceleași.
+
+  Conturi și acces (Administrare -> Conturi și acces, doar administratorul)
+  - Toate conturile într-o singură listă: colegii, clienții cu cont în
+    portalul clienților și furnizorii cu cont în portalul furnizorilor, cu
+    accesul fiecăruia, starea (activ / invitat / oprit), „conectat acum” și
+    ultima intrare. Filtre pe tip și pe stare, căutare.
+  - Colegii: rolul (administrator / agent), dacă ofertează, dacă pot negocia
+    sub politică, rolul în Achiziții și în Documentație, conturile limitate
+    la un singur modul („doar Achiziții”, „doar Documentație”), ofertele
+    emise. Din fișa de acces (butonul „Acces” sau clic pe rând): schimbați
+    rolul, dați sau retrageți negocierea sub politică, accesul la Achiziții
+    și la Documentație, puneți o parolă nouă, dezactivați sau activați
+    contul. „Coleg nou” creează un cont. Propriul rol nu se poate schimba
+    (rămâne mereu un administrator). Orice schimbare de rol sau de acces
+    închide sesiunile colegului (se autentifică din nou) și apare în
+    jurnal (Echipă & acces -> Activitate recentă).
+  - Clienții: retrimiterea invitației (cu linkul de activare afișat când
+    e-mailul nu poate pleca), oprirea și repornirea accesului, fișa
+    clientului. Clienții fără cont apar separat, cu ce lipsește pentru
+    invitație (e-mailul clientului, CUI-ul verificat la ANAF) și butonul
+    „Invită în portal”.
+  - Furnizorii: invitația, oprirea și repornirea accesului (la repornire
+    furnizorul intră cu aceeași parolă), fișa furnizorului. Furnizorii
+    activi fără cont apar separat, cu „Creează cont” (e-mailul, persoana de
+    contact, invitația pe e-mail).
+  - Ultima intrare a colegilor se notează de acum înainte (la conturile
+    existente apare „—” până la prima autentificare după actualizare).
+  - Pagina „Echipă & acces” rămâne, cu jurnalul activității.
+
+  Ce trebuie făcut după actualizare
+   1. Administrare -> Conturi și acces: verificați accesul fiecărui coleg,
+      client și furnizor; opriți conturile care nu mai trebuie să intre.
+
+  Baza de date NU se modifică: datele noi stau în tabela settings
+  (ulogin:<cont> = ultima intrare a colegului).
+
+
+2.20.1 · PORTALUL: O SINGURĂ OFERTĂ (ULTIMA REVIZIE) ȘI AMBALAREA VIZIBILĂ;
+         ACHIZIȚII LEGAT AUTOMAT DE POLITICA COMERCIALĂ; RAPOARTELE ȘI
+         DOSARELE SACILOR GATA; FOTOGRAFIILE DOZELOR LA REZOLUȚIE MARE
+
+  Portalul clienților
+  - O ofertă și reviziile ei apar clientului ca un singur document: ultima
+    revizie, cu toate pozițiile, un singur PDF. Reviziile anterioare rămân
+    doar ca istoric („Revizii anterioare”, fiecare cu PDF-ul ei).
+  - Revizia cumulează: o ofertă nouă pentru un client care are deja oferte
+    pornește întotdeauna din ultima lui ofertă (toate pozițiile) și se
+    adaugă produsele noi; serverul refuză o ofertă paralelă.
+  - Ambalarea aleasă în ofertă (sac / husă, tăviță standard, tăviță mini)
+    apare clientului la pozițiile ofertei, pe cardurile din „Produsele
+    mele” și în fișa produsului; prețul de azi se calculează pe aceeași
+    ambalare.
+  - Evoluția prețului: o revizie din aceeași zi, la același preț, nu mai
+    dublează punctul din grafic.
+
+  Achiziții legat automat de politica comercială (datele se introduc o
+  singură dată)
+  - Ce adăugați în politica comercială apare singur în Achiziții, legat de
+    elementul din politică: furnizorii de preforme (la Furnizori),
+    preformele cu tarifele furnizorilor (ca prețuri active), materiile
+    prime ale flexibilelor și masterbatch-ul, capacele cumpărate, produsele
+    cumpărate (închideri, dozatoare, capacele dozelor) și ambalajele din
+    Cheltuieli (folie pentru sac / husă, stretch, tăviță, palet). Se preiau
+    și elementele din ediția de lucru, înainte de publicare.
+  - În ofertare elementele sunt generale (de ex. „Masterbatch (colorant)”);
+    în Achiziții colega face variante particulare din fișa produsului,
+    butonul „Variantă” (culoare, cod RAL / Pantone, codul intern). Varianta
+    rămâne legată de același element din politică (prețul țintă, aprobarea
+    peste politică).
+  - Nimic nu se dublează și nimic nu se șterge din Achiziții. Un element
+    șters sau un tarif arhivat în Achiziții nu se mai preia; o denumire sau
+    un preț schimbat de colegă rămâne al ei; tariful preluat se actualizează
+    singur doar cât timp nu a fost modificat în Achiziții.
+  - Furnizorii preluați au marcajul „din politica comercială”: completați
+    CUI-ul, e-mailul pentru comenzi și persoana de contact. „Sincronizează
+    acum” (Materiale & produse, Furnizori) face preluarea imediat.
+
+  Documentația produselor
+  - Rapoartele de încercări IBA București din arhiva primită sunt deja în
+    platformă, ca PDF-uri originale (aceiași octeți): 1103 și 1166 (HDPE),
+    1104 și 1167 (LDPE / rLDPE), 4659 (PFAS, cu anexa 1 – lista PFAS), cu
+    data, analizele, metoda și materialele din rapoarte. Nu mai trebuie
+    încărcate.
+  - Dosarele sacilor menajeri: „Creează dosarele” (Documentație -> Dosarele
+    produselor) face dosarele tuturor sacilor din platformă. Cei care se
+    potrivesc cu fișele existente (capacitatea și culoarea din denumire)
+    primesc datele și numărul lor (20 L alb = 01, 35 L negru = 02 …
+    120 L albastru = 10); ceilalți primesc numere noi, cu capacitatea,
+    culoarea și materialul deduse din denumire și rețetă. La „Dosar nou”
+    modelul potrivit se alege singur.
+  - Corecturi în documente (colega le poate modifica din editor):
+    datele rapoartelor (1103 – 13.03.2024, 1166 – 18.03.2024; erau
+    inversate în Anexa A 20 L); în tabelul de analize apare data
+    raportului; codul materialului este doar al produsului (de ex.
+    HDPE-02); greutatea paletului pe produs (câmp nou: 35 L – 550 kg,
+    60 L – 410 kg, 120 L – 650 kg; fără „320 L”; necompletată = „se
+    stabilește la comandă”); protecția mediului după OUG nr. 92/2021 și
+    Lista europeană a deșeurilor: 15 01 02 pentru ambalajul devenit deșeu,
+    07 02 13 pentru resturile din fabricație (în locul „HG/RS 284/2001”);
+    „fluorul total” nu mai este atribuit raportului 4659 (care măsoară
+    doar PFAS-ul țintit, 47 de compuși).
+  - Rămâne de decis de colegă: rapoartele 1103 și 1166 au fost făcute pe
+    pungi HDPE albastre; sacul de 20 L este alb (alt pigment). Raportul se
+    aplică materialului HDPE; pentru sacul alb este recomandată și o
+    încercare pe o probă albă (notă internă la raport).
+  - Fotografiile din fișele de prezentare – dozele (14), capacele (5),
+    modalitățile de personalizare (6) și aparatul de sertizare – sunt
+    mărite de 4 ori cu un model de super-rezoluție (contururi și reflexii
+    clare, fără pixeli), pe fond alb curat, cu proporțiile reale ale
+    fiecărei doze (ø / h). Pozele de pe doze.electricsrl.ro sunt
+    ilustrative (proporțiile nu se potrivesc cu cotele, de ex. doza de
+    250 ml #211 apare mai îngustă decât ø 68 × 82 mm), așa că am pornit
+    de la pozele din fișele primite, care au proporțiile corecte.
+
+  Ce trebuie făcut după actualizare (tot)
+   1. Echipă & acces -> „Documentație” pentru colega cu documentația.
+   2. Setări documentație: semnăturile scanate și ștampila, semnatarii.
+   3. Documentație -> Dosarele produselor -> Saci menajeri: „Creează
+      dosarele”; completați ce lipsește (brandul, greutatea paletului la
+      20 L), verificați, „Emite”.
+   4. Doze: Produse -> banda „Doze PET” -> „Adaugă în ediția de lucru”,
+      apoi „Creează dosarele (14)” și emiterea. Gramajele (preformele) le
+      completați când le aveți, apoi activați produsele.
+   5. Achiziții -> Furnizori: completați datele furnizorilor preluați din
+      politica comercială (CUI, e-mail pentru comenzi, contact).
+
+  Baza de date NU se modifică: datele noi stau în tabela settings.
+
+
+2.20.0 · DOCUMENTAȚIA PRODUSELOR (DOSARE PPWR, FIȘE DE PREZENTARE, ȘABLOANE
+         CU REVIZII), DOZELE PET ȘI ÎMBUNĂTĂȚIRI LA ACHIZIȚII
+
+  Modulul nou „Documentație” (meniul de sus)
+  - Dosarele produselor, Șabloane, Rapoarte de încercări, Documente
+    generale, Jurnalul descărcărilor, Setări documentație.
+  - Accesul îl dă administratorul din Echipă & acces -> coloana
+    „Documentație”: „Responsabil documentație” (modifică, emite, aprobă
+    reviziile) sau „Doar citire”. Bifa „Cont doar pentru documentație”:
+    colega nu vede prețurile, clienții sau ofertele (ca la achiziții).
+
+  Dosarele PPWR (Regulamentul (UE) 2025/40) – deocamdată sacii menajeri
+  la rolă
+  - Pentru fiecare produs (culoare / brand / capacitate) platforma face
+    automat Specificația tehnică (STP-283-NN), Anexa A (AASTP-283-NN) și
+    Declarația UE de conformitate (DoC-283-NN), din datele produsului
+    (dimensiunile, sacii pe rolă și greutatea rolei vin din platformă).
+  - Codurile se dau automat; revizia este separată („Rev. 2”), în
+    continuarea fișelor vechi (Rev0, Rev1 apar în istoric).
+  - Desenele (rola desfășurată și sacul, cu l, L, P și sudura) se
+    generează vectorial din dimensiunile fiecărui produs.
+  - Rapoartele de încercări (migrare, metale grele, PFAS…) se încarcă o
+    singură dată, ca PDF original, și NU se modifică: clientul descarcă
+    exact fișierul laboratorului. Sunt valabile pe categorie și material;
+    Anexa A și Declarația le citează automat. Când apare un raport nou,
+    „Actualizează documentele” emite reviziile afectate.
+  - Semnăturile scanate și ștampila (Setări documentație) se pun automat
+    doar pe documentele emise; ciorna are „CIORNĂ” peste pagină.
+
+  Fișele de prezentare (dozele PET), RO și EN
+  - Aceeași așezare ca fișele primite, cu fotografia dozei mult mai mare
+    și cotele ø / h desenate lângă ea; capacele compatibile apar după
+    standard (#202: EPE, FA, SOT; #211: EPE, FA). Cod FP-202-250 (RO) și
+    FP-202-250-EN, cu revizii, ca la PPWR. Nu au legătură cu PPWR.
+  - Documente generale ale categoriei: catalogul Doze PET și fișele
+    aparatelor de sertizare #202 / #211 (RO și EN), cu revizii. Clientul
+    vede fișa aparatului doar pentru standardul ofertat lui.
+
+  Editorul (ca la semnarea online a contractelor, intern, fără DocuSign)
+  - Pagina arată ca PDF-ul. Clic pe un paragraf, tabel sau listă: se
+    editează pe loc. Doar îngroșat (titluri, puncte speciale), liste,
+    tabele, imagini – fără fonturi sau mărimi de ales.
+  - Câmpurile automate (denumire, cod, revizie, culoare, rapoarte…) sunt
+    etichete galbene și se completează singure.
+  - Pentru cine modificați: Șablon (toate produsele), Produs (toți
+    clienții) sau Client (doar el). Fiecare bloc modificat are marcajul
+    lui și „Revino la șablon”.
+  - „Emite revizia”: scrieți ce s-a schimbat; revizia crește, istoricul
+    păstrează cine, ce și când. Revizia clientului este „N.1, N.2…”.
+  - „Aprobă revizia generală” (în Șabloane): toate documentele emise ale
+    categoriei primesc revizia nouă; variantele clienților își păstrează
+    modificările peste ea (N.1). Orice revizie veche se descarcă la fel
+    cum a fost emisă.
+
+  Portalul clienților -> „Documentație”
+  - Clientul vede documentele doar pentru produsele ofertate lui, mereu
+    ultima revizie valabilă pentru el (varianta lui, dacă există):
+    fișele de prezentare RO / EN, dosarul PPWR (și arhiva ZIP completă cu
+    rapoartele) și documentele generale ale categoriei.
+  - În „Produsele mele”, cardul fiecărui produs are legături directe spre
+    fișele lui (Prezentare RO / EN, Fișa tehnică, Anexa A, Declarația UE).
+  - Jurnalul descărcărilor arată cine (client sau coleg), ce document, ce
+    revizie și când.
+
+  Dozele PET în Produse (mediul de lucru pregătit)
+  - Produse -> Flacoane PET (sau Capace): banda „Doze PET #202 / #211” ->
+    „Adaugă în ediția de lucru”: 14 doze (250–600 ml) cu dimensiunile și
+    ambalarea din fișe (bucăți / cutie, 30 cutii / palet) în subcategoria
+    „Doze PET”, plus 5 capace din aluminiu (EPE, FA, SOT) ca produse
+    cumpărate, în „Capace aluminiu pentru doze”.
+  - Intră INACTIVE: completați gramajul (preforma #202 / #211), utilajul și
+    productivitatea la doze, prețul de achiziție la capace, apoi le
+    activați. Prețurile din oferta primită nu au fost folosite.
+  - Documentație -> Dosarele produselor -> „Creează dosarele (14)”: fișele
+    de prezentare se completează automat pentru fiecare doză.
+
+  Achiziții (comparat cu aplicația separată „Achiziții 1.0.0”)
+  - Aplicația separată era prima versiune a acestui modul; platforma are
+    deja tot ce făcea ea. Am preluat din ea și am corectat:
+    căutarea comenzilor pe server (orice produs, referința clientului) și
+    filtrul pe dată; data de livrare propusă (azi + termenul
+    furnizorului); cantitatea minimă din prețul furnizorului; produsele
+    furnizorului ales primele în comandă, adăugare dintr-un clic;
+    „% față de cel mai bun” în comparatorul de prețuri.
+  - Corecturi: starea după reaprobare ține cont de recepții; recepția se
+    poate înregistra și în timpul reaprobării; o comandă cu recepții nu se
+    mai anulează; un preț propus de furnizor nu se activează decât din
+    „Propuneri”.
+
+  Ce trebuie făcut după actualizare
+   1. Echipă & acces -> „Documentație” pentru colega cu documentația.
+   2. Setări documentație: semnăturile scanate și ștampila (PNG cu fundal
+      transparent sau JPG), persoanele care semnează.
+   3. Rapoarte de încercări: sunt deja în platformă (2.20.1).
+   4. Dosarele produselor: „Creează dosarele” pentru sacii menajeri (2.20.1;
+      se completează din modelele fișelor existente), verificați, „Emite”.
+   5. Doze: banda din Produse, apoi „Creează dosarele (14)” și emiterea.
+
+  Baza de date NU se modifică: datele noi stau în tabela settings
+  (rânduri ppwr:…), fișierele încărcate în data_dir/ppwr.
+
+
+2.19.0 · FIȘA DE CALCUL A PREȚULUI, SUBCATEGORII ÎN FAMILII, VERIFICAREA
+         COMPLETĂ A PLATFORMEI ȘI VITEZĂ
+
+  Fișa de calcul (Politică comercială -> Fișa de calcul)
+  - Pagina fostă „Ponderea cheltuielilor” arată acum tot lanțul prețului
+    unui produs, cu valoarea fiecărui pas în lei pe unitate:
+      Materia primă: preforma (furnizor, €/1.000 buc, curs) sau rețeta
+        (gramaj × preț amestec × curs) sau oferta de achiziție; rebuturile;
+        transportul preformei până la Focșani.
+      Producția: utilajul, productivitatea pe oră, operatorii și kW, cu
+        sursa fiecărei valori (proprie produsului sau din fișa
+        utilajului); salarii, bonuri, energie; la injecție cavitățile,
+        ciclul, amortizarea mașinii și a matriței; la flexibile fiecare
+        pas al traseului (utilaj, kg/oră, kg intrat, cost).
+      Ambalarea, capacul borcanului, indirectele de producție.
+      Formula, indirectele generale, profitul -> PREȚUL DE FABRICĂ.
+      Categoria clientului, adaosul (procentul ȘI de unde vine: categoria,
+        județul, cantitatea, familia sau produsul), transportul,
+        rotunjirea -> PREȚUL FĂRĂ TVA, cu TVA.
+      Prețul pe toate cele 6 categorii de clienți, în aceleași condiții.
+  - Fiecare rând are legături spre pagina unde se setează valoarea
+    (Cheltuieli · Personal, Energie, Curs & costuri generale, Utilaje,
+    Preforme, Rețete, Ambalaje, Transport, Politici, fișa produsului).
+    Câmpul ales se evidențiază. Sus apare „Înapoi la fișa de calcul”,
+    care vă readuce la același produs, cu prețul recalculat.
+  - Fișa se deschide și din Produse: butonul „Fișa” de pe fiecare rând
+    și „Fișa de calcul” din fișa produsului.
+  - Dacă prețul nu se poate calcula, fișa spune ce lipsește și are
+    legătura spre locul unde se completează.
+  - Valorile din fișă sunt exact cele din calcul (aceleași ca în oferte):
+    adunate, dau prețul fără TVA.
+
+  Subcategorii în fiecare familie (organizare)
+  - Produse -> alegeți familia (ex. Flacoane PE/PP) -> „+ Subcategorii
+    pentru …”: adăugați, redenumiți, dezactivați sau ștergeți
+    subcategoriile (ex. Canistre HDPE, Flacoane PP). O subcategorie
+    folosită nu se poate șterge.
+  - Subcategoria se alege în fișa produsului sau, pentru mai multe
+    produse, din bara de selecție („Mută în subcategoria…”). Un produs nou
+    adăugat cu o subcategorie aleasă în filtre intră direct în ea.
+  - Produse: filtre pe subcategorii și câte un tabel pe subcategorie.
+    Prețuri & ofertare: filtrul „Subcategorii”. Portalul clienților: al
+    doilea rând de filtre (la flexibile: Folii, Saci, Pungi…).
+  - Prețul se calculează în continuare pe familie: subcategoria nu
+    schimbă nimic în calcul și nu creează o revizie de costuri.
+
+  Verificare și corecturi
+  - Verificare date & calcule: „Deschide” duce la produsele în cauză
+    (Produse arată doar lista lor, cu „Arată toate produsele”) sau la
+    politica comercială a familiei. Verificarea include acum pașii
+    flexibilelor și productivitatea la injecție.
+  - Diacriticele corecte (ș, ț) în numele județelor și în celelalte
+    denumiri din ediție (datele inițiale aveau ş, ţ cu sedilă).
+  - Singular / plural corect peste tot („1 produs”, „1 comandă”,
+    „1 client”, „1 avertisment”…).
+  - Cheltuieli -> Ambalaje: Husă, Tăviță standard și Tăviță mini stau pe
+    același rând pentru fiecare volum (pagina de 3 ori mai scurtă).
+  - Politici -> Adaos pe produs: implicit doar produsele active (bifa
+    „Și produsele inactive” le arată pe toate).
+  - Produse: aceeași lipsă pe mai multe ambalări se scrie o singură dată;
+    coloanele „Tăviță std.” / „Tăviță mini” au aceleași nume ca rândurile.
+  - Preforme: alegerea „Automat” (furnizorul cel mai scump, cu transport)
+    are explicația în capul coloanei.
+  - Utilaje: lista secțiilor nu mai iese din chenar. Câmpurile în mm nu
+    mai suprapun textul cu unitatea.
+  - Export & import și Asistent ofertare: alegerea fișierului în română.
+  - Costurile capacelor de borcane cu 4 zecimale, ca în rest; data de
+    valabilitate în format românesc.
+  - Prețuri & ofertare: filtrul pe subcategorii funcționează și pentru
+    administrator (lista calculată în browser).
+
+  Viteză
+  - Produse se deschide mai repede: primele tabele apar imediat, restul
+    imediat după; tabelele din afara ecranului nu se desenează până nu
+    ajungeți la ele. Tabelele nu mai forțează recalcularea întregii
+    pagini la deschidere.
+  - Meniurile de sus se deschid instantaneu și pe paginile mari.
+  - Portalurile (clienți, furnizori) păstrează fișierele aplicației în
+    cache, ca aplicația principală: la a doua deschidere se încarcă doar
+    datele.
+
+  CUM SE CALCULEAZĂ PREȚUL (pe scurt)
+    Preț de fabrică = formula familiei; cea implicită este
+                      (materie primă + producție + ambalare)
+                      × (1 + indirecte generale + profit)
+                      (borcanele adaugă capacul; formula folosită apare
+                      în fișa de calcul)
+      materie primă = materialul (preformă / rețetă / achiziție)
+                      + rebuturi + transportul preformei
+      producție     = (salariu lunar ÷ zile ÷ ore + bon ÷ ore) × operatori
+                      ÷ productivitate pe oră + kW × tarif ÷ productivitate
+                      (+ amortizări și pregătire, unde există)
+                      + indirecte de producție (% din producție + ambalare)
+    Preț fără TVA  = preț de fabrică × (1 + adaos) + transport livrare
+                     (+ capacul/mânerul inclus la persoane fizice),
+                     rotunjit la zecimalele alese.
+    Adaosul se ia, în ordine: negociat cu clientul -> propriu produsului
+    (dacă are prioritate) -> pe cantitate -> propriu produsului -> al
+    familiei flexibile -> al județului pentru familie -> de bază (județ sau
+    categorie de client). Fișa de calcul arată de unde vine.
+
+  ORDINEA RECOMANDATĂ PENTRU INTRODUCEREA DATELOR
+   1. Cheltuieli -> Personal, Energie, Curs & costuri generale (curs, TVA,
+      rebuturi, indirecte, profit, zecimale).
+   2. Cheltuieli -> Materii prime & rețete (prețuri €/kg, rețetele).
+   3. Preforme & furnizori (prețuri, transport până la Focșani).
+   4. Utilaje: consum (kW), operatori, producție pe oră, cost orar,
+      secțiile fiecărui utilaj.
+   5. Cheltuieli -> Ambalaje și Transport (cantități, costuri).
+   6. Ambalaje flexibile: familiile, traseul (utilaje pe pași), ambalarea.
+   7. Produse: familia, subcategoria, utilajul și productivitatea direct
+      în tabel; „Editează” pentru restul datelor.
+   8. Politici comerciale: adaosurile pe categorii, județe, cantități.
+   9. Fișa de calcul pe câteva produse din fiecare familie, apoi
+      Verificare date & calcule.
+  10. „Salvează modificările”, apoi „Activează ediția”.
+
+  Prețurile existente nu se schimbă. Calculul browser = server: identic.
+
+
+2.18.0 · REVIZIILE (ACTIVARE, ȘTERGERE, REOFERTARE AUTOMATĂ), COPIEREA
+         REȚETELOR, PRODUSELE LA FEL LA TOATE FAMILIILE, UTILAJELE FLEXIBILELOR
+
+  Reviziile (Politică comercială -> Versiuni & istoric)
+  - „Activează” pe orice revizie (ciornă anterioară, arhivă sau ciorna în
+    lucru): de pe ea se ofertează (agenți, portal, oferte noi). O ciornă
+    trece prin aceeași verificare ca la „Activează ediția”. Modificările în
+    curs rămân în ciornă până o activați.
+  - La activare (și din „Activează ediția”), clienții ofertați primesc
+    automat revizia ultimei lor oferte: aceleași produse, cantități,
+    ambalări și închideri, la prețurile reviziei activate. Ofertele emise
+    rămân documente fixe și se văd în istoric (dosarul clientului și
+    portalul). Prețurile negociate continuă cu aceeași reducere față de
+    listă. Un produs care nu mai are preț rămâne pe dinafară și apare în
+    raportul afișat după activare.
+  - E-mail: oferta nouă pleacă, cu PDF-ul, la adresa din fișa clientului
+    (sau a contului lui din portal), una câte una, cu progresul pe ecran.
+    Dacă închideți pagina, trimiterile rămase se reiau din Versiuni &
+    istoric („Trimite acum”) sau se anulează. Fără SMTP configurat sau fără
+    adresă, oferta este doar în portal și în dosar. Din dialogul de
+    activare puteți activa și fără reofertare sau fără e-mail.
+  - „Șterge” (doar administratorul): revizia și ofertele făcute pe ea
+    dispar (o copie rămâne în date), clientul revine la oferta anterioară,
+    iar cererile din portal ofertate pe ele redevin „noi”. O revizie cu
+    comenzi confirmate nu se poate șterge. Dacă ștergeți revizia activă,
+    se activează revizia publicată anterioară.
+
+  Rețete
+  - Cheltuieli -> Materii prime & rețete: butonul „Copiază” lângă fiecare
+    rețetă (aceleași materii prime, secții și familii, numele „(copie)”).
+
+  Produse: aceeași pagină la toate familiile
+  - „Utilaj și producție” se completează direct în tabel la toate
+    familiile: PET, borcane și PE/PP (utilajul și producția pe 24 h),
+    Injecție (mașina, cavitățile, ciclul), Ambalaje flexibile (utilajul și
+    productivitatea fiecărui pas). Produsele cumpărate au comutatorul
+    Fabricat / Cumpărat.
+  - Aceleași coloane de cost: materie primă, salarii, bonuri, energie,
+    (cost utilaj), ambalare, indirecte, preț fabrică. La flexibile, costul
+    pașilor se împarte pe aceste coloane; detaliul pe pași (kg/oră, kg
+    intrat, lei/kg) este în „Defalcare”.
+  - O familie cu produse fabricate și cumpărate are două secțiuni:
+    „· fabricate” și „· cumpărate”.
+
+  Ambalaje flexibile: familiile și utilajele
+  - Familiile flexibile (Folii, Saci, Pungi, Sacoșe…) apar în meniu sub
+    Produse -> Ambalaje flexibile și ca filtre pe pagină; fiecare familie
+    are tabelul ei. „+ Produs” intră în familia aleasă.
+  - Utilaje: coloana „Secții” arată și schimbă secțiile fiecărui utilaj;
+    bifați „Ambalaje flexibile” la extrudere, imprimante și sudeze.
+    Unitatea producției se alege direct în tabel. „Alocare producție”
+    numără și flexibilele care folosesc utilajul prin traseu.
+  - Traseul familiei (Costuri -> Ambalaje flexibile): utilajele potrivite
+    pasului apar primele; la alegere, unitatea pasului se potrivește
+    utilajului, iar productivitatea se ia din fișa lui (kg/oră; buc/oră ÷
+    60 = buc/minut). O valoare scrisă pe pas are prioritate.
+  - În Produse, utilajul sau productivitatea schimbate pe un rând devin
+    traseul propriu al produsului (excepție); „Preia traseul familiei”
+    revine la familie.
+
+  Alte corecturi
+  - Selecția ediției arată revizia întreagă; jurnalul de activitate arată
+    ultimele 20 de operațiuni (restul la cerere), cu rolurile în română;
+    textele-exemplu din câmpuri sunt discrete.
+
+  Prețurile existente nu se schimbă. Calculul browser = server: 155.694 de
+  cazuri identice. Singura diferență: un pas flexibil fără productivitate
+  proprie, cu utilaj în kg sau buc, are acum preț (din fișa utilajului) în
+  loc de mesajul „Completează productivitatea”.
+
+
+2.17.0 · PORTALUL CLIENȚILOR: PREȚ DOAR LA PRODUSELE OFERTATE, CEREREA DE
+         OFERTĂ AJUNGE LA AGENT PRECOMPLETATĂ
+
+  Ce vede clientul în portal
+  - Catalogul complet: toate categoriile și produsele uzuale.
+  - Prețul apare DOAR la produsele din ofertele emise pentru el (Acasă,
+    Produsele mele, Catalog, Lista mea, Evoluția prețului). La celelalte
+    produse scrie „Preț la cerere”, cu butonul „Cere ofertă”. Serverul nu
+    mai trimite prețul acestor produse (nici în catalog, nici în
+    calculator, nici în cerere), deci politica comercială nu se mai poate
+    vedea din portal.
+  - Lista mea: produsele „la cerere” se adaugă cu cantitate, unitate și
+    ambalare și pleacă în aceeași cerere cu produsele ofertate. Valoarea
+    estimată include doar produsele cu preț; rândul „La cerere” arată câte
+    poziții așteaptă oferta. Erorile de cantitate (minim, multiplu) rămân
+    vizibile și la produsele noi.
+  - Oferte: cererea apare „Trimisă”, apoi „Ofertată · <numărul ofertei>”.
+
+  Ce vede agentul
+  - Pe pagina Prețuri & ofertare (administratorul și în Privirea de
+    ansamblu): cardul „Cereri de ofertă din portal”, deschis când există
+    cereri noi. Pentru fiecare cerere: clientul, categoria lui internă
+    (ex. Producător mare), localitatea, numărul și data, produsele cu
+    cantitățile („la cerere” la cele noi) și mesajul clientului. Cererile
+    ofertate rămân în listă 30 de zile, cu numărul ofertei.
+  - „Ofertează” deschide oferta precompletată: la un client cu oferte,
+    revizia ultimei oferte din dosarul lui, cu produsele ofertate deja
+    bifate și produsele cerute adăugate (cantități, unități, ambalare,
+    livrarea cerută). Categoria și județul se iau din fișa clientului.
+    Cererea apare „În ofertare”.
+  - Agentul verifică (poate negocia prețuri, ca de obicei) și apasă
+    „Generează lista”. Automat: cererea devine „Ofertată · nr”, oferta
+    apare în portalul clientului (din fereastra ofertei se poate trimite
+    și pe e-mail, ca până acum), iar produsele noi intră în oferta
+    clientului: de acum el le vede cu preț.
+  - Același „Ofertează” și în Clienți -> fișa clientului -> Cereri din
+    portal. „Marchează preluată” rămâne pentru cererile rezolvate fără
+    ofertă.
+  - E-mailul către birou la o cerere nouă marchează produsele „preț la
+    cerere”.
+
+  Prețurile din platformă nu se schimbă (aceleași calcule ca în 2.16.1).
+
+
+2.16.1 · OCTABINELE DIN CURSĂ, TARIFELE DE AMBALARE LA FINAL, TRANSPORTUL
+         PE DOUĂ PAGINI (CANTITĂȚI / COSTURI)
+
+  Preforme: octabin mare / mini
+  - La schimbarea tipului de octabin, „Octabine în cursă” se convertește
+    acum în ambele sensuri, pe același spațiu din camion (1 mare = 2 mini):
+    52 mari <-> 104 mini, 30 mari <-> 60 mini. De la mini la mari se
+    rotunjește în sus (31 mini -> 16 mari). Până acum, după mare -> mini
+    numărul nu mai revenea.
+  - Dacă ați comutat tipul înainte de actualizare, verificați „Octabine în
+    cursă” la preformele respective și corectați direct numărul.
+  - Saltul la o preformă (din Cheltuieli -> Materii prime & rețete) deschide
+    fișa cu furnizorul folosit, nu cu primul furnizor din listă.
+
+  Ambalaje
+  - Tarifele și costurile comune (sac / husă, tăvițe, stretch, palet, taxa
+    pe ambalaj) sunt acum la finalul paginii, după toate secțiile, și
+    deschise. Sus rămân cantitățile pe secții: PET și PE/PP pe volume,
+    Injecție, Ambalaje flexibile.
+
+  Transport pe două pagini, fiecare cu submeniul ei
+  - Cheltuieli -> „Transport · cantități”: bucăți pe cursă la camion și TIR
+    (acum într-un singur tabel, cu câmpuri mai mici), capacitatea TIR față
+    de camion, tăvițe și bucăți pe palet la Pallex, cutii pe palet și paleți
+    în cursă la capace, kilograme pe palet la flexibile.
+  - Cheltuieli -> „Transport · costuri”: lei/km la camion și TIR, drumul
+    facturat (dus / dus–întors), prețul Pallex pe palet (și cel separat
+    pentru flexibile), distanțele pe județe.
+  - Ambele apar ca submeniuri în Costuri -> Cheltuieli și în Privirea de
+    ansamblu. Mesajele spun pagina exactă (ex. „Completează capacitatea
+    camionului în Cheltuieli -> Transport · cantități”).
+
+  Prețurile nu se schimbă: 146.320 de cazuri identice cu 2.16.0.
+
+
+2.16.0 · SECȚIILE DE PRODUCȚIE, MATERII PRIME ȘI REȚETE COMUNE, CAPACELE
+         ȘI POMPIȚELE DIN INJECȚIE PE FLACOANE, AMBALAREA CA LA PET
+
+  Secțiile de producție
+  - Patru secții: Ambalaje flexibile, Flacoane PET, Flacoane PE/PP (o
+    singură secție de suflare, pentru PE și PP) și Injecție.
+  - Produse -> „Secții și denumiri”: redenumiți secțiile și familiile
+    (câmp gol = denumirea implicită). Numele noi apar în meniu, la
+    produse, în Cheltuieli, la ofertare și în portalul clienților.
+
+  Materii prime și rețete comune (flexibile, PE/PP, injecție)
+  - Cheltuieli -> „Materii prime & rețete”: o singură listă de materii
+    prime (densitate, €/kg) și, sub ea, rețetele voastre, procentuale
+    (totalul 100%). Rețetele s-au mutat aici din Ambalaje flexibile;
+    platforma nu creează rețete singură.
+  - La fiecare rețetă alegeți „Se folosește la”: secțiile (gol = toate)
+    și, pentru flexibile, familiile. Listele de alegere arată doar
+    rețetele secției respective.
+  - Flacoane PE/PP: rețeta implicită a familiei (bara de deasupra
+    tabelului din Produse) și, la nevoie, altă rețetă în fișa produsului.
+    Materia primă pe bucată = gramaj × prețul rețetei × curs × rebuturi.
+    Un preț vechi €/kg pus pe produs rămâne valabil până îl ștergeți.
+  - Injecție, repere fabricate: în fișa reperului alegeți rețeta.
+    Colorantul (masterbatch) este o materie primă a rețetei. Reperele
+    vechi pe granule HDPE/LDPE + masterbatch se calculează ca înainte, iar
+    zona veche din Cheltuieli apare doar cât timp mai e folosită.
+  - O rețetă folosită (de produse sau ca rețetă implicită a familiei) nu
+    se poate șterge. „Folosit în” arată și produsele care o preiau de la
+    familie.
+
+  Capacele, mânerele și pompițele din Injecție, pe flacoane și borcane
+  - Se gestionează în Produse -> Injecție (fabricate sau cumpărate). De
+    acolo se pun pe flacoanele de toate tipurile și pe borcane.
+  - Costul unui reper pus pe flacon = costul lui direct din Injecție:
+    cumpărat = prețul de achiziție; fabricat = material + producție +
+    ambalare (fără indirectele generale și fără profit).
+  - Borcane: în fișa borcanului, „Capacul borcanului” se alege din
+    Injecție (capacele potrivite pe filet, cu costul lor). Oferta
+    borcanului include capacul, ca până acum. Capacele din „Capace de
+    borcane” rămân valabile.
+  - Persoane fizice: oferta flaconului include mereu închiderea.
+    Preforme & furnizori -> „Capace & mânere PF”: pentru fiecare standard
+    alegeți capacul implicit din Injecție, iar pentru fiecare diametru
+    mânerul. Fără reper ales rămâne costul manual de până acum. Costul se
+    adaugă fără adaos, ca până acum.
+  - La ofertare, la persoane fizice, fiecare flacon are câmpul
+    „Închiderea”: capacul implicit sau altă închidere potrivită pe filet
+    (pompiță, trigger, alt capac). Prețul se recalculează pe loc, iar
+    oferta și PDF-ul scriu „Inclus: <numele închiderii>”. Alegerea se
+    păstrează și la revizia ofertei. Mânerele nu se pot alege în locul
+    capacului.
+
+  Ambalarea, ca la PET, în toate secțiile
+  - O singură pagină: Cheltuieli -> Ambalaje. Pagina separată „Ambalare”
+    a dispărut din meniu; legăturile vechi duc aici.
+  - Ambalaje flexibile: cutia de carton (preț, greutate) este comună. La
+    fiecare familie alegeți câte intră într-o cutie: bucăți, seturi, role
+    sau kilograme (ex. 30 de saci / cutie, 20 kg / cutie), sau „Fără
+    cutie (doar palet + stretch)”.
+    Cost pe kg = (cutie + greutatea cutiei × taxa pe ambalaj) ÷ kg din
+    cutie + (palet + stretch + taxe) ÷ kg pe palet. Kilogramele din cutie
+    vin din gramajul produsului, deci la vânzarea pe bucată, set sau rolă
+    cutia se împarte exact la câte unități are.
+  - Excepții: în fișa produsului, „Ambalare proprie” (altă cutie sau o
+    valoare fixă în lei/kg).
+  - Familiile flexibile au rămas pe valoarea fixă de până acum (lei/kg):
+    prețurile nu se schimbă până nu alegeți cutia.
+  - Injecția (cutie + sac + palet, bucăți pe cutie la fiecare reper) și
+    PE/PP (tabelul pe volume, ca la PET) erau deja calculate așa.
+
+  Mai puțin de completat
+  - Ambalaje flexibile arată doar familiile; materiile prime și rețetele
+    sunt într-un singur loc (Cheltuieli).
+  - Reperele noi din Injecție nu mai pornesc cu granule implicite: alegeți
+    rețeta.
+
+  Verificat
+  - Calculul este identic în browser și pe server: 146.320 cazuri pe
+    ediția voastră (prețurile nu se schimbă) și 154.809 cazuri pe o
+    ediție de test cu toate funcțiile noi (rețete, capace și pompițe din
+    Injecție, cutii pe toate unitățile, cazuri de eroare): 0 diferențe.
+  - Verificare date & calcule recalculează din principii materia primă
+    din rețete, capacul din Injecție și ambalarea pe cutie.
+
+  După actualizare (în ediția de lucru)
+  1. Cheltuieli -> Materii prime & rețete: prețurile; rețetele pentru PE/PP
+     și injecție, cu secțiile lor.
+  2. Produse -> Flacoane PE/PP: rețeta implicită a familiei.
+  3. Produse -> Injecție: prețul de achiziție sau rețeta fiecărui reper.
+  4. Preforme & furnizori -> Capace & mânere PF: capacul implicit pe
+     standard; borcanele: capacul din Injecție (fișa borcanului).
+  5. Cheltuieli -> Ambalaje: cutia la flexibile (dacă nu rămâneți pe
+     valoarea fixă).
+  6. Activează ediția.
+  Nicio tabelă nouă.
+
+
+2.15.0 · SESIUNEA NU MAI PIERDE MODIFICĂRILE, CE E FOLOSIT NU SE ȘTERGE,
+         MENIUL ÎN ORDINEA FLUXULUI CU TOATE SUBMENIURILE, PRIVIRE DE ANSAMBLU
+
+  Sesiunea și modificările nesalvate
+  - Sesiunea expiră acum după 12 ore FĂRĂ activitate. Până acum expira la
+    12 ore de la autentificare, chiar dacă lucrați.
+  - Platforma verifică sesiunea la 2 minute și când reveniți la fereastră.
+    Dacă a expirat, apare imediat fereastra „Sesiunea a expirat”: vă
+    autentificați pe loc, iar pagina nu se reîncarcă. Ce ați modificat și
+    nu ați salvat rămâne pe ecran și salvați imediat după. Fereastra apare
+    și dacă apăsați „Salvează” cu sesiunea expirată, nu doar un mesaj.
+  - Cât timp există modificări nesalvate, o copie a lor stă în browser.
+    Dacă pagina se închide sau calculatorul se oprește, la următoarea
+    deschidere apare „Modificări nesalvate găsite în acest browser”, cu
+    „Restaurează modificările” sau „Renunță la ele”. Copia se șterge la
+    salvare sau la „Renunță”.
+
+  Ce este folosit nu se poate șterge
+  - Regula se aplică peste tot, nu doar în câteva locuri. Exemple: o
+    materie primă folosită într-o rețetă, într-o familie flexibilă, într-un
+    produs sau la reperul unui client; o familie flexibilă sau o rețetă
+    folosită de produse; un utilaj alocat produselor sau unui traseu; un
+    furnizor folosit la preforme.
+  - Butonul de ștergere este oprit și spune unde e folosit elementul, de
+    exemplu „apare în rețeta „RLDP color””. Dacă o ștergere ar rupe totuși
+    o legătură (de ex. materia primă e în rețetă cu 0%), modificarea nu se
+    aplică și apare mesajul cu locul.
+  - Serverul face aceeași verificare la salvare. O salvare care ar rupe o
+    legătură este refuzată, cu numele elementului și locul unde apare.
+  - Verificare date & calcule arată legăturile rupte deja existente și
+    clienții care nu pot primi oferte.
+
+  Rețetele le faceți voi
+  - Platforma nu mai creează rețete singură. Nici butonul „Rețete dintr-un
+    singur material” nu mai există. Rețetele deja create rămân; pe cele
+    nefolosite le puteți șterge.
+
+  Meniul, în ordinea fluxului de lucru
+  - Privire de ansamblu -> Costuri -> Politică comercială -> Achiziții ->
+    Ofertare -> Clienți -> Administrare.
+  - „Logic” înseamnă că fiecare secție folosește numai ce s-a stabilit în
+    secțiunile dinaintea ei:
+    · costurile nu depind de vânzare;
+    · politica comercială se aplică peste costuri;
+    · achizițiile se compară cu politica;
+    · ofertele folosesc ediția activă a politicii;
+    · clienții adună ofertele și comenzile.
+  - Listele din meniu arată toate submeniurile, adică filele fiecărei
+    pagini. Un clic pe filă deschide pagina direct pe ea, iar fila
+    deschisă e marcată în meniu.
+    · Costuri -> Cheltuieli: Personal, Energie, Materie primă, Ambalaje,
+      Transport, Curs & costuri generale.
+    · Costuri -> Preforme & furnizori: Tabel preforme, Furnizori &
+      tarife, Capace de borcane, Capace & mânere PF.
+    · Costuri -> Ambalaje flexibile: Familii, Rețete de materii prime.
+    · Costuri -> Produse: Flacoane PET, Borcane PET, Flacoane PE, Capace,
+      Pompițe, Ambalaje flexibile.
+    · Politică comercială -> Politici comerciale: Categorii de clienți,
+      Județe, Adaos pe produs, Cantități, Încadrare clienți.
+    · Achiziții -> Comenzi la furnizori: vederile (De aprobat, De trimis
+      ...).
+    · Achiziții -> Prețuri furnizori: Active, Propuse de furnizori ...
+  - Pe telefon și tabletă, meniul ☰ arată aceleași submeniuri.
+
+  Privire de ansamblu: harta platformei
+  - Sus, fluxul de lucru: cei 6 pași, ce înseamnă fiecare și de ce această
+    ordine.
+  - Apoi fiecare secție, cu toate paginile ei. Pentru fiecare pagină:
+    · explicația;
+    · starea, de exemplu „444 din 496 variante active cu preț calculat”,
+      „113 din 113 preforme cu cost complet”, „cost operator 38,99
+      lei/oră”, „N clienți de completat (ANAF sau adresă)”;
+    · filele, ca butoane care deschid pagina direct pe filă. La Produse,
+      fiecare secție de producție arată câte variante au preț (ex.
+      „Capace 1/36”).
+  - Rămân sus prețurile negociate, costurile de achiziție și cele trei
+    valori rapide (curs, energie, cost operator).
+
+  După actualizare
+  - Nicio tabelă nouă.
+  - Din cauza sesiunii noi, fiecare coleg se autentifică o dată după
+    actualizare.
+
+
+2.14.0 · OFERTE DOAR PENTRU CLIENȚI VERIFICAȚI LA ANAF, PREȚUL ANTERIOR
+         DOAR INTERN, ȘTERGEREA OFERTELOR
+
+  Clienții și ofertele
+  - Oferta (lista de prețuri) se emite doar dacă clientul îndeplinește
+    trei condiții:
+    · este în Clienți;
+    · are CUI-ul verificat la ANAF;
+    · are adresa de livrare completă: stradă și număr, localitate, județ.
+    Excepție: persoana fizică (Retail, fără CUI). Ea nu se verifică la
+    ANAF, dar trebuie să aibă adresa de livrare.
+  - La ofertare, la „Client”, apar doar clienții din Clienți. Au dispărut
+    câmpul „Client neînregistrat” și lista cu numele scrise de mână în
+    ofertele vechi. Un client nou se adaugă cu „Client nou”, verificat la
+    ANAF.
+  - Un client care nu poate primi oferte apare în listă cu „De completat:
+    ...”. Dacă îl alegeți, ofertarea arată motivul și butonul
+    „Completează fișa clientului”. „Previzualizare” și „Generează lista”
+    rămân oprite până la completare (serverul refuză oricum).
+  - Fișa clientului arată „Nu poate primi oferte: ...”. La salvare:
+    · adresa de livrare este obligatorie;
+    · la Retail, un CUI scris se verifică la ANAF (lăsat gol = persoană
+      fizică).
+  - Clienții adăugați înainte de verificare: „Editează” -> „Verifică la
+    ANAF”. Administrare -> Verificare date & calcule îi arată pe toți, la
+    „Nu pot primi oferte până la completarea fișei”.
+
+  Prețul anterior și evoluția prețurilor
+  - PDF-ul și documentul trimis clientului nu mai arată prețul anterior
+    („Anterior: ...”) și nici revizia internă a politicii. Rămâne doar
+    „Actualizare: <numărul ofertei anterioare>”. Se aplică și ofertelor
+    deja emise, la orice descărcare.
+  - Clientul vede prețul anterior și evoluția prețurilor în portal.
+  - Agentul vede implicit doar PDF-ul ofertei. Butonul „Evoluția
+    prețurilor” arată, pentru uz intern, prețul vechi, cel nou și
+    diferența.
+  - Administratorul vede evoluția direct, ca până acum.
+  - Eticheta „Preț actualizat” (față de ediția anterioară) din lista de
+    ofertare apare doar la administrator.
+
+  Ștergerea ofertelor (doar administratorul)
+  - Oferte salvate -> coșul de pe rând, sau „Șterge oferta” din fereastra
+    ofertei; se cere confirmarea.
+  - Oferta dispare din istoric, din dosarul clientului și din portal.
+    Revizia următoare (dacă există) rămâne legată de oferta dinainte.
+  - O ofertă cu comandă confirmată nu se poate șterge.
+  - Se păstrează o copie în date (rândul offer-deleted:<id>, care intră în
+    Export & import), iar jurnalul notează „Ofertă ștearsă”.
+
+  După actualizare
+  - Nicio tabelă nouă.
+  - Administrare -> Verificare date & calcule, secțiunea „Clienți, portal
+    și comenzi confirmate”: verificați la ANAF clienții afișați și
+    completați-le adresa de livrare.
+
+
+2.13.1 · COSTUL PE ORĂ AL OPERATORULUI LA CAPACE ȘI LA FLEXIBILE
+
+  Cheltuieli -> Personal
+  - „Cost calculat pentru un operator” apare acum în toate cele trei zone:
+    flacoane / borcane, capace / mânere / pompițe și ambalaje flexibile.
+    Fiecare zonă își arată costul pe oră.
+  - Sub cost se vede calculul cu valorile folosite efectiv, de exemplu
+    „(6.000 lei ÷ 21 zile + 50 lei bon) ÷ 8 ore”, adică 41,96 lei / oră,
+    și ce valori vin de la flacoane („Bonul, zilele, orele sunt aceleași ca la
+    flacoane”).
+  - Cum se aplică (neschimbat; calculul era deja corect, doar nu se
+    vedea):
+    · bifat „Valoare proprie”: zona folosește valoarea ei;
+    · nebifat: zona folosește valoarea de la flacoane / borcane, cea
+      afișată gri. Dacă schimbați bonul la flacoane, se schimbă și la
+      capace și la flexibile, acolo unde nu e bifat.
+  - Costul pe oră intră în prețul fiecărui produs, împărțit la
+    productivitatea utilajului: operatori × cost pe oră ÷ bucăți (sau
+    kg) pe oră.
+
+
+2.13.0 · TEMĂ UNITARĂ CU MENIUL SUS, O SINGURĂ DERULARE PE PAGINĂ,
+         VERIFICAREA COMPLETĂ A DATELOR ȘI A CALCULELOR
+
+  Tema (platforma și ambele portaluri)
+  - Nu mai există bara închisă la culoare din stânga. Sus: bara albă cu
+    logo-ul ELECTRIC pe același fundal alb, numele aplicației cu
+    versiunea, starea ediției, data și contul (din cont: Deconectare).
+  - Dedesubt, meniul pe file: Privire de ansamblu, Ofertare, Clienți,
+    Costuri, Politică comercială, Achiziții, Administrare. Grupele cu mai
+    multe pagini se deschid ca listă. Numerele (oferte, prețuri negociate,
+    comenzi de aprobat, propuneri de preț) apar lângă file. Agenții văd
+    paginile lor direct pe file, fără liste.
+  - Fila activă e subliniată cu roșul ELECTRIC din logo. Roșul se
+    folosește doar pentru acțiunea principală și elementul activ;
+    suprafețele sunt albe pe gri neutru, legăturile albastre. Aceeași
+    temă și la autentificare.
+  - Pe telefon și pe tabletă (ecran sub 900 px) butonul ☰ deschide
+    lista completă a paginilor, cu contul și deconectarea.
+  - Portalul clienților (/client) și portalul furnizorilor (/furnizor):
+    aceeași temă, antet alb cu file, titluri compacte, autentificare pe
+    fundal deschis.
+
+  O singură derulare pe pagină, titluri compacte
+  - Paginile nu mai au „ferestre” cu derulare proprie: tabelele și
+    listele curg în pagină până la ultimul produs, iar pagina se derulează
+    o singură dată, cu rotița sau cu degetul.
+  - Meniul și capul de tabel rămân lipite sus la derulare.
+  - Nicio derulare laterală: tabelele încap pe lățimea ecranului (pe
+    telefon devin carduri, ca până acum). Matricea preformelor pe
+    furnizori încape întreagă.
+  - Titlul paginii ocupă un rând, cu descrierea scurtă dedesubt, în locul
+    benzii mari de până acum.
+  - Prețuri & ofertare: lista produselor curge în pagină, iar bara cu
+    totalul și butoanele rămâne vizibilă jos.
+  - Verificat pe desktop, laptop, tabletă și telefon, pentru administrator,
+    agent și contul doar pentru achiziții, pe toate paginile din meniu:
+    nicio zonă cu derulare proprie, nicio derulare laterală, niciun tabel
+    tăiat.
+
+  Verificare date & calcule (Administrare -> Verificare date & calcule)
+  - Doar pentru administrator și doar citire: nu modifică nimic. Pornește
+    la deschiderea paginii și durează aproximativ o secundă; butonul
+    „Verifică din nou” o repetă oricând.
+  - Calculul prețurilor (ediția activă și ediția deschisă): la fiecare
+    produs activ, prețul e refăcut pas cu pas.
+    · bază × (1 + adaos) + transport + accesorii
+    · rotunjirea, TVA-ul și defalcarea care însumează prețul
+    · salariile, bonurile, energia și indirectele, refăcute din Cheltuieli
+      și din setările utilajului
+    · materia primă, din prețul preformei (sau gramaj × €/kg) × curs ×
+      rebuturi
+    · capacul borcanelor și formula de bază
+    · ordinea adaosurilor pe categorii de clienți
+    · transportul: proporțional cu distanța la camion și TIR; la Pallex,
+      un număr întreg de paleți
+    · prețul unitar, care nu crește la cantități mai mari
+    · prețul de fabrică
+  - Legăturile dintre date:
+    · produse -> familii, preforme (cu același gramaj), capace, utilaje,
+      rețete
+    · preforme -> furnizori; ofertele de preforme și cele de achiziție
+    · prețul activ de achiziție, care trebuie să fie cel din sursa lui
+    · adaosurile pe județe și cheltuielile de bază
+  - Ofertele emise:
+    · fiecare linie (cantitate × preț, TVA) și totalurile ofertei
+    · clientul, ediția, reviziile și prețurile negociate
+    · prețul de pe ofertă, față de ce calculează ediția ei
+  - Clienții (CUI-uri duble), conturile din portal, cererile clienților și
+    comenzile confirmate.
+  - Achizițiile:
+    · totalurile comenzilor la furnizori și valoarea în EUR
+    · ambalaje × cantitatea pe ambalaj
+    · recepțiile și rezumatul din liste
+    · valoarea crescută după aprobare
+    · prețurile furnizorilor: trepte, valabilitate, prețul comparabil
+      €/unitate
+    · legăturile cu politica comercială
+  - Browser = server: 1.200 de cazuri de preț sunt calculate din nou în
+    browser și comparate cu serverul. Ofertarea calculează în browser,
+    ofertele salvate se calculează pe server: rezultatele trebuie să fie
+    identice.
+  - Rezultatul are două niveluri:
+    · Erori: calcule greșite sau legături rupte. Trebuie să fie 0.
+    · Avertismente: date de completat, de exemplu produse fără preț
+      calculabil, utilaj inactiv sau adaos lipsă pentru o categorie.
+    Rândurile au „Deschide”, care duce la produs, client, ofertă sau
+    comandă. Aceeași problemă la mai multe produse apare o singură dată,
+    cu numărul și primele nume. Filtre: Toate / Erori / Avertismente.
+  - Testat separat: motorul din browser și cel de pe server dau aceleași
+    rezultate pe aproximativ 1,46 milioane de cazuri. Au fost 10 ediții,
+    cu toate produsele, categoriile de clienți, transporturile, județele,
+    cantitățile și unitățile. Erorile introduse intenționat (totaluri,
+    legături, prețuri, trepte) sunt toate găsite.
+  - Mesajele de eroare ale calculului sunt acum aceleași în browser și pe
+    server.
+
+  După actualizare
+  - Nicio tabelă nouă, nicio setare nouă.
+  - Deschideți Administrare -> Verificare date & calcule. La Erori trebuie
+    să fie 0; completați, pe rând, ce arată Avertismentele.
+
+
+2.12.0 · COMANDA PROFESIONALĂ LA FURNIZORI, PREȚUL DE ACHIZIȚIE FAȚĂ DE
+         POLITICA COMERCIALĂ, CERERI DE OFERTĂ ȘI DE DISCOUNT
+
+  Comanda la furnizor (ambalaje, încărcare, descărcare)
+  - Pe fiecare linie: „Câte cutii / octabine / saci” și cantitatea pe
+    ambalaj (din fișa produsului); cantitatea se calculează singură
+    (21 de cutii × 13.000 buc = 273.000 buc). În antet: „Ambalaje: 52 de
+    cutii”. Se poate scrie și direct cantitatea, ca până acum.
+  - Încărcare la furnizor, Descărcare la noi (cu ziua: „luni, 12.10.2026”),
+    Program de descărcare („putem descărca și dacă ajunge ~18:00”),
+    Transport (livrează furnizorul / transportul nostru / transportator).
+    Încărcarea nu poate fi după descărcare.
+  - E-mailul către furnizor: mesajul gata scris (încărcarea, descărcarea
+    „tot luni”, programul și rugămintea de confirmare), tabelul Cod /
+    Produs / Cantitate / Preț / Valoare cu totalul (ambalaje și valoare),
+    încărcarea, descărcarea, programul, transportul și adresa de livrare,
+    PDF-ul comenzii atașat și butonul „Vezi și confirmă comanda”.
+  - PDF-ul comenzii: cantitatea în ambalaje, „Total ambalaje”, încărcarea,
+    descărcarea, programul și transportul.
+  - Furnizorul confirmă din link sau din portal: câte ambalaje, prețul,
+    data la care marfa este disponibilă și „Stoc / observație” pe fiecare
+    poziție (ex. „15 în stoc, restul din 14.10”). Nota apare în comandă
+    („furnizor: ...”). Diferențele marchează comanda „cu modificări”, iar
+    un preț sau o valoare mai mare o trimit din nou la aprobare. La
+    preluarea modificărilor, ambalajele urmează cantitatea confirmată
+    (21 -> 20 de cutii).
+
+  Prețul de achiziție față de politica comercială
+  - Fiecare material sau produs din Achiziții se leagă de prețul folosit
+    în politica comercială: preforma (prețul de bază din politică,
+    €/1.000 buc), materia primă (flexibile, indici, familii), capacele,
+    ambalarea din Cheltuieli (folie, stretch, tăviță, palet) sau costul
+    de achiziție al produselor cumpărate. Sistemul propune singur legătura
+    (preforma cu același gramaj, filet și culoare; granulele după polimer):
+    butonul „Leagă” din fișa produsului. Altfel: „Editează” -> „Preț în
+    politica comercială”.
+  - Colega de la achiziții negociază și introduce prețurile ca până acum;
+    sistemul le compară cu politica, în EUR pe unitate, fără transport:
+    în fișa produsului (prețul țintă, cel mai bun preț activ, diferența),
+    lângă fiecare preț (comparator, „Prețuri furnizori”, propunerile
+    furnizorilor) și în comandă, pe loc, cât se scrie prețul
+    („+4,2% Peste politica comercială: comanda o aprobă doar
+    administratorul”).
+  - Politica de vânzare nu se schimbă singură. Prețurile mai mici nu cer
+    nicio aprobare în plus.
+  - Orice preț mai mare decât politica: comanda o aprobă DOAR
+    administratorul. Aprobatorul vede „Aprobă” dezactivat și motivul, iar
+    serverul refuză oricum. La trimiterea la aprobare administratorul
+    primește e-mailul „Peste politica comercială, de aprobat” (adresa
+    din Echipă & acces -> Achiziții). Vederea „Peste politică” în Comenzi
+    la furnizori. La aprobare, prețul din politică se păstrează pe linie,
+    pentru analiză, chiar dacă politica se schimbă mai târziu.
+  - Regula nu se poate ocoli: colegii pot lega produsele nelegate, dar o
+    legătură existentă o schimbă sau o scoate doar administratorul.
+    Prețul din politică se reține și la trimiterea la aprobare (o legătură
+    scoasă după aceea nu schimbă nimic), iar un produs legat al cărui preț
+    din politică nu se poate calcula (ex. politica pe kg, produsul fără
+    greutate pe bucată) cere tot aprobarea administratorului.
+  - Setări achiziții -> „Colegii de la achiziții văd prețul țintă din
+    politica comercială” (implicit da; o schimbă doar administratorul).
+    Fără bifă, colegii văd doar „peste / în / sub politică”, fără cifre.
+    Costul de achiziție al produselor comerciale cumpărate îl vede, ca
+    până acum, doar administratorul. În istoricul comenzii nu apar
+    procente față de politică.
+  - PDF-ul, e-mailul și portalul furnizorului nu conțin nimic din politică.
+
+  Analiza (Rapoarte achiziții -> „Achiziții față de politica comercială”)
+  - Pe perioada aleasă: câte articole sunt peste politică, cât am plătit
+    peste politică (pe fiecare comandă aprobată, față de politica de la
+    data aprobării), cât am cumpărat sub politică, câte articole cumpărate
+    nu sunt legate.
+  - Pe fiecare articol: prețul din politică, media plătită, ultima
+    achiziție, cel mai bun preț activ acum, diferența și suma plătită
+    peste / sub. File: Peste politică, Sub politică, Nelegate, Toate;
+    primele sunt cele care ne costă cel mai mult.
+  - Ce are de făcut colega de la achiziții, pe fiecare rând: „Cere
+    discount” (peste politică), „Cere ofertă de la încă un furnizor”
+    (un singur furnizor), „Renegociază prețul” (preț mai vechi de 6 luni),
+    „Leagă de politica comercială”.
+  - Acasă (Achiziții): indicatorul „articole peste politica comercială”
+    (cu suma plătită peste în ultimele 6 luni) și lista lor. Numărul de
+    ciorne apare acum sub „de aprobat”.
+
+  Cereri de ofertă și de discount către furnizori
+  - Din fișa produsului sau din analiză: „Cere discount” / „Cere ofertă”.
+    Alegeți furnizorii (primii sunt cei care au deja preț), scrieți un
+    mesaj dacă vreți; lista produselor cu prețurile actuale se adaugă
+    singură.
+  - Pe e-mail (cu buton spre portal pentru furnizorii care au cont) sau ca
+    text de copiat (WhatsApp, e-mailul propriu). Dacă unui furnizor ales
+    îi lipsește adresa, nu pleacă niciun e-mail și mesajul spune la cine.
+  - În portalul furnizorului: „Aveți o cerere de ofertă de la noi” ->
+    „Prețurile mele” -> „Propuneți preț” (30 de zile; merge și pentru
+    produse pe care nu ni le livrează încă). Propunerea devine valabilă
+    doar după ce o acceptă achizițiile; în fișa produsului și în
+    „Prețuri furnizori” se vede imediat față de politică.
+
+  După actualizare
+  - Nicio tabelă nouă. Legătura stă în fișa produsului, cererile de ofertă
+    în rândurile ach:rfq:<id>, setarea în ach:cfg (toate în settings).
+  - Rapoarte achiziții -> „Nelegate”: legați materialele și produsele
+    cumpărate, ca analiza să le poată compara.
+  - Completați adresa de e-mail a administratorului în Echipă & acces ->
+    Achiziții, ca să primească aprobările peste politică (fără ea, e-mailul
+    ajunge la aprobatori, care văd că doar administratorul poate aproba).
+  - Comenzile aflate deja în aprobare primesc semnalul „peste politică”
+    la prima deschidere a modulului Achiziții.
+
+
+2.11.0 · DATE INTRODUSE CORECT PESTE TOT, BUNUL DE TIPAR LA ETICHETE,
+         CERNELURI ȘI ALTE CATEGORII NOI ÎN ACHIZIȚII
+
+  Corectura datelor (platformă, portalul clienților, portalul furnizorilor)
+  - La scriere: în fiecare câmp intră doar ce are voie să intre.
+    Fără cifre în nume și localități, fără litere în cantități, prețuri,
+    zile, cod poștal sau telefon, fără spații la început și fără spații
+    duble. Diacriticele greșite se corectează pe loc (ş -> ș, ţ -> ț,
+    ã -> ă), iar caracterele invizibile copiate din alte programe dispar.
+  - Numerele: la zecimale (kg, lei, euro, %) punctul devine virgulă
+    (12.5 -> 12,5), iar „1.234,56” este citit corect (1234,56). La bucăți,
+    paleți, cutii și zile, punctul este separator de mii: 10.000 -> 10000.
+    Dacă scrieți 1.500 într-un câmp cu zecimale, sub câmp apare
+    avertismentul „1,500 = 1,5. Pentru 1500 se scrie fără punct”.
+  - La ieșirea din câmp, textul primește forma corectă:
+    · nume: „ion POPESCU” -> „Ion POPESCU”, „ion popescu” -> „Ion Popescu”;
+    · firme: „demo preforme sa” -> „Demo Preforme SA”, „s.r.l.” -> „SRL”;
+    · localități: „focsani” -> „Focșani”, „bucuresti sector 3” ->
+      „București, Sector 3” (peste 300 de localități cu diacritice);
+    · străzi: „str mihai viteazu nr 5 bl a2” -> „Str. Mihai Viteazu nr. 5
+      bl. A2”; virgula și spațiile se pun corect;
+    · telefon: „0722.000.000” -> „0722 000 000”, „+40 237 22 10 82” ->
+      „+40 237 221 082” (mai multe numere: cu virgulă sau „/” între ele);
+    · e-mail: litere mici, fără spații („Ion@Firma,ro” -> „ion@firma.ro”);
+    · CUI: „ro 1447920” -> „RO1447920”, cu cifra de control verificată;
+      Nr. Reg. Com. (J39/123/1991 sau J1991000559395), cod poștal 6 cifre,
+      site („www.firma.ro”), coduri de produs cu majuscule.
+  - Ce nu se poate corecta automat (telefon incomplet, CUI greșit, e-mail
+    fără domeniu, cod poștal incomplet) apare cu roșu sub câmp și
+    salvarea este refuzată cu același mesaj.
+  - Serverul aplică aceleași reguli, deci nimic greșit nu ajunge în bază,
+    nici dacă cineva ocolește formularul. Parolele și formulele rămân
+    exact cum sunt scrise. Datele vechi nu se modifică singure: se
+    corectează la prima salvare a fișei (telefoanele scrise greșit
+    trebuie completate corect atunci).
+
+  Bunul de tipar (BAT) la etichete
+  - Pe fiecare linie de etichete din comandă apare „Bun de tipar”:
+    încărcați grafica (PDF, AI, EPS, CDR, PSD, TIFF, SVG, imagini, ZIP;
+    până la 60 MB pe fișier, pe bucăți, merge și pe telefon).
+  - Comanda cu etichete nu poate fi trimisă furnizorului fără grafică
+    pe aceste linii (mesajul spune pe care).
+  - Furnizorul vede și descarcă grafica din link sau din portal și ne
+    trimite BAT-ul lui. La noi apare „BAT de aprobat” (în meniu, pe pagina
+    Achiziții și în vederea „BAT / grafică” a comenzilor), cu e-mail către
+    colegii de la achiziții.
+  - „Aprobă BAT” sau „Cere corecturi” (cu motiv). Furnizorul vede decizia
+    și primește e-mail; dacă trimite un BAT nou, acesta revine la aprobare.
+    BAT-ul primit pe e-mail se poate încărca de noi („BAT primit”).
+  - Pe PDF-ul comenzii: „BAT aprobat: <fișier>, <data>” sau „tipărirea
+    începe doar după aprobarea bunului de tipar”. BAT-ul aprobat nu se
+    mai poate șterge.
+  - Regula se aplică oricărei categorii: Setări achiziții -> Categorii ->
+    „Fișiere de tipar (grafică / bun de tipar)”. Este pornită la Etichete
+    și la Clișee de tipar.
+
+  Categorii noi în achiziții (se adaugă singure, o singură dată)
+  - Cerneluri și solvenți: tip (flexo solvent, pe bază de apă, UV,
+    rotogravură, inkjet de marcare, make-up, lac, diluant, solvent de
+    curățare), culoare, cod Pantone / CMYK, suport, utilaj, ambalaj,
+    contact alimentar, valabilitate; pe kg (sau litru).
+  - Clișee de tipar (cu BAT), Consumabile de tipar (benzi de montaj, racle,
+    ribbon, curățare anilox), Adezivi și benzi, Piese de schimb și
+    întreținere.
+  - Categoriile existente rămân cum le-ați lăsat; „Consumabile producție”
+    primește o descriere nouă doar dacă nu a fost modificată.
+
+  Fișierele în achiziții
+  - Până la 60 MB pe fișier (înainte 5 MB) și tipurile de fișiere de tipar
+    de mai sus, la comenzi, furnizori și produse; maximum 500 MB pe
+    înregistrare.
+
+  Corecturi
+  - Câmpul „Adaos fix” din Costul de achiziție acceptă acum și valori
+    negative (cum scria în explicație).
+  - Cantitatea din portalul clienților: la kg se acceptă zecimale (12,5),
+    la bucăți punctul este separator de mii.
+
+
+2.10.0 · ACHIZIȚII: COMENZI LA FURNIZORI ÎN PLATFORMĂ, PORTALUL FURNIZORILOR
+         ȘI LEGĂTURA CU POLITICA COMERCIALĂ
+  Modulul de achiziții predat (achizitii-v1.0.0) este refăcut în platformă:
+  același login, meniul „ACHIZIȚII”, aceeași structură (liste, fișe,
+  secțiuni) și merge pe telefon. Datele stau în baza actuală, fără tabele
+  noi (ca la clienți și comenzi). Pentru materii prime, ambalaje,
+  consumabile și pentru produsele pe care le fabricăm noi, dar le cumpărăm
+  de la alți producători când suntem la capacitate maximă.
+
+  Meniul ACHIZIȚII (pentru colegii cu rol în achiziții)
+  - Achiziții (acasă): de aprobat, aprobate de trimis, neconfirmate,
+    întârziate, cu modificări de la furnizor, prețuri propuse, valoarea
+    comandată luna aceasta și pe ultimele 6 luni, livrările din următoarele
+    14 zile, activitatea recentă.
+  - Comenzi la furnizori: vederi Deschise / De aprobat / De trimis /
+    Neconfirmate / În livrare / Întârziate / Cu modificări / Ciorne /
+    Finalizate / Anulate / Toate, cu număr, căutare și furnizor.
+    Numerotare CA-2026-0001. Traseul: Ciornă -> Aprobare -> La furnizor ->
+    Confirmată -> Recepție -> Finalizată.
+  - Furnizori: date (CUI, regim TVA RO / UE / import), contacte, prețuri,
+    comenzi, livrări la timp și întârzierea medie, valoarea comandată în
+    anul curent, conturile din portal, fișiere, istoric.
+  - Materiale & produse: 11 categorii cu câmpuri proprii (granule,
+    coloranți, preforme, capace, dozatoare, capace aluminiu, etichete,
+    tuburi de carton, ambalaje de livrare, consumabile, produse pentru
+    revânzare); unitate, greutate pe bucată, ambalaj, cantitate pe palet,
+    cantitate minimă, cod WinMentor, cod în politica comercială.
+    Comparatorul de prețuri (EUR / unitate și EUR / kg) și graficul
+    evoluției prețului.
+  - Prețuri furnizori: pe kg, pe bucată sau „materie primă / kg + manoperă
+    / 1.000 buc”; EUR / RON / USD; trepte de cantitate; valabilitate;
+    transport inclus; furnizor preferat; istoric complet. Propunerile
+    furnizorilor se acceptă sau se resping (motivul îl vede furnizorul).
+  - Rapoarte achiziții: pe luni, furnizori și categorii; evoluția
+    prețurilor; diferențele la recepție (cantitate, preț facturat,
+    neconformități); exporturi CSV pentru Excel.
+  - Setări achiziții (administrator): cursul USD (manual sau BNR), prefixul
+    comenzilor, termenul de plată implicit, toleranța la recepție, datele
+    firmei de pe comandă, punctele de livrare, condițiile tipărite,
+    categoriile, date demonstrative (încărcare / ștergere dintr-un clic).
+  Cursul EUR și TVA-ul vin din politica comercială (ediția activă):
+  aceiași parametri și aceleași unități peste tot.
+
+  Comanda
+  - Ciorna: furnizorul, moneda, livrarea, plata, adresa de livrare; pe
+    linii produsul, cantitatea, prețul (preluat din oferta activă a
+    furnizorului, cu treptele de cantitate), codul furnizorului și „pentru
+    client / comandă”. Indicații: câte ambalaje și paleți, rotunjire la
+    ambalaj întreg, sub cantitatea minimă, „mai ieftin la alt furnizor”.
+  - TVA după furnizor: 21% (România), taxare inversă (UE), în vamă (import).
+  - Toate comenzile trec prin aprobare (Administrator sau Aprobator; cine
+    are doar rolul „Achiziții” nu poate aproba). Respingerea cere motiv.
+    Retragere din aprobare, anulare cu motiv, copie (Duplică), închidere
+    cu diferențe.
+  - Trimiterea la furnizor: pe e-mail, cu PDF-ul comenzii atașat și
+    linkul de confirmare (SMTP din „E-mail & documente”), sau „Link
+    copiat” (WhatsApp, e-mailul propriu) și marcarea ca trimisă.
+  - Confirmarea: furnizorul confirmă din link, fără cont, sau din portal
+    (cantități, prețuri, date de livrare); achizițiile pot înregistra și o
+    confirmare primită la telefon. Diferențele marchează comanda „cu
+    modificări”: „Preia modificările furnizorului” le aplică, iar dacă
+    valoarea crește peste cea aprobată sau crește cantitatea ori prețul
+    pe o linie, comanda merge din nou la aprobare (dacă e respinsă,
+    revine la valorile aprobate).
+  - Pe linii intră doar prețul activ al furnizorului comenzii (nu o
+    propunere neacceptată și nici prețul altui furnizor).
+  - Recepția pe documente (aviz, factură, CMR): cantitate primită, preț
+    facturat, lot, conform / neconform. Recepție parțială sau completă
+    (toleranța din Setări). Stocul rămâne în WinMentor.
+  - Documentul comenzii (PDF A4): părțile, condițiile, liniile, totalurile,
+    TVA-ul după regim, observații, condițiile tipărite, semnături.
+  - Mesaje și note pe comandă (vizibile sau nu furnizorului), fișiere
+    (certificate, avize) de până la 5 MB, jurnalul complet.
+
+  Portalul furnizorilor: https://comercial.electricsrl.ro/furnizor
+  - Contul îl creăm din fișa furnizorului („Cont în portal” -> invitație pe
+    e-mail sau link copiat). Furnizorul vede doar comenzile trimise lui,
+    le confirmă, ne scrie, încarcă documente, își vede prețurile, propune
+    prețuri noi (valabile doar după acceptarea noastră) și își actualizează
+    persoanele de contact.
+  - Linkul din e-mail deschide comanda direct, fără cont (cod aleatoriu de
+    64 de caractere), cu PDF, confirmare și mesaje.
+  - Securitate: parole criptate (ca în platformă), blocare după 8 încercări
+    greșite în 15 minute, cereri doar de pe adresa platformei (protecție
+    CSRF), fișiere cu nume aleatorii, servite doar după verificarea
+    drepturilor, sesiuni separate de platformă și de portalul clienților.
+    Linkul de confirmare îl văd în platformă doar cei care pot trimite
+    comanda (Administrator, Achiziții).
+
+  Legătura cu politica comercială
+  - Un material / produs din Achiziții se poate lega de un produs din
+    politica comercială. Pentru produsele pe care le fabricăm de obicei,
+    lângă prețul concurentului apare costul nostru de fabricație (materie
+    primă, producție, ambalare), calculat pe ediția activă: în fișa
+    produsului și pe liniile comenzii. Costul nostru și comparația cu el
+    le văd doar administratorii (ca toate costurile din platformă).
+  - În Produse -> fișa produsului -> „Cum obținem produsul” apare câte
+    prețuri de la alți producători există în Achiziții. Dacă hotărâți să
+    cumpărați produsul, alegeți „Cumpărat”; în „Achiziția” (Costul de
+    achiziție) cardul „Prețuri din Achiziții” preia prețul concurentului ca
+    furnizor (sau îi actualizează prețul), în ediția de lucru.
+  - Politica de vânzare nu se schimbă singură: modelul fabricat /
+    cumpărat îl alegeți dumneavoastră.
+
+  Roluri (Echipă & acces -> coloana „Achiziții”)
+  - Administrator (administratorii platformei îl au automat), Achiziții
+    (comenzi, trimitere, confirmări, recepții, furnizori, prețuri),
+    Aprobator (aprobă / respinge), Doar citire.
+  - „Cont doar pentru achiziții”: colegul vede numai meniul ACHIZIȚII (nu
+    vede prețurile comerciale, clienții și ofertele). Dacă îi scoateți
+    rolul („Fără acces”), contul rămâne blocat și nu devine un cont
+    obișnuit al platformei (se poate debifa explicit).
+  - E-mailul pentru notificări: aprobări de făcut, comenzi aprobate sau
+    respinse, confirmări și mesaje de la furnizori, prețuri propuse.
+  - Legăturile din notificări deschid direct comanda (după autentificare).
+
+  Export & import: achizițiile (furnizori, prețuri, comenzi, conturile din
+  portal) intră în exportul platformei și în copiile de siguranță. Un
+  fișier din versiunile anterioare nu le conține: la import, achizițiile de
+  aici rămân neschimbate. Fișierele încărcate (PDF, imagini) rămân în
+  folderul de date al serverului (electric-private/.../achizitii).
+
+  Corecturi
+  - Butoanele principale (roșii) din fișe aveau textul înclinat și
+    spațiat (moșteneau stilul siglei din meniu): acum au textul normal.
+
+  După actualizare
+  1. Echipă & acces: la fiecare coleg din achiziții alegeți rolul și,
+     dacă vreți, e-mailul pentru notificări (și „doar achiziții”).
+  2. Setări achiziții: verificați datele firmei de pe comandă, punctele de
+     livrare și condițiile; cursul USD (butonul BNR).
+  3. Opțional: „Încarcă datele demonstrative” pentru instruire, apoi
+     „Șterge datele demonstrative” înainte de lucrul real.
+  4. Adăugați furnizorii, materialele și prețurile; la furnizorii care
+     folosesc portalul: „Cont în portal”.
+  E-mailurile (comenzi, invitații, notificări) folosesc SMTP-ul din
+  „E-mail & documente”. Fără SMTP, comanda se trimite prin „Link copiat”,
+  iar invitațiile în portal arată linkul de activare de copiat.
+
+2.9.0 · STRUCTURĂ CLARĂ PE TOATĂ PLATFORMA (DUPĂ PRINCIPIILE SALESFORCE),
+        TELEFON ȘI TABLETĂ, VERIFICAREA LEGĂTURILOR
+  Funcțiile rămân aceleași; se schimbă organizarea și interfața.
+
+  Sistem vizual unitar (platforma internă)
+  - Fiecare pagină are același antet: pictograma zonei, zona (Comercial /
+    Back-office), titlul, descrierea scurtă și acțiunile în dreapta.
+  - Carduri albe cu chenar fin, spațiere egală, etichete gri deasupra
+    valorilor, file (tab-uri) subliniate, legături de navigare albastre
+    (numele de produse, oferte, „Vezi”), roșul ELECTRIC pentru acțiunea
+    principală. Secțiunile din fișe au bandă de titlu.
+
+  Pagini de înregistrare (ca „Opportunity” în Salesforce)
+  - Antet cu tipul înregistrării, titlul, insignele de stare, butoanele de
+    acțiune (cele rare sub „⋯”) și câmpurile-cheie.
+  - Clienți: fișa clientului are în antet localitatea, contactul, telefonul,
+    e-mailul, ofertele și comenzile; acțiunile Ofertă nouă / Editează /
+    Fișă PDF (descărcarea sub „⋯”). În stânga: Ultimele prețuri, Oferte și
+    revizii, Evoluția prețurilor, Produsele clientului, Comenzi, Cereri din
+    portal. În dreapta: Adrese, Contact și categorie (internă), Portalul
+    clientului.
+  - Produse: fișa produsului are antetul cu familia, unitatea, volumul,
+    filetul, fabricat / cumpărat și insignele Activ / Verificat.
+  - Costul de achiziție: antet cu furnizorul, prețul activ (și în lei pe
+    unitatea de vânzare), prețul calculat, modul, materia primă și baza;
+    acțiunile Acceptă prețul calculat, Suprascrie manual, Revenire la
+    calcul automat, Preț nou de la furnizor (Fișa produsului, Alt furnizor
+    și ștergerea unui furnizor neutilizat sub „⋯”). Secțiuni pliabile:
+    Furnizorul și unitatea prețului, Prețul de referință, Regula de
+    indexare, Calculul prețului. În dreapta: Furnizori (n) și Istoricul
+    prețului ca cronologie (cine, când, revizia, prețuri), cu „Vezi tot
+    istoricul”.
+  - Secțiunile strânse / deschise se țin minte pe fiecare calculator.
+
+  Liste uniforme: Clienți, Oferte salvate, Prețuri negociate, Costuri de
+  achiziție au același antet: titlu, „N elemente · sortat după …”,
+  căutare și filtre.
+
+  Telefon (iPhone, Android) și tabletă
+  - Tabelele care nu încap devin carduri: un rând = un card, fiecare valoare
+    cu eticheta coloanei (lista de prețuri, oferte salvate, produse,
+    preforme, ambalare, utilaje, politici, echipă etc.). Fără derulare
+    stânga–dreapta.
+  - Pe ecranele tactile butoanele și câmpurile au minimum 36–40 px, iar
+    câmpurile au text de 16 px (iPhone nu mai mărește pagina când scrieți).
+  - Dialogurile se deschid ca foaie de jos, pe toată lățimea, cu derulare.
+  - Fișele (client, cost de achiziție) au pe telefon file „Activitate /
+    Detalii” sau „Detalii / Furnizori și istoric”. Clienți: întâi lista,
+    apoi fișa, cu „← Toți clienții”.
+  - Laptop (1280 px): tabelele de costuri din Produse și Oferte salvate
+    încap fără derulare.
+  - Portalul clienților: ofertele primite pe două rânduri (date, apoi
+    butoanele), câmpuri de 16 px și ținte de atingere mai mari.
+
+  Legături verificate și corectate (Costuri de achiziție)
+  - Adăugarea unei materii prime de referință care exista deja bloca
+    pagina: acum apare mesajul „Materia primă există deja.”
+  - „Folosit în” la o materie a flexibilelor: produsele cumpărate nu mai
+    apar la „Produse fabricate” (apar o singură dată, la cele cumpărate).
+  - „N produse” de la o materie de referință deschide exact acele produse.
+  - Un salt (din Cheltuieli, Privire de ansamblu, activare) golește
+    filtrele rămase, ca produsul căutat să fie vizibil.
+  - Dialogul de activare duce direct la previzualizarea prețurilor de
+    aprobat; cardul din Privire de ansamblu duce la previzualizare sau la
+    „necesită intervenție”.
+  - Un produs șters își șterge și relațiile cu furnizorii.
+  - Nou: din costul unui produs, „prețul materiei prime” (Cheltuieli sau,
+    pentru materia familiei, Produse -> Modelul de calcul) și „toate
+    produsele indexate după ea”.
+  - O materie de referință folosită (și numai în reguli sau la furnizori
+    neindexați) nu se poate șterge; butonul spune unde este folosită.
+
+  Matricea Preforme & furnizori rămâne lată pe desktop (o coloană pe
+  furnizor): folosiți filtrul „Toți furnizorii” pentru a lucra pe unul.
+
+2.8.0 · COSTUL DE ACHIZIȚIE AL PRODUSELOR CUMPĂRATE (PREȚ MANUAL SAU INDEXAT
+        DUPĂ MATERIA PRIMĂ)
+  Un motor general pentru toate produsele pe care le cumpărăm (capace,
+  pompițe, flacoane, borcane, ambalaje flexibile și orice familie nouă).
+  Comenzile, configuratorul și politica comercială rămân la fel: costul de
+  achiziție este doar sursa de cost; adaosurile, negocierile și celelalte
+  reguli se aplică peste el, ca până acum.
+
+  Fabricat sau cumpărat
+  - Produse -> fișa produsului -> „Cum obținem produsul”: „Fabricat de noi”
+    / „Cumpărat de la furnizor” (la capace: „Fabricat (injecție)” /
+    „Cumpărat”, ca până acum). Datele de fabricație (preforma, injecția,
+    configurația flexibilului) rămân în produs: se poate trece oricând
+    înapoi.
+  - La un flexibil cumpărat, dimensiunile rămân pentru gramaj, desen,
+    specificație, minim și transport Pallex; traseul de producție nu se
+    mai folosește.
+
+  Prețul de achiziție (butonul „Cost de achiziție” din fișa produsului sau
+  meniul nou „Costuri de achiziție”)
+  - Furnizorul (din lista de furnizori sau unul nou), moneda (lei / €) și
+    unitatea prețului: kg, buc, 1.000 buc, set sau rolă. Conversia la
+    unitatea de vânzare se face automat, prin gramaj (al produsului, al
+    geometriei flexibile sau unul propriu ofertei).
+  - Modul „Manual”: prețul introdus de la furnizor este prețul activ.
+  - Modul „Indexat”: prețul furnizorului este legat de prețul materiei prime
+    din aceeași revizie. La o revizie nouă:
+      preț calculat = preț bază + (preț MP nou − preț MP bază) × kg pe
+                      unitate × coeficient (+ adaos fix)
+    Exemplu: 12,00 lei/kg cu MP 7,00 lei/kg; MP 7,60 -> 12,60 lei/kg;
+    MP 6,60 -> 11,60 lei/kg; cu coeficient 0,80 -> 12,48 lei/kg.
+    La bucată se folosește gramajul: capac 2,5 g, MP +0,10 €/kg ->
+    +0,25 € / 1.000 buc. Moneda materiei prime se convertește cu cursul.
+    Formula proprie (opțional), cu variabilele baza, mp_nou, mp_baza, delta,
+    kg, coef, fix, curs (ex. baza * mp_nou / mp_baza).
+  - Prețul calculat NU se aplică singur: „Acceptă prețul calculat”,
+    „Suprascrie manual…” (prețul real al furnizorului; baza și calculul
+    rămân, se vede diferența față de calculat) și „Revenire la calcul
+    automat”. „Preț nou de la furnizor…” face din prețul primit noua bază.
+  - Mai mulți furnizori pe produs: „Alt furnizor”, fiecare cu prețul,
+    moneda, unitatea, regula și istoricul lui; „Folosește acest furnizor”
+    alege furnizorul folosit la preț.
+  - Istoricul fiecărei relații: data, revizia, cine, operația, prețul
+    furnizorului, prețul materiei prime, variația, coeficientul, prețul
+    calculat, cel manual și cel activ. Autorul și revizia se completează pe
+    server la salvare; fiecare operație apare și în jurnalul de activitate.
+
+  Revizia materiei prime și aprobarea
+  - Cheltuieli -> Materie primă: dacă se schimbă prețul unei materii prime
+    de care depind produse cumpărate, apare banda „N produse cumpărate au
+    preț de achiziție recalculat” -> „Previzualizează și aprobă”.
+  - Costuri de achiziție: pe fiecare materie primă modificată, variația
+    (ex. „PP +0,100 €/kg”) și produsele afectate cu prețul vechi, prețul nou
+    calculat, diferența și procentul. Se bifează toate sau doar unele ->
+    „Aprobă selecția”. Prețurile aprobate intră în politica comercială după
+    „Salvează modificările” și „Activează ediția”. Ofertele emise își
+    păstrează prețurile.
+  - La activare, dialogul spune câte prețuri recalculate nu sunt aprobate
+    (rămân prețurile active de acum).
+  - Stări: Indexare automată la zi · Preț calculat – în așteptarea aprobării
+    · Override manual activ · Preț manual · Fără materie primă de
+    referință · Materia primă nu are preț · Lipsește prețul materiei prime
+    la bază · Fără gramaj · Fără preț de achiziție. Sus, filtrele pe stări
+    și „necesită intervenție”.
+
+  Reguli pe familii (moștenire + suprascriere)
+  - Costuri de achiziție -> „Reguli de indexare pe familii”: materia primă,
+    coeficientul și (opțional) formula, o singură dată pe familie (inclusiv
+    pe familiile flexibile). Produsele le moștenesc; fiecare relație cu un
+    furnizor le poate suprascrie.
+
+  Materii prime
+  - Se pot folosi direct HDPE / LDPE / masterbatch (capace), materiile
+    flexibilelor și materia primă a familiilor. Pentru materiile pe care nu
+    le prelucrăm (ex. PET, PP): Cheltuieli -> Materie primă -> „Materii
+    prime de referință pentru produse cumpărate”.
+  - „Folosit în” la o materie primă arată separat produsele fabricate și
+    „Produse achiziționate indexate după …”.
+  - Privire de ansamblu: cardul „Costuri de achiziție” (de aprobat /
+    necesită intervenție).
+
+  Prețurile vechi din produse (capace „€ / 1.000 buc”, „Preț de achiziție”)
+  rămân valabile până se configurează costul de achiziție al produsului:
+  prima configurare le preia ca preț de referință.
+
+2.7.0 · DESENUL TEHNIC AL PRODUSELOR, GRAMAJ <-> GROSIME, REPERE FĂRĂ DUPLICATE
+  Modulul de desen din platforma anterioară (vedere plană cotată, ca în
+  fișele tehnice) este acum în platformă, pentru ambalajele flexibile:
+  sacoșe maiou, saci (cu sau fără pliuri), saci menajeri (și cu șnur),
+  pungi, sacoșe banană, plicuri de curier și folii pe rolă.
+
+  Portalul clienților:
+  - Produsele flexibile au o miniatură a desenului. Un clic pe miniatură
+    sau pe denumire deschide „fișa produsului”: desenul tehnic cotat
+    (lățime + pliuri, lungime, decupaj, grosime, imprimare),
+    specificațiile (dimensiuni, grosime, material, gramaj, bucăți la kg,
+    set / rolă) și prețul: prețul de azi în aceleași condiții și prețul
+    ofertat. La prețurile pe kilogram apare și echivalentul pe bucată.
+  - Fișa se deschide din Acasă, Produsele mele, Catalog, Lista mea și
+    Oferte (butonul nou „Poziții” arată pozițiile ofertei cu prețul
+    ofertat; un clic pe produs deschide fișa).
+  - Clientul nu vede costuri, rețeta internă sau categoria lui.
+  - Imprimarea este desenată ilustrativ (logo-ul ELECTRIC, în separații de
+    culoare); macheta se confirmă separat.
+
+  Ofertare (agent / administrator), „Reper flexibil configurat”:
+  - Desenul se actualizează pe loc, lângă câmpuri; un clic îl mărește,
+    cu toate specificațiile.
+  - Gramaj <-> grosime: lângă grosime este câmpul „Gramaj (g / buc)”.
+    Grosimea introdusă -> gramajul calculat. Gramajul introdus -> grosimea
+    calculată (cât rezultă, ex. 18,983 µm); dacă apoi se schimbă
+    dimensiunile sau materialul, gramajul rămâne și grosimea se
+    recalculează. Agentul decide: păstrează gramajul lui (cu grosimea
+    calculată) sau apasă „Rotunjește la 19 µm (8,007 g)” și păstrează
+    grosimea rotundă, cu gramajul calculat.
+    Exemplu: sacoșă maiou 320+(2x100)x600, 50 µm, HDPE -> 26,448 g/buc.
+  - La produsele cu bucată, unitatea implicită a ofertei este „buc”
+    (preț pe bucată în ofertă și în portal); kilogramul rămâne la alegere.
+  - Reperele existente apar primele: „Alege din reperele existente” arată
+    întâi reperele clientului, apoi pe cele ofertate altor clienți
+    („ofertat la …”) și produsele din catalog, cu căutare și miniatura
+    desenului. Un clic completează reperul.
+  - Fără duplicate: dacă dimensiunile introduse corespund unui reper
+    existent, dialogul spune care este. Dacă e al clientului, oferta
+    folosește produsul existent (nu se creează altul); dacă a fost ofertat
+    altui client, se folosește aceeași denumire; dacă există în catalog:
+    „Adaugă produsul din catalog”.
+  - Serverul verifică și el: un client nu poate avea același reper de două
+    ori (aceleași dimensiuni, material, imprimare și familie), nici la
+    ofertare, nici din fișa clientului.
+
+  Fișa clientului -> Produse: miniatura desenului la fiecare reper (un clic
+  îl mărește). Aceeași listă de repere existente la „Produs configurat”.
+
+  Ambalaje flexibile -> familie: „Desen tehnic” (la familiile de saci și
+  pungi): automat sau ales (sac, sac cu șnur, pungă cu suduri laterale,
+  sacoșă banană, plic). Sacoșele maiou și foliile au desenul lor. Automat:
+  plic dacă are clapă, banană dacă are mâner decupat, sac dacă are pliuri
+  (și la Saci / Saci menajeri), altfel pungă. După modificare: „Activează
+  ediția”, ca de obicei.
+
+  Culoarea din desen se ia din materia primă / rețetă (negru, alb, colorat,
+  transparent). În specificație, grosimea se scrie cu cel mult o zecimală
+  (47,3 µm).
+
+2.6.0 · UN SINGUR DOSAR DE OFERTE PE CLIENT
+  Dacă un client are deja o ofertă, orice ofertă nouă pentru el pornește
+  automat de la cea mai nouă ofertă a lui, ca revizie, indiferent cine a
+  emis-o.
+  - Prețuri & ofertare -> alegeți clientul: dacă are oferte, apare banda
+    albastră „Dosarul clientului …”: „Revizia N a ofertei ELE-… din …
+    (agentul) · X oferte în dosar”. Produsele ofertate atunci sunt bifate,
+    cu cantitățile și ambalarea de atunci; coloana „Anterior” arată prețul
+    vechi. Agentul adaugă produsele noi (și poate debifa ce nu mai trebuie).
+  - Produsele alese înainte de a alege clientul rămân și se adaugă peste
+    oferta veche.
+  - La fel din fișa clientului („Ofertă nouă”, „Ofertează” cu produsele
+    clientului) și din cererile din portal („Ofertează”: produsele cerute
+    se adaugă peste ultima ofertă, cu cantitățile din cerere).
+  - „Reofertează” pe o ofertă mai veche deschide cea mai nouă ofertă a
+    clientului (cu mesaj).
+  - Pentru un client cu dosar, „Simplu · listă generală” este inactiv:
+    lucrați pe revizie; produsele se adaugă din catalog („Bifează
+    rezultatele” pentru mai multe).
+  - Categoria și județul se iau din fișa de acum a clientului.
+
+  Regula se verifică pe server, la previzualizare și la emitere:
+  - fără revizie, pentru un client care are oferte: „Clientul X are deja
+    oferta ELE-… O ofertă nouă pentru el se face doar ca revizie a ultimei
+    oferte”;
+  - dacă între timp un coleg a emis o revizie mai nouă: „Între timp a fost
+    emisă o ofertă mai nouă pentru X: ELE-… (agentul). Alegeți din nou
+    clientul: revizia pornește de la ea.”;
+  - un client din Clienți nu mai poate fi scris de mână ca „client
+    neînregistrat” (platforma cere alegerea fișei).
+
+  Dosarul e comun echipei: agenții văd în fișa clientului toate ofertele
+  lui (și ale colegilor) și le pot continua. „Oferte salvate” arată în
+  continuare ofertele proprii.
+  Listele în lot (mai multe categorii) se pot emite doar pentru un client
+  fără oferte; dosarul continuă apoi cu lista din categoria clientului.
+
+2.5.0 · PREȚURI NEGOCIATE SUB POLITICA COMERCIALĂ
+  Cine poate negocia: Echipă & acces -> la agent, bifa „Poate negocia sub
+  politică” (administratorii pot oricum). Ceilalți agenți văd doar
+  prețul de listă, ca până acum.
+
+  La ofertare (Prețuri & ofertare), cu clientul ales din Clienți:
+  - Prețul unitar al unei poziții bifate are un chenar punctat: un clic
+    deschide „Preț negociat”. Se vede prețul de listă; agentul scrie
+    prețul negociat (sub listă) și, opțional, motivul (ex. „concurentul X
+    oferă 0,295”).
+  - Rândul arată prețul negociat, prețul de listă tăiat și reducerea în
+    procente; jos apare „1 preț negociat”. Clientul vede în PDF doar
+    prețul negociat.
+  - Prima negociere pentru un produs la un client nu are limită.
+  - La o nouă ofertă pentru același client și același produs, reducerea
+    nu poate crește. Minimul = prețul de listă de acum − reducerea de la
+    ultima negociere. Exemplu: lista 0,3214, negociat 0,3000 (reducere
+    0,0214). În noua variantă a politicii preforma se scumpește și lista
+    devine 0,3314: minimul este 0,3100. Dacă agentul scrie 0,3050,
+    platforma nu îl lasă și îi explică: „prețul de listă a crescut cu
+    0,0100 lei (cheltuieli suplimentare în noua variantă a politicii), iar
+    creșterea se transmite în preț. Introduceți cel puțin 0,3100”. Butonul
+    „Folosește minimul” completează direct valoarea.
+  - O nouă variantă (reofertare) pornește mereu de la prețul de listă;
+    prețul negociat se reintroduce, cu minimul de mai sus.
+  - Regula se verifică și pe server, la previzualizare și la emitere (nu
+    poate fi ocolită). Administratorul poate emite sub minim; prețul rămâne
+    marcat „sub minim” și devine noua referință.
+  - Prețurile negociate se pun pe o listă cu o singură categorie de client
+    (la generarea în lot rămân prețurile de listă).
+
+  Urmărire (administrator):
+  - Meniu nou „Prețuri negociate”: pe fiecare client și produs, ultimul
+    preț negociat (listă, negociat, reducere, minimul aplicat) și evoluția
+    de la o variantă a politicii la alta (rev. 2 -> rev. 3 …). Un clic pe
+    client deschide toate ofertele cu prețul de listă, prețul negociat,
+    cum s-a calculat minimul, agentul și motivul. Filtre: agent, perioadă,
+    „doar sub minim”. Sus: numărul de poziții, reducerea medie și
+    diferența totală față de listă.
+  - Privire de ansamblu: cardul „Prețuri negociate sub politică” cu
+    ultimele negocieri.
+  - Oferte salvate: eticheta „preț negociat”. Fișa clientului: la
+    „Ultimele prețuri”, mențiunea „negociat · listă …”.
+
+  Portalul clienților: produsele cu preț negociat se arată cu aceeași
+  regulă (lista de acum − reducerea negociată), ca prețul din portal să nu
+  sară peste prețul negociat, dar să includă creșterile de cheltuieli.
+
+2.4.0 · TRANSPORT PALLEX LA FLEXIBILE ȘI „UNDE SE FOLOSEȘTE” LA MATERII PRIME
+  Transportul ambalajelor flexibile (Cheltuieli -> Transport -> zona
+  „Ambalaje flexibile · Pallex”):
+  - Flexibilele se livrează pe paleți, prin Pallex: un palet costă la fel,
+    oricât cântărește (400 kg sau 800 kg). Costul pe kilogram = preț palet
+    ÷ kilograme pe palet ale produsului.
+  - „Preț Pallex pe palet (flexibile)”: preț separat de cel al
+    flacoanelor. Până îl completați, se folosește prețul comun (acum
+    550 lei/palet) și apare mențiunea „(comun)”.
+  - Kilogramele pe palet se dau pe familie; tabelul arată direct costul
+    pe kg la palet plin și la 1.000 kg. Un produs poate avea kilograme pe
+    palet proprii: Produse -> produsul -> „Kg pe palet proprii (Pallex)”.
+    În fișa produsului apare calculul (ex. 500 kg × 600 lei = 1,20 lei/kg).
+  - În oferte paleții se rotunjesc în sus la cantitatea ofertată
+    (1.000 kg la 400 kg/palet = 3 paleți plătiți). În listele generale
+    (fără cantitate) transportul se calculează pe palet plin.
+  - La flexibile, ORICE transport inclus (Camion, TIR, Pallex și
+    „Livrare ELECTRIC” din portal) se calculează Pallex. Flacoanele,
+    borcanele și capacele rămân ca până acum.
+  - În PDF, la „Transport”, apare: „Ambalajele flexibile se livrează pe
+    paleți, prin Pallex” (la listele generale: „transportul inclus este
+    calculat pe palet complet”). În portal, clientul vede aceeași
+    mențiune la „Livrare ELECTRIC”.
+  - După ce completați prețul și kilogramele pe palet, apăsați
+    „Activează ediția” ca agenții și portalul să le folosească.
+
+  Unde se folosește fiecare materie primă (legătura în ambele sensuri):
+  - Cheltuieli -> Materie primă: la fiecare materie primă pentru
+    flexibile, butonul „Folosit în N” deschide lista: produse, rețete,
+    familii (amestecul implicit) și reperele configurate ale clienților.
+    Un clic pe oricare element vă duce direct la el (fișa produsului,
+    rețeta, familia, fișa clientului -> „Produsele clientului”).
+  - La capace și mânere: „Folosit în” pe HDPE, LDPE și masterbatch
+    (produsele fabricate prin injecție).
+  - La flacoane și borcane: tabelul preformelor folosite, cu numărul de
+    furnizori activi și produsele fiecărei preforme; clic pe preformă
+    deschide preforma în Preforme & furnizori.
+  - Invers, din produs: în fișa produsului flexibil, sub materia primă,
+    „Materie primă în Cheltuieli: HDPE 1,280 €/kg · 6,77 lei/kg ->” vă duce
+    la materia primă (cu lista „Folosit în” deschisă); la capace, sub
+    materia primă: „Prețul și unde se mai folosește ->”.
+  - Ambalaje flexibile -> Rețete: la fiecare rețetă, butonul arată
+    produsele care o folosesc și materiile prime (cu salt în Cheltuieli).
+  - O materie primă folosită (inclusiv în rețete sau la clienți) nu mai
+    poate fi ștearsă din greșeală.
+
+2.3.0 · CUI VERIFICAT LA ANAF, SEDIUL SOCIAL ȘI ADRESA DE DESCĂRCARE
+  Clienți noi (Clienți -> „+ Client”, sau „Client nou” din ofertare):
+  - Se scrie CUI-ul (cu sau fără RO) și se apasă „Verifică la ANAF”
+    (sau Enter). Platforma întreabă registrul public ANAF și completează
+    singură: denumirea oficială, nr. Registrul Comerțului, plătitor sau
+    nu de TVA și sediul social. Denumirea NU se mai scrie de mână.
+  - Fără verificare, butonul „Adaugă clientul” rămâne inactiv. CUI-urile
+    greșite (cifra de control), inexistente sau ale firmelor radiate
+    sunt refuzate. Firmele inactive fiscal sau neplătitoare de TVA se pot
+    adăuga, dar apare avertizarea.
+  - Același CUI nu poate fi adăugat de două ori.
+  - Excepție: categoria „Persoană fizică” (fără CUI): numele și adresa de
+    livrare se scriu de mână.
+  - „Adresa de descărcare”: bifa „Aceeași cu sediul social” (implicit) sau
+    altă adresă (județ, localitate, stradă). Județul descărcării este cel
+    folosit la transport în oferte. Opțional: „Indicații pentru descărcare”
+    (program, rampă, acces camion).
+  - Sediul social preluat de la ANAF se poate corecta („Corectează”).
+
+  Clienții adăugați înainte de 2.3.0 rămân și se pot oferta. În listă și
+  în fișă apar cu „CUI neverificat”. Se pot edita (telefon, adresă,
+  categorie etc.), dar denumirea și CUI-ul se schimbă doar prin
+  „Verifică la ANAF”. Recomandat: deschideți-i pe rând -> Editează ->
+  Verifică la ANAF -> Salvează.
+
+  Portalul clienților:
+  - „Invită în portal” merge doar pentru clienții cu CUI verificat
+    (sau persoane fizice).
+  - Activarea are acum 2 pași: 1) parola, 2) „Confirmați datele firmei”:
+    sediul social (precompletat din ANAF; clientul îl confirmă sau îl
+    corectează), adresa de descărcare a mărfii cu bifa „Adresa de
+    descărcare este aceeași cu sediul social”, persoana de contact și
+    telefonul. Fără acest pas clientul nu intră în portal.
+  - Clienții care aveau deja cont activ completează același pas la
+    următoarea autentificare.
+  - Clientul își actualizează oricând datele din „Contul meu” ->
+    „Datele firmei” -> „Modifică”. Datele ajung direct în fișa
+    clientului (cu „Date confirmate de client” și data); adresa de
+    descărcare devine adresa de livrare din oferte. Dacă SMTP este
+    configurat, biroul primește un e-mail la fiecare confirmare.
+  - Cererile cu „Livrare ELECTRIC” arată adresa de descărcare.
+  - Fișa PDF a clientului arată sediul social și adresa de descărcare.
+
+  IMPORTANT · conexiunea la ANAF: serverul trebuie să poată deschide
+  https://webservicesp.anaf.ro (serviciul public gratuit „PlatitorTvaRest”
+  v9, fără cont și fără cheie). Dacă hostingul blochează conexiunile
+  ieșite sau ANAF nu răspunde, platforma afișează „Registrul ANAF nu
+  răspunde acum. Reîncearcă peste un minut” și clientul nu se poate
+  salva până la o verificare reușită. Platforma respectă limita ANAF
+  (cel mult o interogare pe secundă); pentru asta creează fișierul mic
+  anaf.lock în data_dir.
+
+2.2.0 · PORTALUL CLIENȚILOR (comercial.electricsrl.ro/client)
+  Primul pas spre platforma B2B: clientul se conectează și vede doar
+  datele lui, într-un aspect complet diferit de platforma internă.
+
+  Ce vede clientul:
+  - „Produsele mele”: produsele din ofertele primite, cu prețul de astăzi
+    în aceleași condiții (cantitate, ambalare, livrare), comparat cu
+    ultima ofertă, și graficul evoluției prețului.
+  - „Catalog”: produsele uzuale, cu prețul calculat pentru el; la
+    flexibile poate alege materialul (rețetele active).
+  - „Lista mea”: calculator de prețuri (cantitate, unitate, ambalare,
+    ridicare de la fabrică / livrare ELECTRIC) și butonul „Trimite
+    cererea către ELECTRIC”. Minimele de fabricație se verifică la fel
+    ca la ofertare.
+  - „Oferte”: PDF-urile ofertelor primite și cererile trimise.
+  Clientul NU vede: categoria internă, adaosurile, costurile, alți
+  clienți, numele colegilor. Prețurile sunt cele calculate de platformă
+  pentru categoria, județul și politica specială a clientului, din
+  ediția activă.
+
+  Cum îi dați acces (Clienți -> clientul -> „Invită în portal”):
+  - Adresa de e-mail o stabiliți voi; clientul primește un e-mail cu un
+    link personal (valabil 7 zile) și își alege singur parola (minim
+    10 caractere). Echipa nu vede parola.
+  - E-mailul pleacă prin SMTP-ul din „E-mail & documente”. Dacă SMTP nu
+    este configurat, platforma vă arată linkul de activare, ca să i-l
+    trimiteți voi.
+  - „Oprește accesul” deconectează imediat clientul; „Repornește
+    accesul” îl redeschide. Clientul își poate reseta parola singur
+    („Am uitat parola”).
+  - Cererile clientului apar în fișa lui, tab-ul „Cereri din portal”
+    (și cu semn în lista de clienți). Butonul „Ofertează” pornește o
+    ofertă nouă cu aceleași produse, cantități, ambalări, rețete și
+    livrare. Dacă SMTP este configurat, biroul primește și un e-mail
+    (la adresa „Răspuns la” din „E-mail & documente”).
+
+  Securitate: conturile și sesiunile clienților sunt separate de cele
+  ale echipei (alt cookie, alte adrese /api/portal/...); parolele sunt
+  criptate; încercările greșite sunt limitate; linkurile de activare
+  se folosesc o singură dată.
+
+2.1.0 · REȚETE DE MATERII PRIME LA AMBALAJE FLEXIBILE
+  - Cheltuieli -> Materie primă -> „Materii prime pentru ambalaje flexibile”:
+    butonul „+ Material” adaugă orice materie primă (ex. rLDPE Color,
+    rLDPE Transparent, rLDPE Negru), cu densitatea și prețul €/kg.
+  - Ambalaje flexibile -> butonul „Rețete”: amestecuri cu nume, de ex.
+    „rLDPE Negru” (100%) sau „Mix menajer” (LDPE 40% + rLDPE Color 30% +
+    rLDPE Negru 30%). Pentru fiecare rețetă se văd densitatea și prețul
+    amestecului. Opțional: „Familii” = la ce familii se poate folosi
+    (gol = toate). Butonul „Rețete dintr-un singur material” creează
+    dintr-un clic câte o rețetă pentru fiecare materie primă.
+  - Produse -> produsul flexibil -> „Materie primă” -> „Rețeta”: produsul
+    folosește implicit rețeta aleasă. Dacă modificați rețeta, toate
+    produsele care o folosesc se actualizează.
+  - Ofertare (Avansat · selecție): la fiecare produs flexibil bifat apare
+    „+ ofertează și pe altă rețetă…”. Alegeți una sau mai multe rețete:
+    fiecare devine o poziție separată în aceeași ofertă (același produs,
+    alt material, alt gramaj și alt preț). Și la „Reper flexibil
+    configurat” se poate alege rețeta.
+  - În ofertă apare DENUMIREA rețetei (ex. „Mix menajer”), nu procentele.
+  - Reofertarea păstrează pozițiile pe rețete; fișa clientului arată
+    ultimul preț separat pe fiecare rețetă.
+  - Corectat: lista de clienți din ofertare nu se mai redeschide după
+    alegerea clientului.
+
+2.0.4 FAȚĂ DE 2.0.3
+  - ORICE listă emisă are clientul, inclusiv „Simplu · listă generală”.
+    Fără client, butoanele „Previzualizare” și „Generează” sunt inactive,
+    iar jos apare: „Alege clientul listei”. Clientul se alege din fișele
+    din Clienți (sau „Client nou”); doar excepțional se poate scrie de mână
+    în „Detalii și valabilitate” -> „Client neînregistrat”.
+  - Lista generală pentru un client bifează automat categoria din fișa lui
+    (se pot bifa și alte categorii: câte un PDF pe categorie, toate cu
+    numele clientului).
+  - Numele clientului este primul în numele fișierului PDF.
+  - Oferte salvate: clientul apare primul (îngroșat), apoi titlul și
+    numărul; coloană nouă „Revizia politicii”. Listele vechi fără client
+    apar „Fără client”; la reofertare platforma cere alegerea clientului.
+  - La reofertare titlul nu mai primește „· revizie” la nesfârșit;
+    revizia apare în document („Revizia 2”) și în numele fișierului („Rev2”).
+
+2.0.3 FAȚĂ DE 2.0.2
+  - Numele PDF-ului (din previzualizare, din ofertele salvate, din
+    arhiva cu liste și atașamentul e-mailului) se formează din criteriile
+    de selecție: client (sau „Lista-preturi”), categoria, familiile,
+    județul, transportul, data ofertei și revizia politicii comerciale
+    (+ „Rev2”, „Rev3” la reviziile unei oferte). Exemplu:
+    Lista-preturi_Distribuitor_Flacoane-PET-Borcane-PET_Vrancea_EXW_
+    2026-10-07_Politica-comerciala-Revizia-1.pdf
+  - Din ofertă au dispărut valabilitatea și paragraful „Comenzi”. Sub
+    număr apare data ofertei. Valabilitatea rămâne doar în platformă
+    („Valabilitate internă”).
+  - Subsolul documentelor: „ELECTRIC SRL · Fabricat în România”.
+  - Ofertele emise înainte de 2.0.3 rămân cum au fost trimise (cu
+    valabilitate); se schimbă doar subsolul.
+
+2.0.2 FAȚĂ DE 2.0.1
+  - Borcanele PET au acum gramaje „Uzual” / „Proiect special”, la fel ca
+    flacoanele PET. Toate produsele existente sunt UZUALE implicit; nu
+    trebuie bifat nimic.
+  - Gramaj nou la un borcan: Produse -> Borcane PET -> click pe borcan ->
+    „Adaugă gramaje” (din preformele cu același filet). Gramajul nou intră
+    ca „Proiect special”; îl puteți face „Uzual” din aceeași listă.
+    Lista generală (Simplu) ia doar gramajele uzuale; „Avansat · selecție”
+    le arată pe toate.
+  - „Uzual” / „Special” este doar o denumire internă: apare în platformă,
+    nu apare niciodată în ofertă, în PDF sau în e-mail.
+  - Gramajul nu mai face parte din denumirea borcanului (se vede pe rândul
+    de sub denumire și în ofertă).
+
+2.0.1 FAȚĂ DE 2.0.0
+  - Dimensiunile reperelor flexibile se scriu cu pliurile în paranteze:
+    320+(2x100)x600 mm (lățime + 2 pliuri laterale x lungime);
+    pliul de fund tot în paranteză: 300x450+(60) mm. Fără separator
+    de mii la dimensiuni (1500, nu 1.500).
+  - „Personalizat” (imprimat) și minimele de fabricație există doar la
+    ambalajele flexibile. La flacoane, borcane și capace nu se schimbă nimic.
+  - Ofertele emise înainte își păstrează textul (nu se rescriu).
+  Dacă ați urcat deja o versiune 2.x, urcați 2.2.0 la fel, peste ea.
+
+CE S-A SCHIMBAT ÎN 2.0
+  1. Ambalaje flexibile calculate pe KILOGRAM (pagină nouă în meniu:
+     „Ambalaje flexibile”). Familii gata făcute: Folii, Saci, Pungi,
+     Saci menajeri, Plicuri pentru curier, Sacoșe maiou, Sacoșe banană,
+     Pungi alimentare la set, Pungi la kilogram. Pentru fiecare familie:
+     - formula gramajului după geometrie (lățime, lungime, grosime,
+       pliuri laterale / de fund, clapă, decupaj), cu densitatea
+       materialului sau a amestecului; pliurile intră o singură dată;
+     - traseul de producție: extrudare -> [imprimare] -> sudare.
+       Fiecare pas are costul lui (oameni, energie, mașină, pierderi,
+       pregătire); imprimarea intră doar la reperele imprimate, folia
+       nu are sudare, nimic nu se adună de două ori;
+     - minimele de fabricație: folie 400 kg / imprimată 800 kg;
+       saci, pungi 600 kg / imprimate 800 kg; sacoșe 600 kg;
+       SACOȘE IMPRIMATE: 30.000 bucăți pe reper, verificat în bucăți,
+       și la distribuitori. Sub minim nu se poate emite oferta și nu
+       se poate confirma comanda. În ofertă apare:
+       „Comandă minimă: 30.000 bucăți/reper personalizat.”
+     - unitățile: kg, buc, set, rolă — conversiile se fac automat
+       (g/buc -> kg comandă, lei/kg -> lei/buc, comandă în buc -> kg).
+
+  2. Clienți (meniu nou „Clienți”): fișa clientului cu ofertele și
+     reviziile lor, ce s-a schimbat la fiecare revizie (produse noi,
+     configurație, preț), ultimele prețuri cu data și oferta,
+     evoluția prețurilor, produsele clientului și comenzile.
+     Fișa se descarcă în PDF pe O SINGURĂ PAGINĂ.
+     Categoria clientului (persoană fizică, producător mic/mediu/mare,
+     distribuitor) este internă: nu apare în ofertă și nici în PDF.
+
+  3. Încadrarea producătorilor după cantitate, pe fiecare reper:
+     sub 1.000 kg = mic, 1.000 - 4.999 kg = mediu, de la 5.000 kg = mare.
+     Pragurile se schimbă în Politici comerciale -> „Încadrare clienți”,
+     separat pe divizie și pe familie. La PET nu se aplică.
+
+  4. Ofertare: alegeți clientul, apoi fie un produs existent, fie
+     „Reper flexibil configurat” (familie + dimensiuni -> gramaj,
+     kg, minim și preț pe loc). Reperul poate fi salvat ca produs al
+     clientului. Din „Oferte salvate”: „Confirmă comanda”.
+     Oferta emisă nu se rescrie niciodată; modificările se fac prin
+     revizie nouă.
+
+  5. PDF-ul ofertei are întotdeauna O SINGURĂ PAGINĂ A4. La oferte
+     foarte mari scrisul se micșorează și previzualizarea vă avertizează
+     să împărțiți oferta. Niciun produs nu este omis.
+
+  6. Capace (injecție): productivitatea se poate trece pe fiecare
+     pereche mașină–produs (ciclu, eficiență). În fișa capacului:
+     tabelul „Productivitate pe mașini”; în Utilaje: „Productivitate
+     pe produs”.
+
+  Prețurile PET, capace și ale produselor existente rămân EXACT la fel
+  până completați ceva nou.
+
+
+CE TREBUIE COMPLETAT ÎNAINTE CA AGENȚII SĂ OFERTEZE FLEXIBILE
+-------------------------------------------------------------
+(administrator, în ediția de lucru)
+1. Cheltuieli: „Materii prime & rețete” (€/kg și rețetele),
+   „Ambalare pentru ambalaje flexibile” (cutia pe familie sau valoarea
+   fixă), Transport · cantități (kg pe palet) și Transport · costuri
+   (prețul Pallex).
+2. Ambalaje flexibile: la fiecare familie verificați traseul (producția
+   pe oră, oameni, kW, pierderi, pregătire) și minimele.
+3. Produse: la produsele flexibile existente apăsați „Configurează pe
+   kilogram” dacă vreți să treacă pe calculul nou (altfel rămân ca acum).
+4. Politici comerciale -> „Încadrare clienți”: verificați pragurile.
+5. Apăsați „Activează ediția”. Abia după activare agenții pot
+   configura repere flexibile.
+
+
+ACTUALIZARE PRIN FTP
+--------------------
+În FileZilla: Server -> „Forțează afișarea fișierelor ascunse”.
+1. Trageți folderul  electric-private/server  din arhivă peste folderul
+   electric-private de pe server („Suprascrie” pentru toate).
+2. Urcați TOT conținutul folderului  htdocs  din arhivă în htdocs de pe
+   server („Suprascrie” pentru toate).
+3. Deschideți https://comercial.electricsrl.ro/ cu Ctrl+F5. Stânga sus, lângă numele aplicației: v2.27.0.
+   Portalul clienților: https://comercial.electricsrl.ro/client
+   Portalul furnizorilor: https://comercial.electricsrl.ro/furnizor
+
+Baza de date NU se modifică (aceleași tabele). config.php, data_dir și
+settings.key rămân neatinse. Clienții și comenzile, ca și achizițiile
+(furnizori, prețuri, comenzi la furnizori), se păstrează în tabela de
+setări și intră în Export & import. Fișierele încărcate la achiziții se
+salvează în folderul de date (subfolderul „achizitii”, creat automat).
+Codul sursă este inclus în electric-private/server/surse/surse.zip;
+nu trebuie să faceți nimic cu el.
+
+
+LUCRU PE LAPTOP (FĂRĂ INTERNET)
+-------------------------------
+Toată platforma rulează pe un laptop cu Windows 10/11, fără internet, din
+pachetul ELECTRIC-laptop-2.27.0.zip (separat de această arhivă). Laptopul
+și serverul trebuie să aibă aceeași versiune.
+
+Instalarea (o singură dată): dezarhivați ELECTRIC-laptop-2.27.0.zip,
+dublu-clic pe INSTALEAZA.bat. De acum: iconița „ELECTRIC (laptop)”.
+
+Prima dată și de fiecare dată când plecați:
+1. Pe server: Administrare -> Export & import -> „Exportă copia completă”.
+2. Pe laptop: la prima pornire „Adu datele de pe server”; altfel
+   Administrare -> Export & import -> „Importă copia completă”.
+   Autentificarea: același utilizator și aceeași parolă ca pe server.
+La întoarcere:
+3. Pe laptop: „Exportă copia completă”.
+4. Pe server: „Importă copia completă” -> verificați -> „Înlocuiește tot
+   cu copia”. Serverul face întâi o copie de siguranță.
+Importul înlocuiește TOT: lucrați într-un singur loc odată.
+
+Instalarea cu XAMPP de la 2.24.0 nu mai este necesară.
+
+
+REVENIRE
+--------
+Urcați din nou cele două foldere din arhiva 1.4.0. Datele rămân
+(inclusiv clienții, comenzile și setările noi; 1.4.0 doar nu le arată).
+Ofertele emise în 2.0 se deschid și se descarcă și în 1.4.0.
+Produsele flexibile trecute pe kilogram nu se calculează corect în
+1.4.0: nu le ofertați până nu reveniți la 2.2.0.
+Revenirea la o versiune 2.0.x se face la fel și nu pierde nimic. Excepție:
+dacă ați adăugat gramaje la borcane din 2.0.2, versiunile mai vechi pot
+citi și oferta din ediție, dar nu o mai pot salva.
+Portalul clienților există doar din 2.2.0: după o revenire, ștergeți
+folderul htdocs/client (altfel pagina se deschide, dar nu funcționează).
+Conturile și cererile clienților rămân în date pentru o revenire la 2.2.0.
+Rețetele rămân în date; versiunile 2.0.x nu le arată (produsele păstrează
+amestecul lor), iar ofertele emise cu poziții pe rețete se deschid și se
+descarcă, dar nu se pot reoferta din 2.0.x.
+Datele firmei din 2.3.0 (verificarea ANAF, sediul social, adresa de
+descărcare, confirmarea clientului) rămân în fișele clienților. La o
+revenire la 2.2.0 nu se mai văd și portalul nu mai cere confirmarea, dar
+județul, localitatea și adresa de descărcare rămân cele folosite la
+transport. Revenirea la 2.2.0: urcați din nou cele două foldere din
+arhiva 2.2.0.
+Prețul Pallex al flexibilelor și kilogramele pe palet proprii (2.4.0)
+rămân în date. O versiune anterioară calculează din nou transportul
+flexibilelor la Camion/TIR pe km: dacă reveniți, verificați în
+Cheltuieli -> Transport „Paleți în mașina noastră” și „Paleți în TIR”
+pentru flexibile. Revenirea la 2.3.0: urcați din nou cele două foldere
+din arhiva 2.3.0.
+Prețurile negociate rămân în ofertele emise. O versiune anterioară le
+deschide și le descarcă (cu prețul negociat), dar nu are editorul, pagina
+„Prețuri negociate” și nici verificarea minimului. Revenirea la 2.4.0:
+urcați din nou cele două foldere din arhiva 2.4.0.
+Revenirea la 2.5.0 (cele două foldere din arhiva 2.5.0) nu pierde nimic;
+versiunea anterioară nu impune însă dosarul unic pe client.
+Revenirea la 2.6.0 (cele două foldere din arhiva 2.6.0) nu pierde nimic;
+versiunea anterioară nu arată desenul tehnic și nu oprește reperele
+dublate. Alegerea „Desen tehnic” a familiilor rămâne în ediție (versiunea
+anterioară o ignoră).
+Revenirea la 2.7.0 (cele două foldere din arhiva 2.7.0) nu pierde nimic din
+date: relațiile cu furnizorii, istoricul și regulile rămân pentru o nouă
+actualizare. Versiunea anterioară folosește însă ultimul preț activ copiat
+în fișa produsului (în lei, la cursul de atunci), fără indexare și istoric,
+iar flexibilele marcate „cumpărat” le calculează ca fabricate.
+Revenirea la 2.8.0 (cele două foldere din arhiva 2.8.0) nu pierde nimic:
+datele și funcțiile sunt aceleași, doar interfața revine la cea veche.
+Revenirea la 2.9.0 (cele două foldere din arhiva 2.9.0, apoi ștergeți
+folderul htdocs/furnizor) nu pierde nimic: furnizorii, prețurile,
+comenzile la furnizori, conturile din portal și fișierele rămân în date
+pentru o nouă actualizare; 2.9.0 nu are meniul ACHIZIȚII. Colegii marcați
+„doar achiziții” se pot autentifica în 2.9.0 ca agenți obișnuiți: înainte
+de revenire dezactivați-le contul (Echipă & acces).
+Ofertele de achiziție preluate în „Costul de achiziție” rămân și sunt
+folosite normal de 2.9.0.
+Revenirea la 2.10.0 (cele două foldere din arhiva 2.10.0) nu pierde nimic:
+datele corectate rămân corecte, categoriile noi și fișierele de tipar
+rămân în achiziții. Versiunea 2.10.0 nu arată însă blocul „Bun de tipar”
+(fișierele de pe linii se văd la „Fișiere”), nu oprește trimiterea fără
+grafică și primește din nou doar fișiere de până la 5 MB.
+Revenirea la 2.11.0 (cele două foldere din arhiva 2.11.0) nu pierde nimic:
+comenzile rămân cu cantitățile lor, iar legăturile cu politica, cererile de
+ofertă și ambalajele de pe linii rămân în date pentru o nouă actualizare.
+Versiunea 2.11.0 nu arată însă ambalajele, încărcarea și programul de
+descărcare, nu compară prețurile cu politica și lasă aprobatorul să
+aprobe și comenzile peste politică.
+Revenirea la 2.12.0 (cele două foldere din arhiva 2.12.0) nu pierde nimic:
+tema și verificarea nu schimbă datele. Revine bara de meniu din stânga,
+fără pagina Verificare date & calcule.
+Revenirea la 2.13.0 (cele două foldere din arhiva 2.13.0) nu pierde nimic:
+dispare doar afișarea costului pe oră la capace și la flexibile.
+Revenirea la 2.13.1 (cele două foldere din arhiva 2.13.1) nu pierde nimic.
+Ofertele șterse rămân șterse, iar copia lor rămâne în date. Versiunea 2.13.1
+arată însă din nou prețul anterior în PDF și evoluția direct, și permite
+oferte pentru clienți neverificați.
+Revenirea la 2.14.0 (cele două foldere din arhiva 2.14.0) nu pierde nimic.
+Revin însă sesiunea de 12 ore de la autentificare, meniul anterior și
+ștergerile fără verificarea legăturilor.
+Revenirea la 2.15.0 (cele două foldere din arhiva 2.15.0) nu pierde nimic
+din date: rețetele, secțiile, denumirile, legăturile cu Injecție și cutiile
+rămân în ediție pentru o nouă actualizare. Versiunea 2.15.0 nu le folosește
+însă: flacoanele PE/PP pe rețetă, reperele din Injecție pe rețetă, borcanele
+cu capac din Injecție și familiile flexibile trecute pe cutie nu au preț în
+2.15.0 (cele rămase pe valorile vechi se calculează normal). După o revenire
+nu activați o ediție nouă până nu urcați din nou 2.16.0.
+Revenirea la 2.16.0 (cele două foldere din arhiva 2.16.0) nu pierde nimic:
+revin doar pagina Transport unică, tarifele de ambalare deasupra secțiilor
+și conversia veche a octabinelor.
+Revenirea la 2.16.1 (cele două foldere din arhiva 2.16.1) nu pierde nimic:
+cererile și ofertele rămân în date. Versiunea 2.16.1 arată însă din nou
+clienților prețul la toate produsele din catalog, iar cererile ofertate
+apar în fișa clientului ca „Nouă” (le puteți marca „Preluată”).
+Revenirea la 2.17.0 (cele două foldere din arhiva 2.17.0) nu pierde nimic
+din date: reviziile șterse rămân șterse (copia lor rămâne în date),
+ofertele emise automat rămân în dosare și în portal. Traseele proprii ale
+produselor se folosesc și în 2.17.0, dar un pas fără productivitate proprie
+(care o lua din fișa utilajului) nu are preț în 2.17.0: completați
+productivitatea pe pas înainte de revenire. E-mailurile rămase în coadă nu
+se mai trimit.
+Revenirea la 2.18.0 (cele două foldere din arhiva 2.18.0) nu pierde nimic
+din date: subcategoriile și subcategoria fiecărui produs rămân în ediție
+pentru o nouă actualizare (2.18.0 nu le arată), iar denumirile cu ș și ț
+corecte rămân corecte. Versiunea 2.18.0 revine la pagina „Ponderea
+cheltuielilor”, fără fișa de calcul și legăturile ei.
+Revenirea la 2.19.0 (cele două foldere din arhiva 2.19.0) nu pierde nimic
+din date: dosarele, șabloanele, reviziile emise, rapoartele, documentele
+generale și jurnalul rămân în settings (ppwr:…) și în data_dir/ppwr pentru
+o nouă actualizare. Versiunea 2.19.0 nu are însă modulul Documentație, iar
+clienții nu mai văd documentația în portal. Dozele și capacele adăugate
+rămân în ediție (inactive). În 2.19.0 un cont „doar documentație” devine
+un cont obișnuit de agent (vede ofertarea): dezactivați-l înainte de
+revenire.
+Revenirea la 2.20.0 (cele două foldere din arhiva 2.20.0) nu pierde nimic
+din date: furnizorii și produsele preluate în Achiziții rămân acolo,
+rapoartele IBA rămân înregistrate (fișierele lor sunt doar în arhiva
+2.20.1: după revenire nu se mai descarcă până la o nouă actualizare). În
+2.20.0 clientul vede din nou fiecare revizie ca ofertă separată.
+Revenirea la 2.20.1 (cele două foldere din arhiva 2.20.1) nu pierde nimic
+din date: platforma și portalurile revin la aspectul anterior, pagina
+„Conturi și acces” dispare, iar drepturile date din ea rămân (se văd în
+Echipă & acces, în fișa clientului și în fișa furnizorului). Un coleg
+trecut din „Conturi și acces” la rolul de administrator rămâne
+administrator. Ultima intrare a colegilor rămâne notată, dar nu se mai
+actualizează.
+Revenirea la 2.21.0 (cele două foldere din arhiva 2.21.0) nu pierde nimic
+din date: familiile de utilaje, produsele la kilogram și legăturile rămân
+în ediție pentru o nouă actualizare. Versiunea 2.21.0 nu le folosește
+însă: produsele și pașii puși pe o familie de utilaje și produsele la
+kilogram nu au preț în 2.21.0, iar reperele cu prețul din produsul la kg
+se calculează pe traseul lor. Înainte de revenire puneți produsele pe un
+utilaj anume și nu activați o ediție nouă până nu urcați din nou 2.22.0.
+Revenirea la 2.22.0 (cele două foldere din arhiva 2.22.0) nu pierde nimic
+din date. În 2.22.0 amortizarea completată la mașinile PET, borcane și
+flacoane suflate nu mai intră în preț (ca înainte), coloana „Cost
+producție” dispare, asistentul de formule reapare, iar prețurile
+incomplete apar din nou doar „de completat”.
+Revenirea la 2.23.0 (cele două foldere din arhiva 2.23.0) nu pierde nimic
+din date: contractele, șabloanele, documentele clienților (cdoc:… în
+tabela de setări, fișierele în folderul de date, „documente-clienti”),
+punctele de lucru și termenul de plată rămân pentru o nouă actualizare.
+Versiunea 2.23.0 nu le arată: meniul redevine „Documentație”, portalul nu
+mai are contractele, documentele firmei și punctele de lucru, iar
+clienții nu mai pot semna. Valorile din tabelul de prețuri nu se mai pot
+apăsa, iar fișierele de ediție (.electric-editie.json) nu se pot importa
+în 2.23.0.
+Revenirea la 2.24.0 (cele două foldere din arhiva 2.24.0) nu pierde nimic
+din date. Dispare doar copia completă (panoul de sus din Export & import);
+folderele copii-complete și transfer-tmp și fișierele instanta.id și
+sursa.json din folderul de date se pot șterge. Pachetul de laptop 2.25.0
+nu mai poate schimba date cu un server 2.24.0.
+Revenirea la 2.25.0 (cele două foldere din arhiva 2.25.0) nu pierde nimic:
+adaosurile calculate rămân în ediție ca adaosuri proprii ale produselor, iar
+2.25.0 le folosește la fel. Dispar doar panoul „Adaos din prețul dorit”,
+coloanele pe categorii și previzualizarea fără client. Copiile complete se
+schimbă atunci cu pachetul de laptop 2.25.0 (un server 2.25.0 nu primește
+copii făcute pe laptopul 2.26.0).
+Revenirea la 2.26.0 (cele două foldere din arhiva 2.26.0) nu pierde nimic
+din date: produsele adăugate din cataloage rămân, iar culorile rămân
+produse obișnuite, cu aceleași valori ca produsul de bază la ultima
+salvare (2.26.0 nu le mai leagă de el). Înainte de revenire, treceți pe €
+sau lei prețurile furnizorilor scrise în dolari: 2.26.0 nu cunoaște dolarul
+și nu adună transportul de la furnizor (bucăți pe cutie, paleți, cost
+transport rămân în date, dar nu intră în preț). Copiile complete se schimbă
+atunci cu pachetul de laptop 2.26.0.
+Revenirea direct la 2.17.0 (versiunea care rulează acum pe server):
+urcați cele două foldere din arhiva 2.17.0. Nu se pierde nimic din date;
+se aplică împreună observațiile de mai sus pentru 2.17.0, 2.18.0, 2.19.0,
+2.20.0, 2.20.1, 2.21.0, 2.22.0, 2.23.0, 2.24.0, 2.25.0 și 2.26.0.

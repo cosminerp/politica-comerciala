@@ -1,0 +1,126 @@
+ELECTRIC 2.27.0 — SURSELE PROGRAMULUI
+====================================
+
+Această arhivă NU se urcă pe FTP. Este codul sursă lizibil, pentru
+modificări viitoare (de dumneavoastră, de un programator sau de Claude).
+Pentru server folosiți arhiva ELECTRIC-comercial-2.27.0.zip.
+
+interfata/   Paginile aplicației (React 19 + Vite), împărțite pe fișiere:
+             src/app/App.jsx                 structura, meniul, încărcarea datelor
+             src/app/components/ui/app-header.jsx  antetul aplicației (2.13.0): bara albă cu logo-ul, meniul pe file cu liste, ☰ pe ecranele înguste
+             src/app/pages/*.jsx             câte un fișier pentru fiecare pagină
+             src/app/engine/pricing.js       calculul prețurilor în browser
+             (2.26.0) markupForPrice în pricing.js: adaosul care dă un preț dat; aceleași reguli ca pe server (prețul = bază × (1 + adaos) + transport + accesorii, rotunjit)
+             src/app/engine/formula.js       formulele de cost
+             src/app/engine/lenient.js       prețul incomplet (2.23.0): componentele calculate fără valorile lipsă, doar pentru afișarea internă
+             src/app/components/CalcValue.jsx + src/app/lib/calc-explain.js  valorile calculate pe care se apasă (2.24.0): formula, valorile folosite și legăturile spre căsuțele lor
+             src/app/pages/products/cost-cell.jsx  celulele de cost din tabelul de prețuri (2.24.0): din ce se compune fiecare cheltuială și legătura spre căsuța ei
+             src/app/engine/machine-groups.js  familiile de utilaje (2.22.0): media pentru ofertă, utilajul anume pentru negociere
+             src/app/engine/machine-cost.js  costul de producție al utilajelor (2.23.0): oameni + energie + amortizarea opțională, pe oră și pe kg / 1.000 buc
+             src/app/engine/flex.js          ambalaje flexibile pe kg (gramaj,
+                                             traseu, minime, încadrare)
+             src/app/pages/flex-recipes.jsx  rețetele de materii prime (comune: flexibile, PE/PP, injecție; în Cheltuieli)
+             src/app/engine/usage.js         „Folosit în”: materie primă → produse, rețete, familii
+             src/app/engine/drawing.js       desenul tehnic al produselor (SVG cotat) și specificațiile
+             src/app/engine/purchase.js      costul de achiziție: preț manual / indexat, aprobare, istoric
+             src/app/components/record/Record.jsx  structura paginilor (antet de înregistrare, secțiuni, liste asociate, cronologie)
+             src/theme.css + src/responsive.css  sistemul vizual; telefon, tabletă și ecrane tactile
+             src/shell.css                   tema unitară și o singură derulare pe pagină (2.13.0): fără zone cu derulare proprie, antetul tabelelor lipit sub meniu, titluri compacte
+             src/theme-inj.css               tema platformei Injecție (2.21.0): majuscule în bara de sus, file cu pictograme, carduri cu bandă gri, tabele și butoane compacte
+             src/app/lib/responsive-tables.js  tabelele late devin carduri pe ecranele mici
+             src/app/pages/procurement/      Achiziții: acasă, comenzi (editor, fișă, dialoguri), furnizori, materiale, prețuri, rapoarte, setări
+             src/app/pages/procurement/policy.jsx  politica comercială în achiziții: fișa produsului, semnalul pe prețuri și comenzi, analiza, cererea de ofertă / discount
+             src/app/pages/purchase/AchPricesCard.jsx  prețurile din Achiziții în „Costul de achiziție” (preluare ca furnizor)
+             src/lib/clean.js + src/lib/input-guard.js  corectura datelor la scriere (nume, localități, străzi, telefon, e-mail, CUI, numere), în toate cele trei aplicații
+             src/lib/upload.js               încărcarea fișierelor mari pe bucăți (grafică, BAT, documente de până la 60 MB)
+             src/lib/packs.js                ambalajele din comenzi („21 de cutii”), transportul și zilele săptămânii (aceleași texte ca pe server)
+             src/app/pages/material-usage.jsx  listele „Folosit în” și legăturile produs → Cheltuieli
+             src/app/lib/focus.js            saltul între pagini la un element anume
+             src/app/pages/products/pet-cans.jsx  dozele PET #202 / #211 și capacele lor, pregătite din fișele de prezentare (2.20.0)
+             src/app/pages/docs/             Documentație (2.20.0): dosarele PPWR și fișele de prezentare, editorul pe loc (șablon / produs / client), șabloanele cu revizii, rapoartele de încercări, documentele generale, jurnalul, setările
+             src/app/pages/products/subcategories.jsx  subcategoriile familiilor (2.19.0): organizare, filtre în Produse, la ofertare și în portal
+             src/app/pages/products/price-sheet.jsx  fișa de calcul (2.19.0): lanțul complet al prețului, cu legătura spre pagina fiecărei valori
+             src/app/pages/products/production-cells.jsx  coloana „Utilaj și producție” la toate familiile (injecție, flexibile pe pași, cumpărate)
+             src/app/pages/machine-groups-panel.jsx  „Familii de utilaje” în Utilaje (2.22.0): membrii, mediile, unde se folosesc
+             src/app/pages/machine-cost-ui.jsx  costul de producție în Utilaje (2.23.0): coloana din tabel și blocul din fișa utilajului
+             src/app/components/RevisionDialogs.jsx  activarea și ștergerea reviziilor, rezultatul reofertării și coada de e-mail
+             src/app/pages/products/section-labels.jsx    secțiile de producție și familiile redenumibile
+             src/app/pages/products/recipe-select.jsx     alegerea rețetei la Flacoane PE/PP și la Injecție
+             src/app/pages/products/accessory-fields.jsx  capacul borcanului și accesoriile PF alese din Injecție
+             src/app/engine/recipes.js       aceleași rețete comune în browser (flexibile, PE/PP, injecție), cu secțiile lor
+             src/app/lib/pages.js            descrierea paginilor și secțiunile fluxului de lucru (meniul și Privirea de ansamblu)
+             src/app/components/SessionGuard.jsx  sesiunea expirată: reautentificare pe loc, copia locală a modificărilor nesalvate
+             src/app/engine/integrity.js     aceleași legături în browser: modificarea care ar rupe o legătură nu se aplică; „apare în …” la butoanele de ștergere
+             src/app/pages/VerifyPage.jsx    pagina Verificare date & calcule și comparația browser = server
+             src/app/pages/NegotiationsPage.jsx  „Prețuri negociate”: evoluția pe client, produs și variantă
+             src/app/pages/AccountsPage.jsx  „Conturi și acces” (2.21.0): colegii, clienții și furnizorii din portaluri, cu accesul fiecăruia
+             src/app/pages/docs/contracts.jsx  Documente → Contracte (2.24.0): șabloane cu revizii, generare, trimitere, acte adiționale; documentele și punctele de lucru ale clienților
+             src/app/pages/edition-transfer.jsx  exportul și importul unei ediții (2.24.0), pentru lucrul pe calculator (offline)
+             src/app/pages/complete-copy.jsx  copia completă (2.25.0): export, import cu verificare, copiile de siguranță; prima pornire a laptopului
+             src/app/pages/target-markup.jsx  adaosul din prețul dorit (2.26.0): adaosul propriu al produselor calculat din prețul final dorit (categorie, județ, transport); src/app/lib/price-targets.js = prețurile țintă pregătite (Oferta Borcane PET 2026)
+             src/app/lib/catalogs.js + src/app/pages/products/catalog-import.jsx  produsele din cataloage (2.27.0): închideri, flexibile (grupe + produse + culori), flacoane și canistre HDPE; se completează fără dubluri (după catalogKey sau denumire)
+             src/app/engine/variants.js + src/app/pages/products/color-variants.jsx  culorile (2.27.0): produs propriu (colorOf, color), cu prețul produsului de bază; aceeași regulă în lib/engine.php (priceSource)
+             src/app/pages/products/product-duplicate.jsx  duplicarea produsului (2.27.0), ex. alt gramaj de flacon HDPE
+             (2.27.0) purchase.js / lib/purchase.php: moneda USD (config.fxUsd) și transportul de la furnizor (freightMode, freight, freightCurrency, unitsPerBox, boxesPerPallet, palletsPerShipment), adăugat la costul de achiziție
+             client/index.html + src/portal/  portalul clienților (/client), construit separat
+             src/portal/theme.css            portalurile în aceeași temă ca platforma (folosit și de portalul furnizorilor)
+             src/portal/theme-inj.css        portalurile în tema platformei Injecție (2.21.0; folosit și de portalul furnizorilor)
+             src/portal/company.jsx          portal: confirmarea datelor firmei
+             src/portal/documents.jsx        portal: documentația produselor ofertate (fișe de prezentare, dosare PPWR, rapoarte, documente generale)
+             src/portal/client-docs.jsx      portal (2.24.0): Documente (contracte de semnat, documentele firmei, documentația tehnică), termenul de plată, punctele de lucru
+             furnizor/index.html + src/supplier/  portalul furnizorilor (/furnizor), construit separat (vite.supplier.config.js)
+             public/                         logo, imagini ambalare, .htaccess, api.php
+             Construire (pe un calculator cu Node.js 20+):
+               npm ci
+               npm run build
+             Rezultatul apare în folderul dist/ și este exact conținutul
+             folderului htdocs din arhiva pentru FTP (inclusiv htdocs/client).
+
+server-php/  Programul PHP (PHP 8.2+, MariaDB/MySQL, fără Composer).
+             server/api.php                  toate adresele /api/...
+             server/lib/engine.php           calculul prețurilor pe server
+             server/lib/recipes.php          rețetele comune (2.16.0): prețul rețetei din materiile prime, rețeta flaconului PE/PP
+             server/lib/integrity.php        legăturile dintre date (2.15.0): ce e folosit nu se șterge; salvarea care rupe o legătură e refuzată
+             server/lib/verify.php           Verificare date & calcule (2.13.0): recalculează independent prețurile, ofertele, comenzile și achizițiile, verifică legăturile dintre date (ruta /api/verify, doar administrator, doar citire)
+             server/lib/editions.php         ediții, revizii, activare
+             server/lib/quotes.php           oferte și liste de prețuri
+             server/lib/flex.php             ambalaje flexibile (copia lui flex.js)
+             server/lib/machine_groups.php   familiile de utilaje (2.22.0, copia lui machine-groups.js): media, prețul pe utilajul anume
+             server/lib/clients.php          clienți, fișa clientului, comenzi
+             server/lib/portal.php           portalul clienților: conturi, sesiuni, prețuri, cereri
+             server/lib/company.php          CUI verificat la ANAF, sediul social, adresa de descărcare
+             server/lib/negotiation.php      prețuri negociate sub politică: minimul la renegociere, raportul
+             server/lib/accounts.php         conturi și acces (2.21.0): lista tuturor conturilor, rolul colegului, ultima intrare (ulogin:<cont>)
+             server/lib/revisions.php        reviziile (2.18.0): activarea oricărei revizii, reofertarea automată (cu e-mail), ștergerea
+             server/lib/ppwr_pdf.php         PDF-ul documentației: un singur font, fișa tehnică / Anexa A / Declarația UE, fișa de prezentare, desenele vectoriale (și SVG), PNG fără GD, arhiva ZIP fără extensia zip
+             server/lib/client_docs.php      documentele clienților și contractele (2.24.0): tipuri, încărcări, șabloane cu revizii, contracte și acte adiționale, trimitere, semnare în portal, jurnal
+             server/lib/ppwr.php             documentația produselor (2.20.0): categorii, câmpuri, dosare, rapoarte, revizii (generale / produs / client), documente generale, jurnal, portal; resources/ppwr-templates.json (șabloanele inițiale) și resources/ppwr-res/ (pozele dozelor, catalogul, fișele aparatelor)
+             server/lib/library.php          reperele configurate fără duplicate (lista de la ofertare)
+             server/lib/purchase.php         costul de achiziție pe server (prețul activ, conversii, autorul operațiilor)
+             server/lib/ach_*.php            Achiziții: nucleu (stocare, roluri, calcule), catalog, comenzi, portalul furnizorilor, rapoarte, legătura cu politica, rutele /api/ach și /api/furnizor
+             server/lib/ach_policy.php       prețul de achiziție față de politica comercială: legarea, aprobarea doar de administrator peste politică, analiza, cererile de ofertă / discount
+             server/lib/ach_sync.php         Achiziții legat automat de politica comercială (2.20.1): furnizorii, preformele cu tarifele, materiile prime și masterbatch-ul, capacele, produsele cumpărate și ambalajele preluate fără dubluri; variantele particulare
+             server/lib/clean.php            aceleași reguli de corectură pe server (orice cerere: spații, diacritice; câmpurile cu reguli: refuz cu mesaj); resources/ro-places.json: localități și țări cu diacritice
+             server/lib/pdf.php              PDF-urile (ofertă și fișă client,
+                                             întotdeauna pe o singură pagină)
+             server/lib/mail.php             trimiterea pe e-mail (SMTP)
+             server/lib/transfer.php         export și import
+             server/lib/complete.php         copia completă (2.25.0): toate datele + fișierele încărcate, între server și laptop; încărcare pe bucăți, verificare, copie de siguranță, înlocuire
+             server/lib/closures.php         calculatorul pentru închideri
+             server/admin.php                comenzi pentru IT (linie de comandă)
+             server/resources/schema-sqlite.sql  aceleași tabele în SQLite (laptopul, 2.25.0); diferențele de dialect sunt în boot.php (connect_sqlite) și core.php
+             Folderul server/ se pune în electric-private/server.
+             api.php-htdocs este fișierul htdocs/api.php.
+
+Reguli importante pentru orice modificare:
+  - Structura bazei de date este aceeași cu 0.31.0; nu o schimbați fără
+    motiv, pentru că revenirea la versiunea veche trebuie să rămână posibilă.
+  - Calculul prețurilor există în două locuri (browser și server) și
+    trebuie să dea aceleași rezultate (pricing.js + flex.js în browser,
+    engine.php + flex.php pe server).
+  - Clienții și comenzile sunt rânduri în tabela settings (client:<id>,
+    order:<id>), fără tabele noi.
+  - Achizițiile sunt tot rânduri în settings (ach:cfg, ach:roles, ach:sup:<id>, ach:prod:<id>, ach:price:<id>, ach:order:<id>, rezumatul ach:oidx etc.), fără tabele noi; fișierele încărcate stau în data_dir/achizitii.
+  - Documentația produselor (2.20.0) este tot în settings (ppwr:cfg, ppwr:roles, ppwr:tpl:<categorie>:<tip>, ppwr:dos:<produs>, ppwr:rep:<id>, ppwr:gen:<id>, ppwr:file:<id>, ppwr:log:<lună>); fișierele încărcate stau în data_dir/ppwr. Rapoartele de încercări nu se modifică niciodată: se trimit aceiași octeți. O revizie emisă păstrează intrările și modelul documentului (PDF-ul ei iese identic oricând).
+  - Documentele clienților și contractele (2.24.0) sunt tot în settings (cdoc:cfg, cdoc:tpl:<id>, cdoc:doc:<id>); fișierele încărcate stau în data_dir/documente-clienti. Contractele și actele adiționale păstrează textul și datele clientului de la emitere (PDF-ul iese identic oricând).
+  - Laptopul (2.25.0) rulează același cod PHP: PHP 8.2 compilat WebAssembly (@php-wasm/node) în Node.js 24, cu baza SQLite (config.php: 'laptop' => true, 'database' => ['driver' => 'sqlite', 'path' => …]). Orice interogare nouă trebuie să meargă și pe MariaDB, și pe SQLite (fără funcții doar MySQL; ON DUPLICATE KEY doar prin set_setting/throttle). Sursele pachetului: folderul laptop/ (runtime/server.mjs, windows/electric.ps1, make-laptop.sh, CITESTE-LAPTOP.txt).

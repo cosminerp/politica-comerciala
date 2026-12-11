@@ -1,0 +1,53 @@
+/* 2.9.0 · Sistemul vizual al platformei, după principiile Salesforce Lightning (structură și interfață):
+   fundal neutru, carduri albe cu chenar fin, spațiere pe grilă de 4 px, etichete gri deasupra valorilor,
+   legături albastre pentru navigare, roșul ELECTRIC pentru acțiunea principală. */
+:root{
+  --rec-brand:#d42e25;--rec-brand-dark:#b3241c;
+  --rec-text:#202123;--rec-text-weak:#6a6c6f;
+  --rec-border:#e2e3e5;--rec-border-strong:#d1d2d4;--rec-border-soft:#efeff0;
+  --rec-bg:#f5f5f6;--rec-bg-soft:#f8f8f8;
+  --rec-link:#0b5cab;--rec-focus:#1b6ac9;
+  --rec-radius:12px;--rec-radius-sm:8px;
+  --rec-shadow:0 1px 2px rgba(16,24,40,.06);
+  --background:#f5f5f6;
+}
+body{background:var(--rec-bg)}
+
+/* Antetul paginii (ca „Object Home” în Salesforce): pictogramă, zonă, titlu, descriere, acțiuni */
+.page-heading{align-items:center!important;gap:12px!important;padding:12px 16px;margin-bottom:12px!important;border:1px solid var(--rec-border);border-radius:var(--rec-radius);background:#fff;box-shadow:var(--rec-shadow)}
+.page-heading>.rec-icon{align-self:flex-start;margin-top:2px}
+.page-heading .page-heading-text{flex:1 1 auto;min-width:0}
+.page-heading .eyebrow{margin:0 0 1px!important;font-size:11px!important;letter-spacing:.06em!important;color:var(--rec-text-weak)!important;font-weight:650}
+.page-heading h1{margin:0;font-size:20px!important;font-weight:700;letter-spacing:-.01em!important;color:var(--rec-text)!important;line-height:1.25}
+.page-heading p:not(.eyebrow){margin-top:2px!important;max-width:none!important;font-size:12.5px!important;color:var(--rec-text-weak)!important}
+.page-heading .heading-actions{flex-wrap:wrap;justify-content:flex-end}
+
+/* Carduri (panouri) */
+.panel{border-color:var(--rec-border)!important;border-radius:var(--rec-radius)!important;box-shadow:var(--rec-shadow)!important}
+.panel-title h2{font-size:15px;font-weight:700;color:var(--rec-text)}
+.panel-title p{color:var(--rec-text-weak)}
+
+/* Secțiunile formularelor: bandă de secțiune ca în paginile de înregistrare */
+.form-section>h3{display:flex;align-items:center;gap:6px;margin:0 0 8px;padding:6px 10px;border-radius:6px;background:var(--rec-bg-soft);border:1px solid var(--rec-border-soft);font-size:13.5px!important;font-weight:650;color:var(--rec-text)}
+.field>span{color:var(--rec-text-weak)}
+
+/* Tabele */
+[data-slot=table-head]{color:#5b5e62}
+[data-slot=table-row]{border-color:var(--rec-border-soft)}
+
+/* Legături de navigare (nume de înregistrări, „Vezi”, salturi): albastre, ca în Salesforce */
+.row-link{color:var(--rec-link)}
+.row-link:hover{text-decoration:underline}
+.text-link{color:var(--rec-link)!important}
+.text-link:hover{text-decoration:underline}
+
+/* File (tab-uri) de secțiune: subliniere în loc de butoane umplute */
+.section-tabs [role=tablist]{background:transparent!important;border-bottom:2px solid var(--rec-border-soft);border-radius:0!important;padding:0!important;min-height:0!important;gap:2px!important}
+.section-tabs [role=tab]{border-radius:0!important;border:0!important;border-bottom:2px solid transparent!important;margin-bottom:-2px;background:transparent!important;box-shadow:none!important;color:var(--rec-text-weak)!important;font-weight:600}
+.section-tabs [role=tab][data-state=active]{color:var(--rec-text)!important;border-bottom-color:var(--rec-brand)!important}
+
+/* Focus vizibil pentru tastatură */
+:where(button,a,input,select,textarea,[role=tab]):focus-visible{outline:2px solid var(--rec-focus);outline-offset:1px}
+/* Prețuri & ofertare: antetul rămâne doar butonul „Ofertă nouă” (spațiu pentru lista de prețuri) */
+.workspace[data-page=catalog]>.page-heading{background:none;border:0;box-shadow:none;padding:0}
+.workspace[data-page=catalog]>.page-heading>.rec-icon{display:none}

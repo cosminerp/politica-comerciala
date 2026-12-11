@@ -1,0 +1,5 @@
+# Fișierele din acest folder au în nume o amprentă a conținutului: se pot păstra în cache un an.
+# La fiecare actualizare primesc nume noi, deci browserul descarcă automat versiunea nouă.
+<IfModule mod_headers.c>
+  Header always set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

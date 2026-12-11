@@ -1,0 +1,335 @@
+.closures-page{display:flex;flex-direction:column;gap:0}
+.closures-intro{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.closures-intro h2{font-size:16px;font-weight:650;margin:0 0 4px}
+.closures-intro p{color:#74777c;font-size:12.5px;line-height:1.6;margin:0;max-width:760px}
+.closures-count{text-align:right;white-space:nowrap;color:#526e60;font-size:12px}
+.closures-count b{display:block;font-size:24px;line-height:1.1;color:#1f6b45}
+.closures-settings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.closures-settings .panel{margin-bottom:14px}
+.closures-settings h3{font-size:13px;font-weight:650;margin:0 0 10px}
+.closures-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.closures-grid .number-with-unit{max-width:none}
+.closures-page .help-text{color:#74777c;margin:10px 0 0}
+.closures-rates{width:100%;border-collapse:collapse;font-size:12px}
+.closures-rates th{color:#74777c;font-weight:600;text-align:left;padding:0 4px 6px;font-size:11px}
+.closures-rates td{padding:3px 4px;vertical-align:top}
+.closures-rates td:first-child{color:#36393d;white-space:nowrap;padding-top:9px}
+.closures-rates .number-with-unit{max-width:none}
+.closures-effective{display:block;color:#84878a;font-size:10px;margin-top:2px}
+.closures-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid #f0f0f1}
+.closures-toolbar .search-input{flex:1 1 220px;min-width:200px}
+.closures-toolbar .native-choice{width:auto;min-width:130px;height:34px}
+.closures-toolbar .number-with-unit{max-width:140px}
+.closures-products .info-note{margin:12px 14px}
+.closures-table-wrap{overflow-x:auto}
+.closures-table{font-size:12px;min-width:1500px}
+.closures-table th{white-space:nowrap;font-size:11px}
+.closures-table td{vertical-align:middle;padding-top:6px;padding-bottom:6px}
+.closures-table .native-choice{width:100%;min-width:110px;height:30px}
+.closures-table .number-with-unit{max-width:none;min-width:82px}
+.closures-table .number-with-unit input{height:30px;font-size:12px}
+.closures-table .number-with-unit span{font-size:10px;padding:0 6px;white-space:nowrap}
+.closure-row[data-inactive] td{opacity:.55}
+.closure-name{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:1px;min-width:180px;max-width:240px}
+.closure-name b{font-weight:600;color:#36393d;line-height:1.3}
+.closure-name small{color:#84878a;display:flex;align-items:center;gap:4px}
+.closure-purchase-note{color:#84878a;font-size:11px}
+.closure-price-head{text-align:right}
+.closure-money{display:block;text-align:right;white-space:nowrap}
+.closure-money b{font-weight:650;color:#1f3b2c}
+.closure-money small{color:#84878a}
+.closure-error{display:block;max-width:170px;color:#95570c;font-size:10.5px;line-height:1.35;text-align:right}
+.closure-details-row td{background:#f8fafb}
+.closure-details{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;padding:8px 4px}
+.closure-details-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;align-content:start}
+.closure-details-form .help-text,.closure-details-form>button,.closure-delete{grid-column:1/-1}
+.closure-details-form>button{justify-self:start}
+.closure-delete{display:flex;gap:8px}
+.closure-details h4{font-size:12px;font-weight:650;margin:0 0 6px;color:#36393d}
+.closure-breakdown{width:100%;border-collapse:collapse;font-size:11.5px}
+.closure-breakdown td{padding:3px 0;border-bottom:1px solid #f0f0f1}
+.closure-breakdown td:last-child{text-align:right;white-space:nowrap}
+.closure-breakdown-total td{font-weight:650;border-bottom:0;padding-top:6px}
+@media (max-width:1200px){.closures-settings{grid-template-columns:1fr}.closure-details{grid-template-columns:1fr}}
+.closure-price-sticky{position:sticky;right:0;z-index:1;background:#fff;min-width:200px;box-shadow:-8px 0 10px -8px #18253a38}
+thead .closure-price-sticky{background:#f9f9f9;text-align:right}
+.closure-details-row .closure-price-sticky{background:#f8fafb}
+.closure-prices{display:flex;flex-direction:column;gap:1px}
+.closure-price-line{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.closure-price-line small{color:#84878a;font-size:10px;white-space:nowrap}
+.closure-price-line .closure-error{max-width:120px}
+.closure-details{max-width:1080px}
+.closures-table{min-width:1280px}
+.closures-table .number-with-unit{min-width:74px}
+.closure-name{max-width:210px}
+.closure-price-sticky{white-space:normal}
+.closure-price-sticky .closure-error{max-width:190px;text-align:left}
+.closure-name b{white-space:normal;word-break:break-word}
+.closure-name small{white-space:normal}
+.closures-table td:nth-child(3) .number-with-unit{min-width:98px}
+.closure-purchase-note{white-space:nowrap}
+.closures-hint{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}
+.zone-divider{display:flex;align-items:center;gap:10px;margin:18px 0 8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#526e60}
+.zone-divider:after{content:"";flex:1;height:1px;background:#d7e4df}
+.zone-divider-closures{color:#8a5a14}
+.zone-divider-closures:after{background:#ecdfc4}
+.expense-zone-title{border-bottom:1px solid #f0f0f1;padding:12px 16px;display:flex;gap:12px;align-items:flex-start}
+.expense-zone-title h2{font-size:15px;font-weight:650;margin:0}
+.expense-zone-title p{margin:3px 0 0;font-size:12px}
+.expense-zone-tag{display:none}
+.expense-zone-closures{border-left:3px solid #e0b25e}
+/* Tabelul închiderilor: încape pe ecran; datele de calcul se așază pe două rânduri dacă e nevoie */
+.closures-table{min-width:0!important;width:100%;font-size:12px}
+.closures-table [data-slot=table-head]{padding:4px 6px!important;height:auto!important;font-size:10px!important;text-transform:none!important;letter-spacing:0!important}
+.closures-table [data-slot=table-cell]{padding:4px 6px!important}
+.closure-inputs{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.closure-inputs .native-choice{width:auto!important;min-width:0!important;max-width:96px;height:26px}
+.closure-inputs .number-with-unit{min-width:0!important;width:76px;flex:0 0 76px}
+.closures-table td:nth-child(4) .number-with-unit{min-width:0!important;width:84px}
+.closure-inputs .closure-purchase-note{color:#84878a;font-size:10.5px}
+.closure-price-col{width:170px;min-width:150px}
+.closure-name{min-width:130px;max-width:190px}
+.closure-toggle{display:inline-flex;border:1px solid #d9dbdd;border-radius:6px;overflow:hidden;background:#fff}
+.closure-toggle button{font-size:11px;padding:3px 8px;color:#595d60;background:#fff;border:0;cursor:pointer;white-space:nowrap}
+.closure-toggle button+button{border-left:1px solid #d9dbdd}
+.closure-toggle button[aria-pressed=true]{background:#1f6b45;color:#fff;font-weight:600}
+.closure-toggle button:disabled{cursor:default;opacity:.7}
+.closure-toggle.large button{font-size:13px;padding:6px 14px}
+.closures-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:10px 14px;border-bottom:1px solid #f0f0f1}
+.closures-head h2{font-size:15px;font-weight:650;margin:0}
+.closures-head p{font-size:12px;margin:2px 0 0}
+.closures-toolbar{padding:8px 14px;gap:6px}
+.closures-toolbar-label{font-size:11px;color:#74777c;margin-left:6px}
+.closures-toolbar-spacer{flex:1}
+.closures-toolbar .native-choice{height:28px;min-width:0}
+.closures-bulk{margin:8px 14px}
+.closure-summary h3{font-size:14px;font-weight:650;margin:0 0 6px}
+.closure-summary h4{font-size:12px;font-weight:650;margin:12px 0 4px}
+.closure-compat{color:#1f6b45!important}
+.closures-table td.closure-price-col,.closures-table td.closure-inputs-cell{white-space:normal}
+.closure-price-col .closure-error{white-space:normal;max-width:165px;text-align:left;display:block}
+.closure-identity{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.closure-summary-error{text-align:left!important;max-width:none!important;font-size:12px!important;margin:4px 0 10px}
+.closure-inputs .number-with-unit:has(input[aria-label^="Achiziție"]){width:108px;flex-basis:108px}
+/* 1.4.0: capacele în tabelele de costuri din Produse — utilaj și producție doar afișate */
+.factory-machine-ro{display:flex;flex-direction:column;align-items:flex-start;gap:1px;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;font-size:11px;line-height:1.35;color:#494d50}
+.factory-machine-ro b{font-size:11.5px;font-weight:600;color:#36393d}
+.factory-machine-ro small{font-size:10px;color:#84878a}
+.factory-machine-ro:hover b{text-decoration:underline}
+.factory-ro-missing{color:#95570c!important}
+.closure-grid3{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.closure-formula{line-height:1.55}
+.closure-formula b{font-weight:600;color:#36393d}
+@media (max-width:900px){.closure-grid3{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.machine-rates{margin-top:10px}
+.machine-rates h4{font-size:12px;font-weight:650;margin:0 0 4px;color:#36393d}
+.machine-rates table{width:100%;border-collapse:collapse;font-size:12px}
+.machine-rates th{font-size:10.5px;font-weight:600;color:#74777c;text-align:left;padding:2px 6px;border-bottom:1px solid #e7e8ea}
+.machine-rates td{padding:2px 6px;border-bottom:1px solid #f2f2f3;vertical-align:middle}
+.machine-rates tr[data-selected] td{background:#eef7f2}
+.machine-rates .number-with-unit{max-width:120px}
+.machine-rates .num{text-align:right;white-space:nowrap}
+.machine-products{margin:12px 0}
+.machine-products h3{font-size:13px;font-weight:650;margin:0 0 2px}
+.machine-products table{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+.machine-products td{padding:3px 6px;border-bottom:1px solid #f0f1f2;vertical-align:top}
+.machine-products td b{font-weight:600;color:#36393d;display:block}
+.machine-products td small{color:#84878a;font-size:10.5px}
+.machine-products .num{text-align:right;white-space:nowrap;color:#494d50}
+.zone-divider-common{color:#2f6b4f}
+.zone-divider-common:after{background:#d6e9de}
+.expense-zone-common{border-left:3px solid #5fa57f}
+.zone-divider-flexible{color:#3f5f8f}
+.zone-divider-flexible:after{background:#dddfe1}
+.expense-zone-flexible{border-left:3px solid #6f93c8}
+.flex-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:8px}
+.flex-table th{font-size:10.5px;font-weight:600;color:#74777c;text-align:left;padding:2px 6px;border-bottom:1px solid #e7e8ea}
+.flex-table td{padding:2px 6px;border-bottom:1px solid #f2f2f3;vertical-align:middle}
+.flex-table .number-with-unit{max-width:150px}
+.flex-subtitle{font-size:12px;font-weight:650;margin:10px 0 4px;color:#36393d}
+/* Ambalaje flexibile */
+.flexible-page{display:flex;flex-direction:column;gap:12px}
+.flex-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:12px 16px}
+.flex-intro h2{font-size:15px;font-weight:650;margin:0 0 3px}
+.flex-intro p{font-size:12px;margin:0;max-width:900px;line-height:1.5}
+.flex-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:12px;align-items:start}
+.flex-family-list{display:flex;flex-direction:column;gap:2px;padding:8px}
+.flex-family-list>button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:0;background:none;border-radius:6px;padding:6px 8px;cursor:pointer}
+.flex-family-list>button b{font-size:12.5px;font-weight:600;color:#36393d}
+.flex-family-list>button small{font-size:10.5px;color:#84878a}
+.flex-family-list>button[data-selected]{background:#f0f2f4;box-shadow:inset 3px 0 0 #6f93c8}
+.flex-family-list>button:hover{background:#f6f6f7}
+.flex-family-editor{display:flex;flex-direction:column;gap:6px}
+.flex-section{border-bottom:1px solid #f0f0f1;padding-bottom:10px}
+.flex-section:last-child{border-bottom:0}
+.flex-section h3{font-size:13px;font-weight:650;margin:2px 0 8px;color:#36393d}
+.flex-config{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
+.flex-config-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 10px;align-content:start}
+.flex-config-grid .number-with-unit{max-width:none}
+.flex-config-side{display:flex;flex-direction:column;gap:8px}
+.flex-checks{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.flex-materials{display:flex;flex-direction:column;gap:4px}
+.flex-material-row{display:grid;grid-template-columns:minmax(0,1fr) 90px 28px;gap:4px;align-items:center}
+.flex-material-row:only-child,.flex-material-row:first-child:nth-last-child(2){grid-template-columns:minmax(0,1fr)}
+.flex-material-foot{display:flex;align-items:center;gap:8px}
+.flex-warn{color:#a8541a!important}
+.flex-print{display:flex;align-items:center;gap:8px}
+.flex-print .number-with-unit{max-width:110px}
+.flex-sketch{width:170px;height:auto;font-size:9px;fill:#595d60}
+.flex-sketch text{font-size:9px}
+.flex-weights{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;background:#f8f9fa;border:1px solid #e9ebed;border-radius:8px;padding:6px 10px;margin-top:8px;font-size:12px}
+.flex-weights span{display:flex;gap:5px;align-items:baseline}
+.flex-weights small{color:#74777c;font-size:10.5px}
+.flex-weights b{font-weight:650;color:#1f3b5c}
+.flex-weights p{flex-basis:100%;margin:0;font-size:11.5px}
+.route-editor{display:flex;flex-direction:column;gap:6px}
+.route-step{border:1px solid #e7e8ea;border-radius:8px;padding:6px 8px;background:#fbfcfd}
+.route-step[data-kind=printing]{border-left:3px solid #b07ad1}
+.route-step[data-kind=extrusion]{border-left:3px solid #6f93c8}
+.route-step[data-kind=converting]{border-left:3px solid #3f9b6e}
+.route-step-head{display:grid;grid-template-columns:18px minmax(120px,1fr) 170px 150px minmax(160px,1.2fr) auto;gap:6px;align-items:center}
+.route-step-head>b{font-size:12px;color:#74777c;text-align:center}
+.route-step-head .native-choice{height:28px;width:100%}
+.route-step-actions{display:flex}
+.route-step-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:6px 8px;margin-top:6px}
+.route-step-grid .number-with-unit{max-width:none}
+.rate-pair{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:4px}
+.rate-pair .native-choice{height:28px;width:100%}
+.route-add{display:flex;flex-wrap:wrap;gap:6px}
+.flex-rates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px 8px}
+.flex-rates .number-with-unit{max-width:none}
+.flex-family-foot{display:flex;justify-content:space-between;align-items:center;font-size:12px}
+@media (max-width:1200px){.flex-config{grid-template-columns:1fr}.flex-rates{grid-template-columns:repeat(3,minmax(0,1fr))}.route-step-head{grid-template-columns:18px 1fr 1fr}}
+.tiers-panel .panel-title{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tier-rule{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:6px 0;border-bottom:1px solid #f0f1f2}
+.tier-rule .native-choice{height:28px;width:auto;min-width:150px}
+.tier-field{display:flex;align-items:center;gap:6px;font-size:12px;color:#595d60}
+.tier-field .number-with-unit{width:130px}
+.tier-summary{flex-basis:100%;color:#74777c;font-size:11px}
+.flex-unit-prices{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border-top:1px solid #dfe7e2;margin-top:8px;padding-top:8px}
+.flex-unit-prices h4{flex-basis:100%;font-size:12px;font-weight:650;margin:0}
+.flex-unit-prices span{display:flex;flex-direction:column}
+.flex-unit-prices small{font-size:10px;color:#74777c}
+.flex-unit-prices b{font-size:13px;font-weight:650;color:#1f3b2c}
+.flex-unit-prices p{flex-basis:100%;margin:0;font-size:10.5px}
+.route-step-grid>.field:first-child{grid-column:span 2}
+.rate-pair{grid-template-columns:minmax(70px,1fr) 104px}
+/* Ambalaje flexibile · rețete */
+.flex-view-switch{display:flex;gap:4px;margin-bottom:6px}
+.flex-recipes{display:flex;flex-direction:column;gap:6px}
+.flex-recipes-head{display:flex;justify-content:flex-end}
+.flex-recipes-actions{display:flex;gap:6px;flex-wrap:wrap}
+.flex-recipes-table td{vertical-align:top;padding-top:5px;padding-bottom:5px}
+.flex-recipes-table td:first-child{width:24%}
+.flex-recipes-table td:nth-child(2){width:38%}
+.flex-recipes-table td small{display:block;font-size:10.5px;margin-top:2px}
+.flex-recipes-table td.num b{font-weight:600;font-size:12px}
+.flex-recipes-table .flex-materials{min-width:0}
+.flex-recipes-table tr.recipe-off td{opacity:.55}
+.flex-recipe-row-actions{display:flex;align-items:center;gap:4px;justify-content:flex-end}
+.flex-recipe-pick{display:flex;flex-direction:column;gap:4px}
+.flex-recipe-pick small{font-size:10.5px}
+.flex-row-recipe{margin-top:3px;max-width:220px}
+.flex-row-recipe select{height:26px;font-size:11.5px}
+.flex-recipes-table th.num,.flex-recipes-table td.num{text-align:right;white-space:nowrap}
+/* „Unde se folosește”: materie primă ↔ produse, rețete, familii, repere ale clienților */
+.usage-toggle{display:inline-flex;align-items:center;gap:4px;border:1px solid #d9dbde;background:#f6f7f8;color:#2f5b98;border-radius:999px;padding:1px 9px;font-size:11.5px;font-weight:600;cursor:pointer;white-space:nowrap;height:24px}
+.usage-toggle:hover{background:#edeff1}
+.usage-toggle.none{background:none;border-color:#e7e8ea;color:#949699;cursor:default;font-weight:500}
+.usage-toggle.none.active{cursor:pointer}
+.usage-toggle svg{transition:transform .15s}
+.usage-toggle svg.open{transform:rotate(90deg)}
+.expense-card .usage-toggle{margin-top:4px}
+tr.usage-open>td{background:#f9fafb}
+tr.usage-row>td{background:#f9fafb;padding:4px 8px 8px!important}
+.usage-box{margin-top:8px;border:1px solid #e7e8ea;border-radius:8px;padding:6px 8px;background:#f9fafb}
+.usage-panel{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 14px;align-items:start}
+.usage-group h5{margin:0 0 3px;font-size:11px;font-weight:650;color:#56595d;text-transform:uppercase;letter-spacing:.03em}
+.usage-group h5 small{font-weight:600;color:#949699;margin-left:3px}
+.usage-items{display:flex;flex-wrap:wrap;gap:4px}
+.usage-item{display:inline-flex;flex-direction:column;align-items:flex-start;max-width:280px;border:1px solid #e0e2e3;background:#fff;border-radius:6px;padding:2px 8px;cursor:pointer;text-align:left;line-height:1.25}
+.usage-item:hover{border-color:#3f6fb0;background:#f6f7f8}
+.usage-item b{font-size:12px;font-weight:600;color:#292b2e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.usage-item small{font-size:10.5px;color:#84878a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.usage-item.inactive{opacity:.6}
+.usage-empty{margin:0;font-size:12px}
+.usage-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.preform-usage-table{max-width:640px}
+.material-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:4px 0 2px;font-size:11.5px}
+.material-link{display:inline-flex;align-items:center;gap:5px;border:1px solid #e0e2e3;background:#fff;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:600;color:#2f5b98;cursor:pointer}
+.material-link small{font-weight:500;color:#84878a;font-size:10.5px}
+.material-link:hover{border-color:#3f6fb0;background:#f6f7f8}
+.material-link.recipe{color:#7a4e12;border-color:#ead9bd;background:#fdf8ef}
+.material-jump{display:block;margin-top:2px;font-size:11px}
+.flex-pallet-table{max-width:760px}
+.flex-pallet-table td.num,.flex-pallet-table th.num{text-align:right;white-space:nowrap}
+.flex-pallet-table .number-with-unit{max-width:170px}
+.focus-flash{animation:focus-flash 2.2s ease-out}
+@keyframes focus-flash{0%,35%{box-shadow:0 0 0 3px #f2b94b;background:#fff7e3}100%{box-shadow:0 0 0 0 transparent}}
+.flex-materials-table td>small{display:block;font-size:10.5px;line-height:1.15}
+/* 2.7.0 · desenul tehnic al reperului și gramajul ↔ grosimea */
+.flex-config.with-drawing{grid-template-columns:minmax(0,1fr) 400px}
+.flex-grams-note{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:-2px;min-height:22px}
+.flex-grams-note small{font-size:11.5px}
+.flex-grams-note.locked small{color:#1f3b5c}
+.flex-drawing-view{display:block;width:100%;padding:0;border:1px solid #e9ebed;border-radius:10px;background:#fbfbfc;cursor:zoom-in;overflow:hidden}
+.flex-drawing-view:hover{border-color:#9db8d9;box-shadow:0 1px 6px rgba(31,59,92,.08)}
+.tech-drawing svg{display:block;width:100%;height:auto}
+.flex-drawing-empty{border:1px dashed #dddee0;border-radius:10px;padding:28px 10px;text-align:center;font-size:12px;margin:0}
+.drawing-dialog{max-width:1000px!important}
+.drawing-dialog-body{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:16px;align-items:start}
+.drawing-dialog-body .tech-drawing{border:1px solid #e9ebed;border-radius:12px;overflow:hidden}
+.spec-rows{margin:0;display:flex;flex-direction:column;font-size:12.5px}
+.spec-rows div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px;padding:5px 0;border-bottom:1px solid #f1f1f2}
+.spec-rows dt{color:#74777c}
+.spec-rows dd{margin:0;font-weight:600;color:#2b2e31;overflow-wrap:anywhere}
+@media (max-width:1200px){.flex-config.with-drawing{grid-template-columns:1fr}.flex-drawing{max-width:560px}}
+@media (max-width:860px){.drawing-dialog-body{grid-template-columns:1fr}}
+/* 2.16.0 · ambalarea flexibilelor: cutie / fără cutie / valoare fixă, pe un rând */
+.packing-editor{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.packing-editor-box{display:inline-flex;flex-wrap:nowrap;gap:6px;align-items:center;min-width:0}
+.packing-editor-box .number-with-unit{width:150px;flex:none}
+.packing-editor-box .native-choice{width:auto;min-width:72px}
+.packing-editor > .number-with-unit{width:150px;flex:none}
+@media (max-width:767px){.packing-editor-box{flex-wrap:wrap}.packing-editor .native-choice{max-width:100%}}
+.packing-editor .native-choice{max-width:260px}
+.flex-packing-table td{vertical-align:middle}
+.family-recipe-bar{display:grid;grid-template-columns:minmax(0,520px);gap:4px;margin-bottom:12px}
+.family-recipe-bar .text-link{justify-self:start;display:inline-block;width:max-content;text-align:left;font-size:12px}
+.family-recipe-bar{padding:10px 14px}
+.retail-part-cell{display:grid;gap:4px;min-width:0}
+.retail-part-cell .native-choice{max-width:100%}
+.flex-recipes-table .offer-multi-filter{max-width:100%;min-width:0}
+.flex-recipes-table .offer-multi-filter summary{white-space:normal;overflow-wrap:anywhere}
+.flex-recipes-table .offer-multi-filter + .offer-multi-filter{margin-top:4px}
+/* 2.22.0 · Reperul la kilogram (fără dimensiuni) sau cu dimensiuni; prețul pe kg din produsul la kilogram. */
+.flex-mode{grid-column:1/-1;display:inline-flex;justify-self:start;max-width:100%;border:1px solid #d9dbdd;border-radius:8px;overflow:hidden;background:#fff}
+.flex-mode button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:6px 14px;border:0;background:#fff;color:#3c4043;text-align:left;cursor:pointer;min-width:0}
+.flex-mode button+button{border-left:1px solid #d9dbdd}
+.flex-mode button b{font-size:13px;font-weight:650}
+.flex-mode button small{font-size:11px;color:#74777c}
+.flex-mode button[aria-pressed=true]{background:#1f3b5c;color:#fff}
+.flex-mode button[aria-pressed=true] small{color:#d7e1ec}
+.flex-mode button:disabled{cursor:default;opacity:.75}
+.flex-kg-note{grid-column:1/-1;margin:0;font-size:12px;color:#5f6368;line-height:1.4}
+.flex-price-from{display:grid;gap:4px;grid-column:1/-1}
+.flex-price-from .help-text{margin:0}
+@media (pointer:coarse){.flex-mode button{min-height:44px}}
+/* 2.27.0 · Culorile produsului (același preț) */
+.color-variants .color-chips,.color-variants .color-suggest{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.color-chip{display:inline-flex;align-items:center;border:1px solid #d9dbdd;border-radius:999px;background:#fff;font-size:12px;overflow:hidden}
+.color-chip button{border:0;background:none;padding:3px 8px;cursor:pointer;color:inherit;font:inherit}
+.color-chip .color-x{padding:3px 6px 3px 2px;color:#8a8f93}
+.color-chip.off{opacity:.55;text-decoration:line-through}
+.color-chip.ghost{padding:3px 9px;border-style:dashed;cursor:pointer;color:#45494c}
+.color-variants .color-add{display:flex;gap:6px;max-width:360px;margin:8px 0}
+.color-variants .color-suggest{margin-bottom:6px}
+.color-variants .color-suggest small{color:#6b7075}
+/* 2.27.0 · Produse din cataloage */
+.catalog-dialog{max-width:720px}
+.catalog-sections{display:grid;gap:10px}
+.catalog-section{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;border:1px solid #e3e5e7;border-radius:8px;padding:10px 12px}
+.catalog-section h3{font-size:14px;margin:0 0 2px}
+.catalog-section p{font-size:12px;margin:0 0 4px}
+.catalog-report{display:block;font-weight:600;color:#2f5f3a;margin-top:4px}
+@media (max-width:640px){.catalog-section{flex-direction:column}}

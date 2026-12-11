@@ -1,0 +1,31 @@
+{
+  "name": "electric-comercial",
+  "private": true,
+  "version": "2.27.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build -c vite.portal.config.js && vite build -c vite.supplier.config.js && node tools/postbuild.mjs",
+    "dev:portal": "vite -c vite.portal.config.js",
+    "dev:supplier": "vite -c vite.supplier.config.js"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "pdfjs-dist": "^5.6.205",
+    "radix-ui": "^1.6.7",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@babel/generator": "^8.0.6",
+    "@babel/parser": "^7.29.9",
+    "@babel/traverse": "^8.0.6",
+    "@babel/types": "^8.0.6",
+    "@vitejs/plugin-react": "^4.7.0",
+    "prettier": "^3.9.9",
+    "vite": "^6.4.3"
+  }
+}

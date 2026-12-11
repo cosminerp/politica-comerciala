@@ -1,0 +1,145 @@
+/* Componentele de structură (antet de înregistrare, secțiuni, câmpuri, liste asociate, cronologie, antet de listă).
+   Tokenurile sunt în src/theme.css. */
+.rec-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;border-radius:8px;color:#fff;background:var(--rec-brand)}
+.rec-icon.size-sm{width:24px;height:24px;border-radius:6px}
+.rec-icon.tone-brand{background:var(--rec-brand)}
+.rec-icon.tone-blue{background:#2f6fb5}
+.rec-icon.tone-teal{background:#1f8a83}
+.rec-icon.tone-violet{background:#7a5fb0}
+.rec-icon.tone-orange{background:#d07a22}
+.rec-icon.tone-green{background:#2e8b57}
+.rec-icon.tone-slate{background:#696d71}
+
+/* Butoane de acțiune (grup ca în Salesforce: unul principal, restul neutre, „⋯” pentru restul) */
+.rec-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px;margin-left:auto}
+.rec-btn{font-style:normal;letter-spacing:normal;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 12px;border-radius:var(--rec-radius-sm);border:1px solid var(--rec-border-strong);background:#fff;color:var(--rec-text);font-size:13px;font-weight:600;line-height:1;white-space:nowrap;cursor:pointer;text-decoration:none;transition:background .12s,border-color .12s}
+.rec-btn:hover:not(:disabled){background:var(--rec-bg-soft);border-color:#c2c4c6}
+.rec-btn:focus-visible{outline:2px solid var(--rec-focus);outline-offset:1px}
+.rec-btn:disabled{opacity:.5;cursor:default}
+/* Clasa globală .brand (sigla din meniu) nu are voie să schimbe textul butoanelor principale. */
+.rec-btn.rec-btn span{letter-spacing:normal;color:inherit;margin:0;font-size:inherit;font-style:normal;font-weight:inherit;display:inline}
+.rec-btn.brand{background:var(--rec-brand);border-color:var(--rec-brand);color:#fff}
+.rec-btn.brand:hover:not(:disabled){background:var(--rec-brand-dark);border-color:var(--rec-brand-dark)}
+.rec-btn.icon{width:32px;padding:0}
+.rec-menu{z-index:80;min-width:200px;padding:4px;border:1px solid var(--rec-border);border-radius:var(--rec-radius-sm);background:#fff;box-shadow:0 8px 24px rgba(16,24,40,.14)}
+.rec-menu-item{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:6px;font-size:13px;color:var(--rec-text);cursor:pointer;outline:none}
+.rec-menu-item[data-highlighted]{background:var(--rec-bg-soft)}
+.rec-menu-item[data-disabled]{opacity:.45;cursor:default}
+
+/* Antetul înregistrării */
+.rec-header{display:flex;flex-direction:column;gap:10px;padding:14px 16px;border:1px solid var(--rec-border);border-radius:var(--rec-radius);background:#fff;box-shadow:var(--rec-shadow)}
+.rec-header-top{display:flex;align-items:flex-start;gap:12px;min-width:0}
+.rec-header-title{min-width:0;flex:1 1 auto}
+.rec-object{display:block;font-size:11.5px;font-weight:600;color:var(--rec-text-weak);line-height:1.3}
+.rec-title{margin:1px 0 0;font-size:19px;font-weight:700;line-height:1.25;color:var(--rec-text);overflow-wrap:anywhere}
+.rec-subtitle{margin:2px 0 0;font-size:12.5px;color:var(--rec-text-weak);overflow-wrap:anywhere}
+.rec-badges{display:flex;flex-wrap:wrap;gap:6px}
+.rec-highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px 18px;margin:0;padding-top:10px;border-top:1px solid var(--rec-border-soft)}
+.rec-highlights>div{min-width:0}
+.rec-highlights>div.wide{grid-column:span 2}
+.rec-highlights dt{font-size:11.5px;color:var(--rec-text-weak);line-height:1.3}
+.rec-highlights dd{margin:2px 0 0;font-size:13.5px;font-weight:600;color:var(--rec-text);overflow-wrap:anywhere;line-height:1.35}
+.rec-highlights dd small{display:block;font-weight:400;font-size:11.5px;color:var(--rec-text-weak)}
+
+/* Insigne */
+.rec-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;line-height:1.5;white-space:nowrap;background:#f1f1f2;color:#5b5e62}
+.rec-badge.tone-green{background:#e3f4e8;color:#1f6b3a}
+.rec-badge.tone-amber{background:#fbf1de;color:#8a5a14}
+.rec-badge.tone-blue{background:#eff1f3;color:#2f5b98}
+.rec-badge.tone-red{background:#fbe9e6;color:#9b2f1f}
+
+/* Secțiuni pliabile */
+.rec-section{border:1px solid var(--rec-border);border-radius:var(--rec-radius);background:#fff;box-shadow:var(--rec-shadow);overflow:hidden}
+.rec-section+.rec-section{margin-top:10px}
+.rec-section-head{display:flex;align-items:center;gap:8px;padding:0 10px 0 4px;background:var(--rec-bg-soft);border-bottom:1px solid var(--rec-border-soft)}
+.rec-section.closed .rec-section-head{border-bottom:0}
+.rec-section-toggle{display:flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;min-height:36px;padding:6px 8px;border:0;background:none;color:var(--rec-text);font-size:14px;font-weight:650;text-align:left;cursor:pointer}
+.rec-section-toggle small{font-size:12px;font-weight:500;color:var(--rec-text-weak)}
+.rec-section-toggle:focus-visible{outline:2px solid var(--rec-focus);outline-offset:-2px}
+.rec-section-actions{display:flex;gap:6px;align-items:center}
+.rec-section-body{padding:12px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+
+/* Câmpuri etichetă / valoare */
+.rec-fields{display:grid;gap:0 24px;margin:0}
+.rec-fields.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rec-fields.cols-1{grid-template-columns:minmax(0,1fr)}
+.rec-fields.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rec-field{min-width:0;padding:6px 0;border-bottom:1px solid var(--rec-border-soft)}
+.rec-field.wide{grid-column:1/-1}
+.rec-field dt{font-size:11.5px;color:var(--rec-text-weak);line-height:1.3}
+.rec-field dd{margin:2px 0 0;font-size:13px;color:var(--rec-text);overflow-wrap:anywhere;line-height:1.4}
+.rec-field dd small{display:block;font-size:11.5px;color:var(--rec-text-weak)}
+
+/* Listă asociată */
+.rec-related{border:1px solid var(--rec-border);border-radius:var(--rec-radius);background:#fff;box-shadow:var(--rec-shadow);overflow:hidden;min-width:0}
+.rec-related+.rec-related{margin-top:10px}
+.rec-related-head{display:flex;align-items:center;gap:8px;padding:9px 12px;border-bottom:1px solid var(--rec-border-soft);background:var(--rec-bg-soft)}
+.rec-related-head h3{margin:0;flex:1 1 auto;min-width:0;font-size:14px;font-weight:650;color:var(--rec-text)}
+.rec-related-head h3 span{font-weight:500;color:var(--rec-text-weak)}
+.rec-related-actions{display:flex;gap:6px}
+.rec-related-body{padding:10px 12px;min-width:0}
+.rec-related-foot{border-top:1px solid var(--rec-border-soft);text-align:center}
+.rec-related-foot button,.rec-link-all{display:block;width:100%;min-height:34px;border:0;background:none;color:var(--rec-link);font-size:12.5px;font-weight:600;cursor:pointer}
+.rec-related-foot button:hover,.rec-link-all:hover{text-decoration:underline}
+.rec-empty{margin:0;font-size:12.5px;color:var(--rec-text-weak)}
+
+/* Cronologie */
+.rec-timeline{list-style:none;margin:0;padding:0}
+.rec-timeline>li{position:relative;display:flex;gap:10px;padding:0 0 12px}
+.rec-timeline>li:before{content:"";position:absolute;left:11px;top:24px;bottom:0;width:2px;background:var(--rec-border-soft)}
+.rec-timeline>li:last-child:before{display:none}
+.rec-timeline-dot{flex:none;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#95979a;color:#fff;z-index:1}
+.rec-timeline>li.tone-green .rec-timeline-dot{background:#2e8b57}
+.rec-timeline>li.tone-blue .rec-timeline-dot{background:#2f6fb5}
+.rec-timeline>li.tone-amber .rec-timeline-dot{background:#c98a1b}
+.rec-timeline>li.tone-violet .rec-timeline-dot{background:#7a5fb0}
+.rec-timeline>li.tone-brand .rec-timeline-dot{background:var(--rec-brand)}
+.rec-timeline-main{min-width:0;flex:1 1 auto;padding-top:2px}
+.rec-timeline-row{display:flex;gap:8px;justify-content:space-between;align-items:baseline}
+.rec-timeline-row b{font-size:13px;font-weight:650;color:var(--rec-text)}
+.rec-timeline-row time{flex:none;font-size:11.5px;color:var(--rec-text-weak);white-space:nowrap}
+.rec-timeline-sub{margin:1px 0 0;font-size:11.5px;color:var(--rec-text-weak)}
+.rec-timeline-body{margin-top:4px;font-size:12.5px;color:var(--rec-text);overflow-wrap:anywhere}
+.rec-timeline-body small{display:block;color:var(--rec-text-weak);font-size:11.5px}
+
+/* Pagina înregistrării */
+.rec-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:12px;align-items:start;min-width:0}
+.rec-layout.single,.rec-layout.narrow{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.rec-main,.rec-aside{min-width:0;display:flex;flex-direction:column;gap:10px}
+.rec-main>.rec-section+.rec-section,.rec-aside>.rec-related+.rec-related{margin-top:0}
+.rec-tabs{display:flex;gap:2px;border-bottom:2px solid var(--rec-border-soft)}
+.rec-tabs button{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:6px 10px;border:0;border-bottom:2px solid transparent;margin-bottom:-2px;background:none;font-size:13.5px;font-weight:600;color:var(--rec-text-weak);cursor:pointer}
+.rec-tabs button[aria-selected=true]{color:var(--rec-text);border-bottom-color:var(--rec-brand)}
+.rec-tabs button small{font-size:11px;padding:1px 6px;border-radius:999px;background:var(--rec-bg-soft)}
+.rec-wrap{container-type:inline-size;min-width:0}
+@container (max-width:860px){.rec-layout{grid-template-columns:minmax(0,1fr)}}
+.rec-back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 4px;margin:0 0 6px;border:0;background:none;color:var(--rec-link);font-size:14px;font-weight:600;cursor:pointer}
+
+/* Antetul listei */
+.rec-list-head{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-bottom:1px solid var(--rec-border-soft)}
+.rec-list-title{display:flex;align-items:center;gap:10px;min-width:0}
+.rec-list-title h2{margin:0;font-size:15px;font-weight:700;color:var(--rec-text)}
+.rec-list-title p{margin:0;font-size:12px;color:var(--rec-text-weak)}
+.rec-list-actions{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.rec-list-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rec-list-tools>*{min-width:0}
+
+@media (max-width:767px){
+  .rec-header{padding:12px}
+  .rec-header-top{flex-wrap:wrap}
+  .rec-header-top .rec-actions{width:100%;justify-content:stretch;margin-left:0}
+  .rec-header-top .rec-actions>.rec-btn:not(.icon){flex:1 1 auto}
+  .rec-title{font-size:17px}
+  .rec-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rec-highlights>div.wide{grid-column:1/-1}
+  .rec-fields.cols-2,.rec-fields.cols-3{grid-template-columns:minmax(0,1fr)}
+  .rec-section-body{padding:10px 12px}
+}
+@media (pointer:coarse){
+  .rec-btn{height:40px;padding:0 14px}
+  .rec-btn.icon{width:40px}
+  .rec-section-toggle{min-height:44px}
+  .rec-menu-item{min-height:40px}
+}
+.rec-list-tools .rec-search,.rec-list-head .rec-search{flex:1 1 260px;max-width:420px}
+.clients-list .rec-list-head{padding:10px 10px 8px}

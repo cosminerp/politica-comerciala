@@ -1,0 +1,583 @@
+/* ELECTRIC · Portalul furnizorilor — completează stilul portalului clienților (aceleași culori și fonturi). */
+.s-app .p-tabbar {
+  grid-template-columns: repeat(4, 1fr);
+}
+.s-nowrap {
+  white-space: nowrap;
+}
+.s-head-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+.s-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.s-back {
+  padding-bottom: 0;
+}
+.s-back + .s-order {
+  padding-top: 14px;
+}
+.s-note {
+  background: var(--gold-bg);
+  border: 1px solid #eadcc2;
+  color: var(--ink-2);
+  border-radius: var(--r-sm);
+  padding: 10px 14px;
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+.s-order > .p-error {
+  margin-bottom: 16px;
+}
+.s-small {
+  font-size: 13px;
+  margin: -6px 0 12px;
+}
+/* Condițiile comenzii */
+.s-terms {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line-2);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+.s-terms > div {
+  background: var(--card);
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.s-terms > div.wide {
+  grid-column: span 2;
+}
+.s-terms small {
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+}
+.s-terms b {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.s-terms .total b {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+.s-terms .total span {
+  font-size: 12.5px;
+}
+.s-notes {
+  margin-bottom: 18px;
+}
+.s-notes p {
+  margin: 0;
+  white-space: pre-line;
+}
+/* Liniile comenzii */
+.s-lines-card {
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+.s-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 20px 22px 10px;
+}
+.s-card-head h2 {
+  margin: 0;
+}
+.s-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.s-lines li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
+  padding: 14px 22px;
+  border-top: 1px solid var(--line-2);
+}
+.s-pos {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--line-2);
+  color: var(--ink-3);
+  font-size: 12.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.s-line-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.s-line-main b {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.s-line-main small {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.s-received {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--good) !important;
+  font-weight: 600;
+}
+.s-line-num {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 2px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.s-line-num small {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.s-line-num b {
+  font-weight: 650;
+}
+/* Confirmarea */
+.s-confirm {
+  margin-bottom: 18px;
+  border-color: #e3d3b5;
+  box-shadow:
+    0 0 0 3px rgba(168, 131, 74, 0.08),
+    var(--shadow);
+}
+.s-confirm h2 {
+  margin: 6px 0 4px;
+}
+.s-confirm > .p-muted {
+  margin: 0 0 16px;
+}
+.s-confirm-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.s-confirm-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 0.9fr) minmax(0, 0.9fr);
+  gap: 12px;
+  align-items: end;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.s-confirm-row.changed {
+  border-color: #e2c48f;
+  background: #f9f8f7;
+}
+.s-confirm-name {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-self: center;
+  min-width: 0;
+}
+.s-confirm-name b {
+  overflow-wrap: anywhere;
+}
+.s-confirm-name small {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.s-confirm .p-field input {
+  height: 44px;
+}
+.s-confirm-note {
+  grid-column: 2 / -1;
+}
+.s-confirm-foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 12px;
+  margin: 14px 0;
+}
+.s-confirm-foot .p-field:only-child {
+  grid-column: 1/-1;
+}
+.s-confirm .s-note {
+  margin: 0 0 12px;
+}
+.s-confirm .p-error {
+  margin-bottom: 12px;
+}
+/* Mesaje și istoric */
+.s-bottom {
+  margin-top: 0;
+}
+.s-messages {
+  list-style: none;
+  margin: 0 0 6px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 360px;
+  overflow-y: auto;
+}
+.s-messages li {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--paper);
+  border: 1px solid var(--line-2);
+}
+.s-messages li.ours {
+  background: #f5f6f7;
+  border-color: #e8e9eb;
+}
+.s-messages small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.s-messages p {
+  margin: 3px 0 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.s-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.s-timeline li {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 8px 0 8px 16px;
+  border-left: 2px solid var(--line);
+  position: relative;
+}
+.s-timeline li::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 13px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.s-timeline small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.s-timeline span {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.s-activity-wide {
+  margin-top: 20px;
+}
+.s-contact {
+  margin-top: 16px;
+}
+.s-upload {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.s-upload input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.s-upload.busy {
+  opacity: 0.6;
+}
+.s-logout {
+  margin-top: 14px;
+}
+/* Liste */
+.s-orders li {
+  flex-wrap: nowrap;
+}
+.s-order-value {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.s-prices {
+  overflow: hidden;
+}
+.s-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 22px;
+  border-top: 1px solid var(--line-2);
+}
+.s-price-row:first-child {
+  border-top: 0;
+}
+.s-price-row > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.s-price-row b {
+  font-weight: 600;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.s-price-row small {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.s-reason {
+  color: var(--bad) !important;
+}
+.s-price-val {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  text-align: right;
+}
+.s-price-val b {
+  font-variant-numeric: tabular-nums;
+}
+/* Dialoguri */
+.s-modal {
+  max-width: 620px;
+}
+.s-modal h2 {
+  margin-bottom: 6px;
+}
+.s-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  margin: 14px 0;
+}
+.s-grid .p-select {
+  height: 48px;
+  width: 100%;
+  font-size: 15px;
+}
+.s-modal > .p-field {
+  margin-bottom: 14px;
+}
+.s-modal .p-check {
+  margin: 4px 0 14px;
+}
+.s-modal .p-error {
+  margin-bottom: 12px;
+}
+.s-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+@media (max-width: 900px) {
+  .s-terms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .s-confirm-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .s-confirm-name {
+    grid-column: 1/-1;
+  }
+  .s-confirm-row .p-field:last-child {
+    grid-column: 1/-1;
+  }
+  .s-confirm-foot {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .s-link .p-app,
+  .s-link {
+    padding-bottom: 0;
+  }
+}
+@media (max-width: 560px) {
+  .s-terms > div.wide {
+    grid-column: 1/-1;
+  }
+  .s-terms > div {
+    padding: 12px 14px;
+  }
+  .s-lines li {
+    grid-template-columns: 24px minmax(0, 1fr);
+    padding: 12px 16px;
+    gap: 10px;
+  }
+  .s-line-num {
+    grid-column: 2;
+    align-items: flex-start;
+    text-align: left;
+    white-space: normal;
+  }
+  .s-card-head {
+    padding: 16px 16px 8px;
+  }
+  .s-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .s-price-row {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px 16px;
+  }
+  .s-price-val {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .s-orders li {
+    flex-wrap: wrap;
+  }
+  .s-order-value {
+    padding-left: 54px;
+  }
+  .s-actions {
+    width: 100%;
+  }
+  .s-actions .p-btn {
+    flex: 1;
+  }
+  .s-modal-actions .p-btn {
+    flex: 1;
+  }
+}
+
+/* Bunul de tipar pe poziție */
+.s-bat {
+  margin-top: 8px;
+  padding: 9px 11px;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  background: #fafaf9;
+  display: grid;
+  gap: 5px;
+}
+.s-bat-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.s-bat-head b {
+  font-size: 13px;
+}
+.s-bat-note {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.s-bat-files {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 3px;
+}
+.s-bat-files li {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.s-bat-files small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.s-bat-upload {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.s-bat-by {
+  flex: 1 1 180px;
+  min-width: 0;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: 16px;
+}
+.p-chip.bad {
+  background: #fef3f2;
+  color: #b42318;
+}
+/* Cererile de ofertă / discount de la ELECTRIC */
+.s-rfq {
+  margin-bottom: 12px;
+  border-left: 3px solid #d39b2a;
+}
+.s-rfq-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 22px 10px;
+  background: #f9f8f6;
+}
+.s-rfq-head small {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.s-rfq-head p {
+  margin: 6px 0 0;
+  white-space: pre-line;
+  font-size: 14px;
+}
+.s-rfq-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 16px;
+  margin-top: 14px;
+  padding: 14px 18px;
+  border-left: 3px solid #d39b2a;
+  color: inherit;
+  text-decoration: none;
+}
+.s-rfq-banner span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 560px) {
+  .s-rfq-head {
+    padding: 12px 16px 8px;
+  }
+}

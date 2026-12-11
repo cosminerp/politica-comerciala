@@ -1,0 +1,95 @@
+/* 2.8.1 · Telefon (iPhone, Android), tabletă și desktop. Densitatea compactă rămâne pe desktop; pe ecranele tactile
+   câmpurile și butoanele cresc la o țintă de atingere confortabilă, iar tabelele late devin carduri. */
+
+/* ── Tabelele late pe ecrane mici: un rând = un card (vezi lib/responsive-tables.js) ───────────────────────── */
+table[data-cards=on]{display:block;width:100%!important;min-width:0!important;max-width:100%!important;table-layout:auto!important;border:0!important;background:transparent!important}
+table[data-cards=on]>colgroup,table[data-cards=on]>thead,table[data-cards=on]>caption{display:none!important}
+table[data-cards=on]>tbody,table[data-cards=on]>tfoot{display:block;width:100%}
+table[data-cards=on]>tbody>tr,table[data-cards=on]>tfoot>tr{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;align-items:start;padding:10px 12px;margin:0 0 8px;border:1px solid #e5e6e8!important;border-radius:12px;background:#fff!important;box-shadow:0 1px 2px rgba(16,24,40,.05);height:auto!important}
+table[data-cards=on]>tbody>tr>td,table[data-cards=on]>tfoot>tr>td{display:block;min-width:0!important;width:auto!important;max-width:none!important;height:auto!important;padding:0!important;border:0!important;text-align:left!important;position:static!important;left:auto!important;right:auto!important;background:transparent!important;white-space:normal!important;box-shadow:none!important;overflow-wrap:anywhere}
+table[data-cards=on]>tbody>tr>td[data-label]::before,table[data-cards=on]>tfoot>tr>td[data-label]::before{content:attr(data-label);display:block;margin:0 0 2px;font-size:10.5px;font-weight:600;line-height:1.3;letter-spacing:.02em;text-transform:uppercase;color:#75777a}
+table[data-cards=on]>tbody>tr>td[data-cell=primary]{grid-column:1/-1;padding-right:34px!important;font-size:14px}
+table[data-cards=on]>tbody>tr>td[data-cell=primary]::before{display:none!important}
+table[data-cards=on]>tbody>tr>td[data-cell=check]{position:absolute!important;top:10px!important;right:10px!important;left:auto!important;width:auto!important;z-index:1}
+table[data-cards=on]>tbody>tr>td[data-cell=check]::before{display:none!important}
+table[data-cards=on]>tbody>tr>td[data-cell=actions]{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+table[data-cards=on]>tbody>tr>td[data-cell=actions]::before{flex-basis:100%}
+table[data-cards=on]>tbody>tr>td[colspan]{grid-column:1/-1}
+table[data-cards=on]>tbody>tr>td:empty{display:none}
+table[data-cards=on]>tbody>tr[data-row-full]{display:block;padding:4px 2px;border:0!important;box-shadow:none;background:transparent!important;margin:4px 0}
+table[data-cards=on]>tbody>tr[data-row-full].usage-row{padding:0;margin-top:-6px}
+table[data-cards=on] input:not([type=checkbox]):not([type=radio]),table[data-cards=on] select,table[data-cards=on] .number-with-unit,table[data-cards=on] [data-slot=select-trigger]{width:100%!important;max-width:none!important;min-width:0!important}
+table[data-cards=on]>tbody>tr>td.num,table[data-cards=on]>tbody>tr>td.factory-number{text-align:left!important}
+/* overflow-x vizibil cere și overflow-y vizibil (altfel „visible” devine „auto”) */
+[data-slot=table-container]:has(>table[data-cards=on]),div:has(>table[data-cards=on]){overflow:visible!important;max-height:none!important}
+table[data-cards=on] td :is(div,span,label,strong,b,small,p){min-width:0!important;white-space:normal!important}
+@media (max-width:420px){table[data-cards=on]>tbody>tr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:10px}}
+
+/* ── Ecrane tactile: ținte de cel puțin 40 px și câmpuri de 16 px (iPhone nu mai mărește pagina la scriere) ─── */
+@media (pointer:coarse){
+  :root :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea){font-size:16px!important}
+  [data-slot=input],.native-choice,[data-slot=select-trigger],select{min-height:40px!important;height:auto!important}
+  .number-with-unit input{height:38px!important}
+  .number-with-unit{min-height:40px}
+  [data-slot=button],.mode-toggle,[role=tab],[data-sidebar=menu-button],.usage-item,.offer-chip,.purchase-kpis button,.closure-toggle button{min-height:40px}
+  [data-slot=button][data-size=icon],[data-sidebar=trigger],[data-slot=dialog-close]{min-width:40px;min-height:40px}
+  [data-slot=dialog-close]{display:inline-flex;align-items:center;justify-content:center;top:8px!important;right:8px!important}
+  input[type=checkbox],input[type=radio]{width:22px!important;height:22px!important;min-width:22px}
+  [role=checkbox]{width:22px!important;height:22px!important;min-width:22px}
+  button:not([role=checkbox]):not([role=switch]):not([role=radio]){min-height:36px!important}
+  .row-link,.text-link{min-height:32px}
+  button.row-link,button.text-link{display:inline-flex;align-items:center}
+}
+
+/* ── Telefon: bara de sus, file, dialoguri ca foaie de jos ─────────────────────────────────────────────────── */
+/* ── Laptop (1025–1440 px): spațiu mai bun pentru tabelele dense, fără derulare laterală ─────────────────── */
+@media (max-width:1440px){
+  .workspace{padding-left:16px!important;padding-right:16px!important}
+  .factory-table [data-slot=table-cell]{padding:3px 3px!important}
+  .factory-table [data-slot=table-head]{padding:4px 3px!important}
+  [data-page=offers] [data-slot=table-cell]{white-space:normal}
+}
+@media (max-width:1366px){
+  .factory-table{font-size:11px}
+  .factory-table .factory-product-col{width:120px!important;min-width:108px!important;max-width:136px!important}
+  .factory-table .factory-machine-col{width:116px!important;min-width:108px!important}
+  .factory-table .factory-pack-col,.factory-table th:nth-child(4){width:72px!important}
+  .factory-table .factory-number{font-size:10.5px!important;padding-left:2px!important;padding-right:2px!important}
+  .factory-table [data-slot=table-head]{font-size:9.5px!important}
+  [data-page=offers] [data-slot=table-cell]:last-child{min-width:0}
+}
+@media (max-width:1024px){
+  .machine-filters{display:flex!important;flex-wrap:wrap}
+  .machine-filters>*{flex:1 1 200px;min-width:0}
+  .section-tabs{overflow-x:visible!important}
+  .section-tabs [role=tablist],[role=tablist]{flex-wrap:wrap;height:auto!important;justify-content:flex-start}
+}
+@media (max-width:767px){
+  .topbar{gap:6px;padding-left:8px!important;padding-right:8px!important;flex-wrap:nowrap}
+  .topbar>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .topbar .date-today,.topbar .status-pill{display:none}
+  .topbar .mode-toggle{padding-left:8px;padding-right:8px;font-size:12px}
+  .workspace{padding:14px 12px calc(40px + env(safe-area-inset-bottom))!important}
+  .section-tabs [role=tab]{padding:8px 12px;flex:1 1 auto}
+  body [data-slot=dialog-content],body [data-slot=alert-dialog-content]{top:auto!important;bottom:0!important;left:0!important;right:0!important;transform:none!important;translate:none!important;width:100%!important;max-width:100%!important;max-height:92dvh!important;border-radius:16px 16px 0 0!important;padding:18px 14px calc(18px + env(safe-area-inset-bottom))!important;overflow-y:auto;overscroll-behavior:contain}
+  [data-slot=dialog-content] [data-slot=table-container]{max-height:none!important}
+  [data-slot=dialog-header]{padding-right:36px;text-align:left!important}
+  [data-slot=dialog-footer],[data-slot=alert-dialog-footer]{flex-direction:column-reverse;gap:8px}
+  [data-slot=dialog-footer]>*,[data-slot=alert-dialog-footer]>*{width:100%}
+  .offer-multi-options{position:fixed!important;left:12px!important;right:12px!important;top:auto!important;bottom:calc(12px + env(safe-area-inset-bottom))!important;max-height:60dvh!important;min-width:0!important;z-index:60;box-shadow:0 12px 32px rgba(16,24,40,.25)!important}
+  .page-heading{display:grid!important;grid-template-columns:auto minmax(0,1fr);align-items:start!important;gap:4px 10px!important;padding:10px 12px}
+  .page-heading>.rec-icon{width:30px;height:30px;margin-top:2px}
+  .page-heading h1{font-size:18px!important}
+  .page-heading p:not(.eyebrow){font-size:12px!important}
+  .page-heading>:not(.rec-icon):not(.page-heading-text){grid-column:1/-1;justify-content:flex-end}
+  .save-dock{flex-wrap:wrap;gap:8px!important;padding:10px 12px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important}
+  .save-dock>[data-slot=button]{flex:1 1 auto}
+  /* Butoanele cu text lung nu ies din ecran: textul trece pe rândul următor */
+  .workspace [data-slot=button],[data-slot=dialog-content] [data-slot=button]{max-width:100%;white-space:normal;height:auto;text-align:center;line-height:1.25}
+}
+/* 2.23.0 · Cardurile de prețuri pe telefon: produsul ocupă tot rândul cardului (numele nu se mai rupe pe litere). */
+table[data-cards=on] .factory-product-col{grid-column:1/-1;width:auto!important;min-width:0!important;max-width:none!important;padding-right:34px!important}
+button.row-link:has(>b+span){flex-direction:column;align-items:flex-start}
+table[data-cards=on] .factory-row-actions{gap:4px 14px}
+table.factory-table[data-cards=on]>tbody>tr>td{width:auto!important;min-width:0!important;max-width:none!important}
+table[data-cards=on] td.factory-total:has(.factory-missing-partial){grid-column:1/-1}

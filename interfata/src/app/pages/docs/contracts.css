@@ -1,0 +1,45 @@
+/* 2.24.0 · Contractele și documentele clienților (echipa): compact, fără derulare laterală. */
+.cd-client{display:grid;gap:14px;padding:4px 0}
+.cd-block h4{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 8px;font-size:14px}
+.cd-pay{font-size:12.5px;font-weight:500;color:#20543a;background:#e9f6ee;border:1px solid #b9dcc6;border-radius:999px;padding:2px 10px}
+.cd-gen-list,.cd-point-list{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:8px}
+.cd-gen{border:1px solid #e3e5e7;border-radius:8px;padding:8px 10px;background:#fff}
+.cd-gen-head{display:flex;align-items:flex-start;gap:8px}
+.cd-gen-head>svg{flex-shrink:0;margin-top:2px;color:#5f6368}
+.cd-gen-head>span{flex:1;min-width:0}
+.cd-gen-head b{display:block;font-size:13px}
+.cd-gen-head small,.cd-table small,.cd-point-list small{display:block;color:#6b6f73;font-size:11.5px;line-height:1.4}
+.cd-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+.cc-link.danger{border-color:#efc2bd;background:#fdf1f0;color:#a5281b}
+.cc-link:disabled{opacity:.45;cursor:default}
+a.cc-link{text-decoration:none}
+.cd-events{margin:6px 0 0;padding:6px 10px 6px 26px;background:#f6f7f8;border-radius:6px;font-size:12px;line-height:1.5}
+.cd-events small{margin-left:6px;color:#7a7f85}
+.cd-upload{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 8px}
+.cd-upload .native-choice{width:auto;max-width:240px}
+.cd-upload input[type=text],.cd-upload [data-slot=input]{flex:1;min-width:180px}
+.cd-table td{vertical-align:top}
+.cd-point-list li{display:flex;align-items:flex-start;gap:8px;border:1px solid #e3e5e7;border-radius:8px;padding:8px 10px}
+.cd-point-list li>span{flex:1;min-width:0}
+.cd-point-list li>svg{flex-shrink:0;margin-top:2px;color:#5f6368}
+.cd-form{display:grid;gap:8px}
+.cd-form.two{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:end}
+.cd-dialog{max-width:560px!important}
+.cd-tabs{margin:0 0 10px}
+.cd-bulk{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 14px;border-bottom:1px solid #eceef0}
+.cd-overview td small{display:block}
+.cd-overview td .cell-small{display:block}
+.cd-numbering{border-top:1px solid #eceef0}
+.cd-editor{display:grid;gap:10px}
+.cd-editor-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.cd-editor-head h3{flex:1;margin:0;font-size:16px;min-width:160px}
+.cd-editor-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cd-editor .help-text code{display:inline-block;margin:2px 3px;padding:0 5px;border-radius:4px;background:#eef3f7;color:#1f5f80;font-size:11.5px}
+.cd-articles{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cd-articles li{border:1px solid #e3e5e7;border-radius:8px;padding:8px 10px;display:grid;gap:6px}
+.cd-article-head{display:flex;align-items:center;gap:6px}
+.cd-article-head b{white-space:nowrap;font-size:13px}
+.cd-article-head [data-slot=input]{flex:1;min-width:0}
+.cd-revs h4{margin:6px 0;font-size:14px}
+@media (pointer:coarse){.cd-actions .cc-link{min-height:36px}}
+.cd-fields{margin:-4px 0 4px;font-size:12.5px}.cd-fields summary{cursor:pointer;color:#1f5f80;font-weight:500}.cd-fields .help-text{margin-top:4px}

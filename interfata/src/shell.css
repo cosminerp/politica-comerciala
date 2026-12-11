@@ -1,0 +1,978 @@
+/* 2.13.0 · Tema unitară (inspirată din Salesforce Lightning și Oracle Redwood) și o singură derulare pe pagină.
+   Antet alb cu logo-ul pe același fundal, meniu pe file, suprafețe albe pe gri neutru, roșul ELECTRIC (din logo)
+   doar pentru acțiunea principală și elementul activ, albastru pentru legături. Tabelele și listele curg în pagină:
+   nu există „ferestre” cu derulare proprie; antetul tabelului rămâne lipit sub meniu. */
+
+:root {
+  --primary: #e02a00;
+  --ring: #e02a00;
+  --chart-1: #e02a00;
+  --accent: #fdece8;
+  --accent-foreground: #b52200;
+  --background: #f4f5f7;
+  --foreground: #1b1f24;
+  --card-foreground: #1b1f24;
+  --popover-foreground: #1b1f24;
+  --border: #e0e4e9;
+  --input: #d3d9e0;
+  --muted: #f4f5f7;
+  --muted-foreground: #5b6571;
+  --secondary: #f1f3f5;
+  --secondary-foreground: #2a313a;
+  --section-accent: #9a9fa6;
+  --section-tint: #f6f6f7;
+  --rec-brand: #e02a00;
+  --rec-brand-dark: #bd2300;
+  --rec-brand-soft: #fdf0ec;
+  --rec-text: #1b1f24;
+  --rec-text-weak: #5b6571;
+  --rec-border: #e0e4e9;
+  --rec-border-strong: #cbd2da;
+  --rec-border-soft: #eceff2;
+  --rec-bg: #f4f5f7;
+  --rec-bg-soft: #f7f8fa;
+  --rec-link: #0b5cab;
+  --sticky-top: 0px;
+}
+body,
+[data-slot='sidebar-inset'] {
+  background: var(--rec-bg);
+  color: var(--rec-text);
+}
+
+/* ── Bara de sus: logo, numele aplicației, starea ediției, contul ─────────────────────────────────────── */
+.app-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+  background: #fff;
+  border-bottom: 1px solid var(--rec-border-soft);
+  min-width: 0;
+}
+.app-burger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: -8px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--rec-text);
+  cursor: pointer;
+}
+.app-burger:hover {
+  background: var(--rec-bg);
+}
+.app-brand {
+  display: flex;
+  align-items: center;
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.app-logo {
+  display: block;
+  height: 36px;
+  width: auto;
+}
+.app-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding-left: 14px;
+  border-left: 1px solid var(--rec-border);
+  font-size: 14.5px;
+  font-weight: 650;
+  color: var(--rec-text);
+  white-space: nowrap;
+}
+.app-ver {
+  padding: 1px 7px;
+  border: 1px solid var(--rec-border-soft);
+  border-radius: 999px;
+  background: var(--rec-bg);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--rec-text-weak);
+  font-variant-numeric: tabular-nums;
+}
+.app-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  min-width: 0;
+}
+.app-bar-right .date-today {
+  font-size: 12.5px;
+  color: var(--rec-text-weak);
+  white-space: nowrap;
+}
+.app-bar-right .mode-toggle {
+  height: 30px;
+  font-size: 12.5px;
+}
+.app-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 6px 3px 3px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: none;
+  color: var(--rec-text);
+  cursor: pointer;
+}
+.app-user:hover,
+.app-user[data-state='open'] {
+  background: var(--rec-bg);
+  border-color: var(--rec-border-soft);
+}
+.app-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--rec-brand-soft);
+  color: var(--rec-brand-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+.app-user-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.15;
+  text-align: left;
+}
+.app-user-text b {
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.app-user-text small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+  white-space: nowrap;
+}
+
+/* ── Meniul pe file (rămâne lipit sus) ──────────────────────────────────────────────────────────────── */
+.app-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  height: 42px;
+  padding: 0 10px;
+  background: #fff;
+  border-bottom: 1px solid var(--rec-border);
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
+}
+.app-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  border: 0;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #3b4450;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.app-tab:hover,
+.app-tab[data-state='open'] {
+  background: var(--rec-bg-soft);
+  color: var(--rec-text);
+}
+.app-tab.active {
+  color: var(--rec-text);
+  border-bottom-color: var(--rec-brand);
+}
+.app-tab svg {
+  color: var(--rec-text-weak);
+}
+.app-count {
+  display: inline-flex;
+  align-items: center;
+  min-width: 18px;
+  height: 18px;
+  justify-content: center;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--rec-bg);
+  color: var(--rec-text-weak);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.app-count.hot {
+  background: #fde3dc;
+  color: #b52200;
+}
+
+/* ── Listele deschise din file și din cont ───────────────────────────────────────────────────────────── */
+.app-menu {
+  z-index: 60;
+  min-width: 230px;
+  padding: 4px;
+  border: 1px solid var(--rec-border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(16, 24, 40, 0.14);
+}
+.app-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  color: var(--rec-text);
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+}
+.app-menu-item svg {
+  flex: none;
+  color: var(--rec-text-weak);
+}
+.app-menu-item[data-highlighted] {
+  background: var(--rec-bg);
+}
+.app-menu-item.active {
+  background: var(--rec-brand-soft);
+  color: var(--rec-brand-dark);
+  font-weight: 650;
+}
+.app-menu-item.active svg {
+  color: var(--rec-brand);
+}
+.app-menu-item .app-count {
+  margin-left: auto;
+}
+.app-menu-head {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  max-width: 280px;
+  padding: 8px 10px 6px;
+}
+.app-menu-head b {
+  font-size: 13.5px;
+}
+.app-menu-head small {
+  font-size: 12px;
+  color: var(--rec-text-weak);
+}
+.app-menu-head .app-menu-note {
+  margin-top: 4px;
+  line-height: 1.4;
+}
+.app-menu-sep {
+  height: 1px;
+  margin: 4px 0;
+  background: var(--rec-border-soft);
+}
+
+/* ── Meniul de pe telefon și tabletă (☰) ─────────────────────────────────────────────────────────────── */
+.app-drawer {
+  width: 300px !important;
+  max-width: 86vw !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  background: #fff !important;
+}
+.app-drawer-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid var(--rec-border-soft);
+}
+.app-drawer-head .app-name {
+  padding: 0;
+  border: 0;
+}
+.app-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 8px 10px;
+}
+.app-drawer-group p {
+  margin: 12px 8px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--rec-text-weak);
+}
+.app-drawer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 42px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font-size: 15px;
+  color: var(--rec-text);
+  text-align: left;
+  cursor: pointer;
+}
+.app-drawer-item svg {
+  flex: none;
+  color: var(--rec-text-weak);
+}
+.app-drawer-item.active {
+  background: var(--rec-brand-soft);
+  color: var(--rec-brand-dark);
+  font-weight: 650;
+  box-shadow: inset 3px 0 0 var(--rec-brand);
+}
+.app-drawer-item.active svg {
+  color: var(--rec-brand);
+}
+.app-drawer-item .app-count {
+  margin-left: auto;
+}
+.app-drawer-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--rec-border-soft);
+}
+.app-logout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: auto;
+  border: 1px solid var(--rec-border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--rec-text);
+  cursor: pointer;
+}
+
+@media (max-width: 1180px) {
+  .app-bar-right .date-today {
+    display: none;
+  }
+}
+@media (max-width: 1024px) {
+  .app-user-text {
+    display: none;
+  }
+}
+/* Sub 900 px: meniul ☰, bara de sus rămâne lipită. */
+@media (max-width: 899px) {
+  .app-tabs {
+    display: none;
+  }
+  .app-burger {
+    display: inline-flex;
+  }
+  .app-bar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    height: 52px;
+    gap: 8px;
+    padding: 0 12px;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
+  }
+  .app-logo {
+    height: 32px;
+  }
+}
+@media (max-width: 767px) {
+  .app-bar .app-name,
+  .app-bar .status-pill {
+    display: none;
+  }
+  .app-bar-right {
+    gap: 4px;
+  }
+  .app-bar-right .mode-toggle {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+}
+
+/* ── Antetul paginii: compact, fără card (titlul, o linie de descriere, acțiunile) ────────────────────── */
+.page-heading {
+  min-height: 0 !important;
+  margin: 0 0 10px !important;
+  padding: 2px 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  gap: 10px !important;
+}
+.page-heading > .rec-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  margin-top: 0 !important;
+  align-self: center !important;
+}
+.page-heading > .rec-icon svg {
+  width: 17px;
+  height: 17px;
+}
+.page-heading .eyebrow {
+  display: none !important;
+}
+.page-heading h1 {
+  font-size: 18px !important;
+  line-height: 1.2 !important;
+}
+.page-heading p:not(.eyebrow) {
+  margin: 1px 0 0 !important;
+  font-size: 12.5px !important;
+  line-height: 1.35 !important;
+}
+.workspace {
+  padding-top: 12px !important;
+}
+
+/* ── O singură derulare: tabelele și listele nu mai au înălțime proprie ───────────────────────────────── */
+[data-slot='table-container'],
+.compact-table-scroll > [data-slot='table-container'],
+.vehicle-scroll > [data-slot='table-container'],
+.factory-section > [data-slot='table-container'],
+.price-list-flow .flow-stage > [data-slot='table-container'],
+.offer-workbench .flow-stage > [data-slot='table-container'] {
+  max-height: none !important;
+  overflow: visible !important;
+}
+.compact-table-scroll,
+.vehicle-scroll,
+.packaging-scroll {
+  max-height: none !important;
+  overflow: visible !important;
+}
+/* Colțurile rotunjite rămân, fără ca panoul să devină fereastră cu derulare (antetul tabelului se lipește de meniu). */
+.panel,
+.flow-stage,
+.rec-section,
+.rec-related {
+  overflow: clip !important;
+}
+[data-slot='table-header'],
+.packaging-scroll thead,
+.compact-table-scroll thead,
+.vehicle-scroll thead {
+  top: var(--sticky-top) !important;
+}
+/* Prețuri & ofertare: lista curge în pagină, bara cu „Generează lista” rămâne lipită jos. */
+.workspace[data-page='catalog'] {
+  height: auto !important;
+  overflow: visible !important;
+  display: block !important;
+}
+.offer-workbench:not(.expanded) {
+  height: auto !important;
+  min-height: 0 !important;
+}
+.offer-workbench:not(.expanded) .flow-stage {
+  overflow: clip !important;
+}
+.offer-workbench:not(.expanded) .flow-actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 13;
+  background: #fff !important;
+  border-top: 1px solid var(--rec-border) !important;
+  box-shadow: 0 -4px 12px rgba(16, 24, 40, 0.08);
+}
+/* Preforme & furnizori: pagina obișnuită, fără fereastră de înălțimea ecranului. */
+[data-slot='sidebar-inset']:has(.workspace[data-page='preforms'] .matrix-panel) {
+  height: auto !important;
+  overflow: visible !important;
+}
+
+/* Preforme & furnizori: matricea încape pe lățimea paginii (coloanele furnizorilor împart spațiul). */
+.supplier-matrix {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+.supplier-matrix .sticky-grams {
+  left: 112px;
+}
+.supplier-matrix th,
+.supplier-matrix td {
+  overflow-wrap: anywhere;
+}
+.supplier-matrix .supplier-rate-input .number-with-unit {
+  min-width: 0;
+  width: 100%;
+}
+.supplier-matrix .maximum-col .matrix-price small,
+.supplier-matrix .maximum-col small {
+  white-space: normal;
+}
+
+/* ── Autentificarea: aceeași temă luminoasă, logo-ul pe alb ───────────────────────────────────────────── */
+.auth-layout {
+  background: #fff;
+}
+.auth-brand {
+  background: var(--rec-bg) !important;
+  border-right: 1px solid var(--rec-border) !important;
+  box-shadow: inset 0 4px 0 var(--rec-brand);
+}
+.auth-brand .brand-logo {
+  width: 210px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.auth-brand .brand span {
+  color: var(--rec-text-weak);
+  letter-spacing: 0.12em;
+}
+.auth-brand .app-version {
+  max-width: 230px;
+  background: #fff;
+  border-color: var(--rec-border);
+  color: var(--rec-text-weak);
+}
+.auth-brand .app-version b {
+  color: var(--rec-text);
+}
+.auth-brand h1 {
+  color: var(--rec-text) !important;
+}
+.auth-brand h1 span {
+  color: var(--rec-brand) !important;
+}
+.auth-brand .eyebrow {
+  color: var(--rec-brand) !important;
+}
+.auth-brand > div > p:not(.eyebrow) {
+  color: var(--rec-text-weak) !important;
+}
+.auth-pill {
+  background: #fff;
+  border-color: var(--rec-border) !important;
+  color: var(--rec-text-weak) !important;
+}
+.auth-brand footer {
+  color: var(--rec-text-weak) !important;
+}
+.auth-icon {
+  color: var(--rec-brand) !important;
+  background: var(--rec-brand-soft) !important;
+}
+@media (max-width: 760px) {
+  .auth-brand {
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--rec-border) !important;
+  }
+  .auth-brand .brand-logo {
+    width: 170px;
+  }
+}
+
+.welcome-counts strong {
+  color: var(--rec-text);
+}
+.app-drawer-user .app-user-text {
+  display: flex;
+  flex: 1;
+}
+
+/* 2.14.0 · Clientul care nu poate primi oferte, evoluția prețurilor la cerere, ștergerea ofertei. */
+.client-options .client-option-issue {
+  color: #8a4f00;
+  font-weight: 600;
+}
+.saved-comparison-toggle {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  min-width: 0;
+}
+.saved-comparison-toggle .saved-comparison {
+  justify-self: stretch;
+  min-width: 0;
+}
+.danger-outline {
+  color: #a12723;
+  border-color: #efc2bf;
+}
+.danger-outline:hover {
+  background: #fbe7e6;
+  color: #a12723;
+}
+[data-client-issues] .text-link {
+  font-weight: 700;
+}
+
+/* 2.15.0 · Sesiunea expirată (reautentificare pe loc) și copia locală a modificărilor nesalvate. */
+.session-dialog {
+  max-width: 440px;
+}
+.session-dialog [data-slot='dialog-title'] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.session-form {
+  display: grid;
+  gap: 12px;
+}
+.session-error {
+  margin: 0;
+  color: #a12723;
+  font-size: 13px;
+}
+.session-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.draft-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: #fdf1df;
+  border: 1px solid #f1d3a6;
+  border-left: 3px solid #dd7a01;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+.draft-banner > div {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+.draft-banner span {
+  font-size: 13px;
+  color: #5b4a2e;
+}
+
+/* 2.15.0 · Meniul cu submeniuri: fiecare pagină cu filele ei (Cheltuieli → Personal, Energie …), pe coloane. */
+.app-menu.app-mega {
+  width: min(760px, calc(100vw - 16px));
+  columns: 210px;
+  column-gap: 6px;
+  padding: 6px;
+}
+.app-menu-block {
+  break-inside: avoid;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 4px;
+}
+.app-mega .app-menu-block > .app-menu-item:first-child {
+  font-weight: 650;
+}
+.app-menu-item.app-menu-sub {
+  padding: 4px 10px 4px 34px;
+  font-size: 12.5px;
+  color: var(--rec-text-weak);
+}
+.app-menu-item.app-menu-sub[data-highlighted] {
+  color: var(--rec-text);
+}
+.app-menu-item.app-menu-sub.active {
+  background: none;
+  color: var(--rec-brand-dark);
+  font-weight: 650;
+  box-shadow: inset 2px 0 0 var(--rec-brand);
+}
+.app-drawer-subs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0 6px 8px 38px;
+}
+.app-drawer-sub {
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid var(--rec-border);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13px;
+  color: var(--rec-text-weak);
+  cursor: pointer;
+}
+.app-drawer-sub.active {
+  border-color: var(--rec-brand);
+  background: var(--rec-brand-soft);
+  color: var(--rec-brand-dark);
+  font-weight: 650;
+}
+
+/* 2.16.0 · Secțiile de producție și denumirile lor. */
+.section-labels {
+  display: grid;
+  gap: 10px;
+}
+.section-labels-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--rec-border);
+  border-radius: 8px;
+}
+.section-labels-row > :first-child {
+  font-weight: 650;
+}
+
+/* 2.16.1 · Cheltuieli: câmpuri compacte în zone (nu se mai întind pe toată lățimea), tarifele de transport și
+   distanțele pe mai multe coloane. */
+.expense-zone .expense-grid,
+.freight-workspace .expense-grid {
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+.freight-rates .freight-rate-grid {
+  padding: 10px 14px;
+  gap: 10px 14px;
+}
+.freight-rates .panel-title h2 {
+  margin: 0;
+}
+[data-freight-part='rates'] .distance-grid {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px 12px;
+}
+.packaging-tariffs .panel-title p {
+  margin: 2px 0 0;
+  font-size: 12px;
+}
+.vehicle-loads-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.vehicle-loads-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+.vehicle-loads-head .number-with-unit {
+  width: 120px;
+}
+.vehicle-loads-table .number-with-unit {
+  max-width: 220px;
+}
+.vehicle-loads-table th small {
+  font-weight: 400;
+  text-transform: none;
+}
+.vehicle-loads-table {
+  width: auto;
+}
+.vehicle-loads-table td,
+.vehicle-loads-table th {
+  padding-right: 24px;
+}
+/* 2.18.0 · Reviziile: activare, ștergere, reofertare automată */
+.danger-text{color:#b42318}
+.danger-text:hover{background:#fdecea;color:#912018}
+.warning-text{display:block;color:#8a5a14;font-size:12px}
+.revision-dialog{max-width:min(720px,calc(100% - 2rem))!important;max-height:calc(100vh - 2rem);overflow-y:auto;gap:12px}
+.reoffer-options{display:grid;gap:6px;padding:10px 12px;border:1px solid #ececef;border-radius:8px;background:#fafafb}
+.reoffer-options .help-text{margin:0}
+.reoffer-clients summary{cursor:pointer;font-size:13px;font-weight:600}
+.reoffer-clients ul,.reoffer-list,.reoffer-queue ul{margin:6px 0 0;padding-left:16px;display:grid;gap:3px;font-size:13px}
+.reoffer-list{max-height:46vh;overflow-y:auto}
+.reoffer-list li.skipped b{color:#8a5a14}
+.reoffer-progress{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border-radius:8px;background:#eef6f1}
+.reoffer-queue{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;margin-bottom:10px}
+.publication-counts.compact{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+/* 2.18.0 · Produse: coloana „Utilaj și producție” editabilă la toate familiile */
+.production-cell{display:grid;gap:4px}
+.production-cell .native-choice{width:100%;max-width:100%;min-height:28px;padding:3px 6px;font-size:.74rem}
+.production-cell .number-with-unit{margin-top:0}
+.production-pair{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.production-pair .number-with-unit input{min-width:28px}
+.flex-route-cell{gap:5px}
+.flex-step-line{display:grid;grid-template-columns:1fr;gap:2px;padding-bottom:4px;border-bottom:1px dashed #e6e8ea}
+.flex-step-name{font-size:.68rem;font-weight:600;color:#45494c;text-transform:none}
+.flex-step-line .number-with-unit input{height:28px;min-height:28px}
+.factory-machine-col .production-cell .number-with-unit input{height:28px;min-height:28px;padding:3px 6px;font-size:.78rem}
+.factory-stage-grid{display:grid;gap:0;font-size:.75rem;margin-top:6px;border-top:1px solid #e3e5e6}
+.factory-stage-grid>div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed #e3e5e6}
+.factory-stage-grid small{display:block;font-size:.66rem;color:#84878a}
+.flex-family-chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px;align-items:center}
+.flex-family-chips button{border:1px solid #dfe1e3;background:#fff;border-radius:999px;padding:3px 10px;font-size:12.5px;line-height:1.4;cursor:pointer;color:#2e3236}
+.flex-family-chips button small{color:#84878a;margin-left:2px}
+.flex-family-chips button[aria-pressed=true]{background:#24282c;border-color:#24282c;color:#fff}
+.flex-family-chips button[aria-pressed=true] small{color:#d4d6d8}
+.flex-family-chips button.off{opacity:.6}
+.flex-family-chips button.link{border:0;background:none;color:#1d4ed8;text-decoration:underline;padding:3px 4px}
+.factory-section-heading .factory-parent{font-weight:500;margin-left:4px}
+.factory-table.factory-purchase-table{width:auto;min-width:0}
+.factory-table.factory-purchase-table .factory-machine-col{width:188px;max-width:200px}
+/* 2.18.0 · selecția ediției: textul întreg; placeholder-ele discrete; acțiunile reviziilor aliniate */
+.edition-strip [data-slot=select-trigger]{min-width:260px;max-width:440px;width:auto}
+.edition-strip [data-slot=select-value]{white-space:nowrap;overflow:visible}
+input::placeholder,textarea::placeholder{color:#9aa0a6;font-weight:400;opacity:1}
+.audit-more summary{cursor:pointer;padding:8px 14px;font-size:13px;color:#1d4ed8}
+.cost-analysis-grid>.panel.panel-pad{padding-left:16px}
+.versions-actions{display:grid;grid-template-columns:repeat(4,max-content);gap:6px;align-items:center}
+.versions-actions .row-action-gap{display:block;min-width:76px}
+.versions-actions .active-mark{font-size:11.5px;color:#1f6b45;white-space:nowrap}
+@media (max-width:767px){.versions-actions{grid-template-columns:repeat(2,max-content)}}
+/* 2.18.0 · listele din tabele (secțiile utilajului, familiile rețetei) încap fără derulare proprie */
+td .offer-multi-options{max-height:none}
+.only-ids{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
+/* 2.19.0 · subcategorii */
+.subcat-editor{display:grid;gap:6px}
+.subcat-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:8px;align-items:center}
+.subcat-add{grid-template-columns:minmax(0,1fr) auto}
+.subcat-dialog{max-width:min(560px,calc(100% - 2rem))!important}
+
+/* 2.19.0 · Fișa de calcul: lanțul prețului, cu legături spre fiecare valoare. */
+.psheet-wrap{min-width:0}
+.psheet-head{margin:0 0 8px}
+.psheet-head h2{margin:0;font-size:17px}
+.psheet-head .help-text{margin:2px 0 0}
+.psheet{padding:4px 14px 12px}
+.psheet-sections{list-style:none;margin:0;padding:0}
+.psheet-section{border-bottom:1px solid var(--rec-border-soft);padding:8px 0 6px}
+.psheet-section h3{display:flex;justify-content:space-between;gap:12px;margin:0 0 6px;font-size:13px;font-weight:650;text-transform:none}
+.psheet-section h3 .num{font-size:13px}
+.psheet-lines{list-style:none;margin:0;padding:0}
+.psheet-line{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:0;padding:3px 0 3px 10px;border-left:2px solid var(--rec-border);margin:0 0 3px}
+.psheet-line.info{border-left-style:dashed}
+.psheet-label{font-size:13px;font-weight:550;min-width:0}
+.psheet-val{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.psheet-sub{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;min-width:0}
+.psheet-detail{color:var(--muted-foreground);font-size:12px;line-height:1.45;overflow-wrap:anywhere;margin-right:2px}
+.psheet-link{display:inline-flex;align-items:center;gap:3px;border:1px solid var(--rec-border);background:var(--rec-bg-soft);color:var(--rec-link);border-radius:999px;padding:0 7px;font-size:11.5px;line-height:17px;cursor:pointer;white-space:nowrap}
+.psheet-link:hover{background:#eef4fb;border-color:#c6d7ea}
+.psheet-milestone{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:8px 0 0;padding:7px 10px;background:var(--rec-bg-soft);border-radius:8px}
+.psheet-milestone span{font-weight:650;font-size:13px}
+.psheet-milestone b{margin-left:auto;font-size:14px}
+.psheet-milestone small{color:var(--muted-foreground);font-size:11.5px}
+.psheet-total{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:10px 0 0;padding:9px 10px;border-radius:8px;background:var(--rec-brand-soft)}
+.psheet-total>span:first-child{display:flex;flex-direction:column;font-weight:700;font-size:14px}
+.psheet-total>span:first-child small{font-weight:400;color:var(--muted-foreground);font-size:11.5px}
+.psheet-total>b{margin-left:auto;font-size:17px;color:var(--rec-brand-dark)}
+.psheet-vat{flex-basis:100%;text-align:right;font-size:12px;color:var(--muted-foreground)}
+.psheet-grid{margin-top:12px}
+.psheet-grid h3{font-size:13px;margin:0 0 6px}
+.psheet-grid table{width:100%;border-collapse:collapse;font-size:12.5px}
+.psheet-grid th{font-weight:600;color:var(--muted-foreground);text-align:left;padding:4px 6px;border-bottom:1px solid var(--rec-border)}
+.psheet-grid td{padding:4px 6px;border-bottom:1px solid var(--rec-border-soft)}
+.psheet-grid .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.psheet-grid tr[data-selected] td{background:var(--rec-brand-soft);font-weight:600}
+.psheet-seg{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:left}
+.psheet-seg:hover{color:var(--rec-link);text-decoration:underline}
+.psheet-error{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start;padding:6px 0}
+.psheet-error svg{color:#b45309;margin-top:2px}
+.psheet-error p{margin:2px 0 0;font-size:13px}
+.psheet-error .psheet-link{grid-column:2;justify-self:start}
+.cost-side{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cost-shares .panel-title{padding-bottom:4px}
+.cost-share-list{list-style:none;margin:8px 0 0;padding:0;font-size:12px}
+.cost-share-list li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;align-items:center;padding:2px 0}
+.cost-share-list .num{font-variant-numeric:tabular-nums}
+.factory-row-actions button[data-sheet-open]{color:var(--rec-link)}
+@media (max-width:640px){.psheet{padding:2px 10px 10px}.psheet-line{padding-left:8px}.psheet-total>b{font-size:16px}}
+.return-chip{position:sticky;top:calc(var(--sticky-top,0px) + 6px);z-index:30;display:inline-flex;align-items:stretch;margin:0 0 8px;border:1px solid #c6d7ea;background:#eef4fb;border-radius:999px;box-shadow:0 2px 6px rgba(15,30,60,.08);max-width:100%}
+.return-chip button{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--rec-link);font:inherit;font-size:13px;font-weight:600;padding:5px 10px;cursor:pointer;min-width:0}
+.return-chip button small{font-weight:400;color:var(--muted-foreground);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:40vw}
+.return-chip button+button{border-left:1px solid #c6d7ea;padding:5px 8px;color:var(--muted-foreground)}
+.factory-missing-same{color:var(--muted-foreground);font-size:11.5px;font-style:italic}
+.file-picker{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
+.file-picker-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--input);background:#fff;border-radius:8px;padding:5px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.file-picker-btn:hover:not(:disabled){background:var(--rec-bg-soft)}
+.file-picker-btn:disabled{opacity:.55;cursor:default}
+/* 2.19.0: în tabele, rezumatul filtrului cu nume (ex. „Secții: Capace & mânere, Pompițe & triggere”) se rupe pe rânduri. */
+td .offer-multi-filter summary{white-space:normal;overflow-wrap:anywhere}
+/* 2.19.0 · Ambalare după volum: Husă | Tăviță standard | Tăviță mini pe același rând pe ecranele late. */
+@media (min-width:1100px){
+.packing-variants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.packing-variants .packing-variant+.packing-variant{border-top:0}
+.packing-variants .packing-variant{padding:5px 8px 6px 56px}
+.packing-variants .packing-illustration{width:44px;height:44px}
+.packing-variants .packing-line{flex-direction:column;align-items:stretch;gap:3px}
+.packing-variants .packing-fields label>span{width:86px;font-size:12px}
+.packing-variants .packing-weight-fields{flex-wrap:wrap;gap:2px}
+.packing-variants .packing-weight-fields>label{flex-basis:100%}
+.packing-variants .packing-weight-fields>label+label>span{width:86px}
+.packing-variants .packing-unit-cost{display:flex;align-items:baseline;justify-content:flex-end;gap:6px;min-width:0;margin:0;padding:0}
+.packing-variants .packing-unit-cost strong{font-size:15px}
+.packing-variants .packing-variant-title{flex-wrap:wrap;gap:2px 8px}
+.packing-variants .packing-ratio{flex-wrap:wrap;gap:4px 10px}
+}
+/* 2.19.0 · Viteză: secțiunile din afara ecranului nu se desenează până nu ajungi la ele (Produse). */
+.factory-tables>.factory-section{content-visibility:auto;contain-intrinsic-size:auto 1400px}
+/* 2.20.0 · Dozele PET pregătite din fișele de prezentare (Produse → Flacoane PET / Capace) */
+.pet-cans-banner{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;border-left:3px solid #2f6fb5!important}
+.pet-cans-banner>div{flex:1 1 320px;min-width:0}
+.pet-cans-banner p{margin:2px 0 0;font-size:12.5px}
+/* 2.23.0 · Bara de sus a ferestrelor: acțiunea principală, „Salvează” și închiderea rămân vizibile la derulare. */
+[data-slot='dialog-topbar']{position:absolute;top:12px;right:12px;z-index:30;display:flex;align-items:center;justify-content:flex-end;gap:6px;max-width:calc(100% - 24px);border-radius:10px;transition:box-shadow .15s}
+[data-slot='dialog-topbar'][data-floating]{background:var(--background,#fff);box-shadow:0 2px 12px rgba(15,23,42,.2);padding:4px}
+[data-slot='dialog-topbar'] [data-slot='dialog-close']{position:static;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px}
+[data-slot='dialog-topbar'] .dt-primary{display:none}
+[data-slot='dialog-topbar'] .dt-primary[data-on],[data-slot='dialog-topbar'] .dt-save{display:inline-flex;align-items:center;gap:6px;height:32px;min-width:0;max-width:260px;padding:0 14px;border:0;border-radius:8px;background:var(--rec-brand,#e02a00);color:#fff;font-size:13px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+[data-slot='dialog-topbar'] .dt-primary[data-destructive]{background:#b42318}
+[data-slot='dialog-topbar'] .dt-save svg{width:15px;height:15px;flex:none}
+[data-slot='dialog-topbar'] .dt-primary:disabled,[data-slot='dialog-topbar'] .dt-save:disabled{background:#eceef1;color:#6b7076;cursor:default}
+[data-slot='dialog-topbar'][data-primary] .dt-save{display:none}
+/* Cu acțiuni sus, bara are rândul ei deasupra titlului (fără să-l acopere). */
+[data-slot='dialog-content']:has(> [data-slot='dialog-topbar'][data-primary]),[data-slot='dialog-content']:has(> [data-slot='dialog-topbar'][data-save]){padding-top:56px!important}
+@media (pointer:coarse){[data-slot='dialog-topbar'] [data-slot='dialog-close']{width:40px;height:40px}[data-slot='dialog-topbar'] .dt-primary[data-on],[data-slot='dialog-topbar'] .dt-save{height:40px}[data-slot='dialog-content']:has(> [data-slot='dialog-topbar'][data-primary]),[data-slot='dialog-content']:has(> [data-slot='dialog-topbar'][data-save]){padding-top:62px!important}}
+.factory-partial{color:#95570c}button.factory-missing{background:none;border:0;padding:0;text-decoration:underline dotted;text-underline-offset:2px}button.factory-missing:hover{color:#6d3f06;text-decoration-style:solid}.factory-missing-partial{display:block;margin-top:2px;font-size:11.5px;line-height:1.35}[data-partial-note]{color:#95570c}
+[data-breakdown-partial] .factory-partial{color:#95570c}[data-breakdown-partial] .factory-missing-partial{margin-top:0;text-align:right}
+/* 2.24.0 · Valorile din tabelul de prețuri se deschid: din ce se compune fiecare cheltuială și unde se modifică. */
+.factory-cell-btn{display:block;width:100%;margin:-2px 0;padding:2px 3px;border:0;border-radius:4px;background:none;font:inherit;color:inherit;text-align:inherit;cursor:pointer;text-decoration:underline dotted #b9c3ca;text-underline-offset:3px}.factory-cell-btn:hover{background:#eaf3f8;text-decoration-color:#216481}.factory-cell-btn:focus-visible{outline:2px solid #468eaa;outline-offset:1px}.factory-cell-missing .factory-cell-btn{color:#95570c;background:#fff6e8;outline:1px dashed #e0a447;outline-offset:-1px}.factory-cell-flag{display:block;font-size:10px;font-weight:600;color:#95570c;white-space:nowrap;text-decoration:none}.factory-partial-chip{display:inline-block;margin-top:3px;padding:1px 8px;border:1px solid #f0c78a;border-radius:999px;background:#fff1dc;color:#95570c;font-size:10.5px;font-weight:600;cursor:pointer}.factory-partial-chip:hover{background:#ffe6c2}.factory-detail-grid>button.factory-detail-btn{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:3px 8px;width:100%;padding:5px 2px;border:0;border-bottom:1px solid #e3e5e6;background:none;font:inherit;text-align:left;cursor:pointer}.factory-detail-grid>button.factory-detail-btn>span{color:#616569;text-decoration:underline dotted #b9c3ca;text-underline-offset:3px}.factory-detail-grid>button.factory-detail-btn:hover{background:#eef5f9}
+.cost-cell-dialog{max-width:640px!important}.cc-value{margin:6px 0 4px;font-size:13px;color:#5f6368}.cc-value b{font-size:22px;color:#1d2023;font-variant-numeric:tabular-nums}.cc-value.partial b{color:#95570c}.cc-missing{display:flex;gap:10px;margin:8px 0;padding:10px 12px;border:1px solid #f0c78a;border-radius:8px;background:#fff6e8;color:#6d3f06;font-size:13px}.cc-missing svg{flex-shrink:0;margin-top:2px}.cc-missing p{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 0 0}.cc-note{margin:6px 0;padding:6px 10px;border-radius:6px;background:#f4f5f5;color:#5f6368;font-size:12px}.cc-rows{display:grid;margin:8px 0;padding:0;list-style:none}.cc-rows li{padding:8px 0;border-bottom:1px solid #e8eaec}.cc-rows li.hit{margin:0 -8px;padding:8px;border-radius:6px;background:#f2f8fb}.cc-row-head{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:600}.cc-row-head b{font-variant-numeric:tabular-nums;white-space:nowrap}.cc-rows small{display:block;margin-top:2px;color:#5f6368;font-size:12px;line-height:1.4}.cc-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.cc-link{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border:1px solid #c9dbe6;border-radius:999px;background:#f2f8fb;color:#1f5f80;font-size:12px;font-weight:500;cursor:pointer}.cc-link:hover{background:#e3f0f7}.cc-link.primary{border-color:#95570c;background:#95570c;color:#fff}.cc-link.primary:hover{background:#7d4709}
+.edition-transfer{margin-bottom:14px}.edition-transfer .transfer-grid{gap:16px}.edition-transfer h3{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:14px}.edition-transfer .field{max-width:420px}.edition-transfer small{display:block;margin-top:4px;color:#6b6f73}.edition-preview{border-top:1px solid #e5e6e8}.offline-guide{border-top:1px solid #e5e6e8}.offline-guide summary{display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:600;font-size:13px}.offline-guide ol{margin:8px 0 0;padding-left:20px;font-size:13px;line-height:1.5}.offline-guide li{margin:3px 0}.transfer-all-title{margin:14px 0 6px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#6b6f73}
+.app-menu-section{display:block;padding:8px 10px 2px;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#7a7f85}.app-menu-block:first-child .app-menu-section{padding-top:2px}.app-drawer-section{display:block;margin:8px 0 2px;padding:0 12px;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#7a7f85}
+/* 2.24.0 · valori calculate pe care se apasă (din ce se compun, unde se modifică) */
+.calc-value{display:inline;margin:0;padding:1px 2px;border:0;border-radius:4px;background:none;font:inherit;color:inherit;text-align:inherit;cursor:pointer;text-decoration:underline dotted #9fb2bf;text-underline-offset:3px}.calc-value:hover{background:#eaf3f8;text-decoration-color:#216481}.calc-value:focus-visible{outline:2px solid #468eaa;outline-offset:1px}.calc-value.calc-block{display:block;width:100%}.calc-value.calc-missing{color:#95570c}.calc-value b{text-decoration:inherit}.calc-formula{margin:6px 0;padding:6px 10px;border-left:3px solid #468eaa;border-radius:4px;background:#f2f8fb;color:#244a5d;font-size:12.5px;line-height:1.45}.calc-dialog .cc-row-head b{max-width:60%;text-align:right;white-space:normal}
+.calc-sheet-link{display:block;margin:2px 0 0 auto;padding:0;border:0;background:none;color:#1f5f80;font-size:10.5px;font-weight:500;cursor:pointer;text-decoration:underline dotted;text-underline-offset:2px}.calc-sheet-link:hover{color:#123f57}.calc-dialog .cc-rows li{padding:6px 0}
+/* 2.25.0 · copia completă (server ↔ laptop) și laptopul */
+.complete-copy .panel-title h2{display:flex;align-items:center;gap:7px}.complete-copy .transfer-grid>div{display:grid;gap:8px;align-content:start;min-width:0}.complete-copy h3{display:flex;align-items:center;gap:6px;margin:0;font-size:14px}.complete-copy small{color:#5f6368;overflow-wrap:anywhere}
+.copy-import{display:grid;gap:8px;min-width:0}.copy-progress{display:grid;gap:4px}.copy-progress-bar{height:8px;border-radius:99px;background:#eceef0;overflow:hidden}.copy-progress-bar span{display:block;height:100%;background:#d22630;transition:width .2s}
+.copy-check{margin-top:4px}.copy-warn{display:flex;gap:8px;align-items:flex-start;margin:0 0 8px;padding:8px 10px;border-radius:8px;background:#fff6e8;border:1px solid #f0c78a;color:#6d3f06;font-size:13px;line-height:1.45}.copy-warn svg{flex-shrink:0;margin-top:2px}.copy-note{margin:0 0 8px;font-size:13px;color:#1d5a2f}
+.copy-table{width:100%;border-collapse:collapse;font-size:13px;margin:4px 0 10px;table-layout:fixed}.copy-table th{text-align:left;font-weight:600;color:#5f6368;padding:5px 6px;border-bottom:1px solid #e5e6e8;font-size:12px}.copy-table td{padding:5px 6px;border-bottom:1px solid #f0f1f2;overflow-wrap:anywhere;vertical-align:top}.copy-table th:first-child,.copy-table td:first-child{width:46%}.copy-table tr.diff td:first-child{font-weight:600}.copy-diff{color:#95570c;font-weight:600}
+.copy-backups{border-top:1px solid #e5e6e8}.copy-backups summary{display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:600;font-size:13px}.copy-backups ul{margin:8px 0 0;padding:0;list-style:none}.copy-backups li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #eceef0}.copy-backups li>span:first-child{display:grid}
+.laptop-pill{display:inline-flex;align-items:center;gap:5px;background:#eef3f7;color:#244a5d;border:1px solid #c9dbe6}
+.laptop-first-run{display:grid;gap:10px;margin-top:6px}.laptop-first-run .copy-check .panel-title{padding:10px 12px}
+.complete-copy .transfer-grid>div{justify-items:start}.laptop-first-run .copy-check h2{font-size:16px;line-height:1.3}.laptop-first-run [role=checkbox]{height:16px;width:16px;flex:0 0 16px}.laptop-first-run .file-picker-btn,.laptop-first-run .row-actions button{height:36px}.laptop-first-run .copy-check .panel-title p{font-size:12px}
+/* 2.26.0 · adaosul din prețul dorit (Politică comercială → Adaos pe produs) */
+.target-markup{margin-bottom:12px}.target-markup .panel-title h2{margin:0}.target-preset{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-size:13px;background:#f2f8fb;border-top:1px solid #e1ebf1}
+.target-conditions{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 12px}.target-conditions .field{min-width:150px;flex:0 1 190px}.target-conditions .number-with-unit{max-width:150px}
+.target-table th,.target-table td{padding:5px 8px}.target-table td .number-with-unit{max-width:140px}.target-table th:nth-child(2),.target-table td:nth-child(2),.target-table th:nth-child(4),.target-table td:nth-child(4){width:150px}.target-table th:nth-child(3),.target-table td:nth-child(3){width:170px}
+.target-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.target-actions small{flex:1 1 320px;color:#5f6368;font-size:12px;line-height:1.4}

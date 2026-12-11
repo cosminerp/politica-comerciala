@@ -1,0 +1,248 @@
+/* Clienți: listă îngustă + fișă; totul încape pe lățime, fără derulare laterală */
+.clients-page{display:grid;grid-template-columns:260px minmax(0,1fr);gap:12px;align-items:start}
+.clients-list{display:flex;flex-direction:column;max-height:calc(100vh - 170px);position:sticky;top:12px}
+.clients-list-tools{display:grid;grid-template-columns:1fr auto;gap:6px;padding:8px;border-bottom:1px solid #f0f0f1}
+.clients-list-tools .native-choice{grid-column:1;height:28px}
+.clients-list-tools>button{grid-row:1;grid-column:2}
+.clients-list-tools input{grid-column:1}
+.clients-items{overflow:auto;padding:4px}
+.clients-items>button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;background:none;border-radius:6px;padding:5px 8px;cursor:pointer}
+.clients-items>button b{font-size:12.5px;font-weight:600;color:#36393d}
+.clients-items>button small{font-size:10.5px;color:#84878a}
+.clients-items>button[data-selected]{background:#f0f2f4;box-shadow:inset 3px 0 0 #6f93c8}
+.clients-items>button:hover{background:#f6f6f7}
+.client-sheet{padding:12px 16px;min-height:300px}
+.client-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.client-head h2{font-size:17px;font-weight:650;margin:0 0 2px}
+.client-head p{margin:0;font-size:12px}
+.client-head-side{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.client-actions{display:flex;gap:6px;align-items:center}
+.client-actions .button-link{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid #d9dbdd;border-radius:6px;color:#36393d}
+.client-notes{margin:8px 0 0}
+.client-tabs{display:flex;gap:2px;border-bottom:1px solid #e7e8ea;margin:10px 0 6px}
+.client-tabs button{border:0;background:none;padding:6px 10px;font-size:12.5px;color:#595d60;cursor:pointer;border-bottom:2px solid transparent}
+.client-tabs button[aria-selected=true]{color:#1f3b5c;font-weight:600;border-bottom-color:#e6332a}
+.client-tabs small{color:#949699;font-size:10.5px}
+.client-table{width:100%;border-collapse:collapse;font-size:12px}
+.client-table th{font-size:10.5px;font-weight:600;color:#74777c;text-align:left;padding:3px 6px;border-bottom:1px solid #e7e8ea}
+.client-table td{padding:4px 6px;border-bottom:1px solid #f2f2f3;vertical-align:top}
+.client-table td b{font-weight:600;color:#36393d}
+.client-table td small{display:block;color:#84878a;font-size:10.5px;line-height:1.35}
+.client-table .num{text-align:right;white-space:nowrap}
+.evolution-points{display:flex;flex-wrap:wrap;gap:4px 12px}
+.evolution-points span{display:inline-flex;flex-direction:column;align-items:flex-start;font-size:11.5px}
+.evolution-points small{display:inline!important}
+.evolution-points em{font-style:normal;font-size:10.5px;color:#74777c}
+.evolution-points em.up{color:#b4421f}
+.evolution-points em.down{color:#1f7a4d}
+.sparkline{display:block}
+.offer-chains{display:flex;flex-direction:column;gap:8px}
+.offer-chain{border:1px solid #e7e8ea;border-radius:8px;padding:6px 10px}
+.offer-rev+.offer-rev{border-top:1px dashed #e7e8ea;margin-top:5px;padding-top:5px}
+.offer-rev-head{display:flex;align-items:center;gap:8px;font-size:12px}
+.offer-rev-head .row-link{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.offer-rev-head small{color:#84878a;font-size:10.5px}
+.offer-rev-changes{margin:3px 0 0 18px;padding:0;font-size:11.5px;color:#494d50}
+.chip.green{background:#e6f4ec;color:#1f6b45}
+.chip.amber{background:#fbf1de;color:#8a5a14}
+.client-products-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.client-products-tools p{margin:0;font-size:12px}
+.client-order{border:1px solid #e7e8ea;border-radius:8px;padding:6px 10px;margin-bottom:8px}
+.client-order h4{font-size:12.5px;font-weight:600;margin:0 0 4px}
+.client-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px}
+.client-form .span-all{grid-column:1/-1}
+.client-rates h4{font-size:12.5px;font-weight:650;margin:4px 0 2px}
+.client-rates-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.client-rates-grid .number-with-unit{max-width:none}
+.client-picker{position:relative;min-width:280px}
+.client-picked{display:flex;flex-direction:column;align-items:flex-start;border:1px solid #d9dbdd;border-radius:6px;background:#fff;padding:3px 8px;cursor:pointer;width:100%;text-align:left}
+.client-picked b{font-size:12.5px;font-weight:600}
+.client-picked small{font-size:10.5px;color:#84878a}
+.client-search{display:flex;align-items:center;gap:6px;border:1px solid #d9dbdd;border-radius:6px;padding:0 6px;background:#fff}
+.client-search input{border:0!important;box-shadow:none!important;height:32px}
+.client-options{position:absolute;z-index:30;top:100%;left:0;right:0;margin-top:3px;background:#fff;border:1px solid #d9dbdd;border-radius:8px;box-shadow:0 8px 24px #18253a26;max-height:340px;overflow:auto;padding:4px}
+.client-options>button{display:flex;flex-direction:column;align-items:flex-start;width:100%;border:0;background:none;text-align:left;padding:5px 8px;border-radius:6px;cursor:pointer}
+.client-options>button:hover,.client-options>button[aria-selected=true]{background:#f4f5f7}
+.client-options b{font-size:12.5px;font-weight:600}
+.client-options small{font-size:10.5px;color:#84878a}
+.client-options-foot{display:flex;gap:6px;border-top:1px solid #f0f0f1;padding-top:4px;margin-top:4px}
+.flex-item-dialog{max-width:1100px!important}
+.flex-item-body{display:flex;flex-direction:column;gap:8px}
+.flex-item-qty{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end}
+.flex-item-qty .field{min-width:150px}
+.flex-item-qty p{margin:0;font-size:12px}
+.flex-item-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+.flex-row-info{display:block;font-size:10.5px;color:#74777c;line-height:1.35}
+.flex-row-info.warn{color:#a8541a;font-weight:600}
+.flex-row-qty{display:flex;flex-direction:column;gap:2px;min-width:120px}
+.flex-row-qty .number-with-unit{max-width:150px}
+.chip.blue{background:#eff1f3;color:#2f5b98}
+@media (max-width:1100px){.clients-page{grid-template-columns:1fr}.clients-list{position:static;max-height:none}.client-form{grid-template-columns:1fr 1fr}.client-rates-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Ofertare: selectorul de client în bara de condiții și rândurile flexibile */
+.workbench-conditions .field:has(.client-picker){flex:2 1 260px;min-width:240px}
+.workbench-conditions .client-picker{min-width:0}
+.workbench-conditions .client-picked{height:29px;justify-content:center;padding:0 8px}
+.workbench-conditions .client-picked b{font-size:12px;line-height:1.1}
+.workbench-conditions .client-picked small{font-size:9.5px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.workbench-conditions .client-search input{height:27px}
+.flow-product-table .flex-row-qty{margin-top:4px}
+.flow-product-table .flex-row-qty .number-with-unit{min-width:110px;max-width:160px}
+.flow-product-table td:has(.flex-row-qty){min-width:190px}
+.row-actions-inline{display:inline-flex;gap:10px;margin-left:8px;font-size:11px}
+.row-actions-inline .text-link{display:inline-flex;align-items:center;gap:3px}
+.client-table td:last-child .row-link{white-space:nowrap}
+/* Portalul clienților (partea echipei) */
+.portal-access{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end}
+.clients-items>button b .chip{margin-left:6px;font-size:10px;padding:1px 6px;vertical-align:1px}
+.portal-request-head{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-bottom:6px}
+.portal-request-head h4{display:flex;align-items:center;gap:8px;margin:0}
+.portal-request-head small{flex:1;min-width:200px}
+.portal-request-actions{display:flex;gap:6px}
+.portal-link{display:flex;flex-direction:column;gap:8px}
+.portal-requests .info-note{margin:6px 0 0}
+/* Client: verificarea CUI-ului la ANAF, sediul social, adresa de descărcare */
+.client-cui{grid-column:span 2;display:flex;align-items:flex-end;gap:8px}
+.client-cui .field{flex:1}
+.client-cui>button{height:32px;white-space:nowrap}
+.client-anaf{display:flex;flex-direction:column;gap:2px;border:1px solid #e0e2e3;border-radius:8px;padding:7px 10px;background:#f9fafa}
+.client-anaf>p{margin:0;font-size:12px}
+.client-anaf small{font-size:11.5px;color:#676a6d}
+.client-anaf-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.client-anaf-head b{font-size:13.5px;font-weight:650}
+.client-anaf .chip{display:inline-flex;align-items:center;gap:3px}
+.client-hq{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:12px;margin-top:2px}
+.client-hq em{font-style:normal;color:#2f7d4f}
+.client-address-grid{display:grid;grid-template-columns:2fr 1.2fr 1fr .7fr;gap:6px 8px;margin-top:4px}
+.client-delivery{display:flex;align-items:center;gap:14px;margin-top:2px}
+.client-delivery h4{font-size:12.5px;font-weight:650;margin:0}
+.client-head .client-addr{font-size:12px;margin:1px 0}
+.client-head .client-addr b{font-weight:600}
+.client-head .chip{display:inline-flex;align-items:center;gap:3px}
+.client-verify{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+@media (max-width:1100px){.client-cui{grid-column:1/-1}.client-address-grid{grid-template-columns:1fr 1fr}}
+/* Prețuri negociate (sub politică): ofertare, urmărire, pagina de ansamblu */
+.price-button{display:inline-flex;flex-direction:column;align-items:flex-end;gap:0;position:relative;border:1px dashed #d4d6d9;background:#fbfcfe;border-radius:6px;padding:2px 18px 2px 7px;cursor:pointer;text-align:right;line-height:1.2}
+.price-button:hover{border-color:#3f6fb0;background:#f6f7f8}
+.price-button>svg{position:absolute;top:4px;right:4px;color:#84878a}
+.price-button.negotiated{border-style:solid;border-color:#e5c48a;background:#fdf6e8}
+.price.negotiated{color:#8a4b00}
+.negotiated-note{color:#8a5a14!important;font-size:10.5px}
+.negotiated-note s{color:#949699}
+.negotiation-dialog{max-width:620px}
+.negotiation-body{display:flex;flex-direction:column;gap:8px}
+.negotiation-list{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:6px 10px;border-radius:8px;background:#f5f6f7}
+.negotiation-list span{font-size:12px;color:#676a6d}
+.negotiation-list b{font-size:16px}
+.negotiation-list small{font-size:11px;color:#84878a}
+.negotiation-floor{border:1px solid #ead9bd;background:#fdf8ef;border-radius:8px;padding:6px 10px;font-size:12px;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.negotiation-floor p{margin:0}
+.negotiation-first{margin:0;font-size:12px}
+.negotiation-inputs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px}
+.check-inline{display:inline-flex;align-items:center;gap:5px;font-size:12px;white-space:nowrap;cursor:pointer}
+.negotiations-page{display:flex;flex-direction:column;gap:10px}
+.neg-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.neg-kpis>div{background:#fff;border:1px solid #e7e8ea;border-radius:8px;padding:8px 12px;display:flex;flex-direction:column}
+.neg-kpis b{font-size:18px;font-weight:700;color:#292b2e}
+.neg-kpis span{font-size:11.5px;color:#75777a}
+.neg-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;border-bottom:1px solid #ededee}
+.neg-tools .client-search{flex:1 1 260px;max-width:420px}
+.neg-table td{vertical-align:top}
+.neg-table td>b,.neg-table td>small,.neg-table td>button{display:block}
+.neg-table td small{font-size:11px;color:#75777a}
+.neg-table .row-link{font-weight:600;padding:0}
+.neg-table tr.open>td{background:#f9fafb}
+.neg-floor{color:#2f5b98!important}
+.neg-reason{font-style:italic}
+.neg-chain{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.neg-step{display:inline-flex;flex-direction:column;border:1px solid #e7e8ea;border-radius:6px;padding:1px 7px;background:#fff;line-height:1.2}
+.neg-step+.neg-step{position:relative;margin-left:12px}
+.neg-step+.neg-step:before{content:'→';position:absolute;left:-13px;top:4px;color:#949699;font-size:12px}
+.neg-step b{font-size:12px}
+.neg-step small{font-size:10px!important;white-space:nowrap}
+tr.neg-detail>td{background:#f9fafb;padding:4px 10px 10px!important}
+.neg-card{padding:10px 14px;margin-bottom:12px}
+.neg-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.neg-card-head h2{font-size:15px;margin:0}
+.neg-card-head p{margin:0;font-size:12px}
+.neg-card-list{display:flex;flex-direction:column;gap:2px;margin-top:6px;font-size:12px}
+.neg-card-list small{color:#75777a}
+@media (max-width:1100px){.neg-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.negotiation-inputs{grid-template-columns:1fr}}
+.neg-filter{width:200px;flex:none}
+.neg-filter select{width:100%}
+.neg-kpis>div{padding:6px 12px}
+.negotiation-dialog .flex-warn{font-size:12.5px;line-height:1.4}
+/* Dosarul clientului: oferta nouă pornește din ultima ofertă (revizie) */
+.client-file-banner{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 6px;padding:5px 12px;border:1px solid #d9dbde;border-left:3px solid #3f6fb0;border-radius:8px;background:#f6f7f8;font-size:12px;color:#393c3f}
+.client-file-banner b{font-weight:650;color:#2f5b98}
+/* 2.7.0 · reperele existente (fără duplicate) și desenul tehnic */
+.client-product-cell{position:relative;padding-left:66px!important;min-height:46px}
+.client-product-thumb{position:absolute;left:6px;top:4px;width:54px;height:37px;padding:0;border:1px solid #e7e8ea;border-radius:6px;background:#fbfbfc;cursor:zoom-in;overflow:hidden}
+.client-product-thumb svg{display:block;width:100%;height:100%}
+.client-product-thumb:hover{border-color:#9db8d9}
+.flex-library-toggle{display:flex;align-items:flex-end}
+.flex-library-toggle small{font-weight:400;color:#74777c;margin-left:2px}
+.flex-library{border:1px solid #e9ebed;border-radius:10px;background:#fafafa;padding:8px}
+.flex-library-tools{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.flex-library-tools input{max-width:320px}
+.flex-library-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px;max-height:228px;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.flex-library-item{display:flex;gap:8px;align-items:flex-start;text-align:left;padding:5px 7px;border:1px solid #e7e8ea;border-radius:8px;background:#fff;cursor:pointer;min-width:0}
+.flex-library-item:hover{border-color:#6f93c8;background:#f8f8f9}
+.flex-library-thumb{flex:0 0 52px;width:52px;height:35px;border-radius:5px;overflow:hidden;background:#fbfbfc}
+.flex-library-thumb svg{display:block;width:100%;height:100%}
+.flex-library-text{display:flex;flex-direction:column;min-width:0;gap:1px}
+.flex-library-text b{font-size:12px;font-weight:600;color:#36393d;overflow-wrap:anywhere}
+.flex-library-text small{font-size:10.5px;color:#74777c;overflow-wrap:anywhere}
+.flex-library-tags{display:flex;flex-wrap:wrap;gap:3px;margin-top:2px}
+.flex-library-tags .tag{font-style:normal;font-size:10px;line-height:1.5;padding:0 6px;border-radius:9px;background:#f1f1f2;color:#5b5e62}
+.flex-library-tags .tag.own{background:#e3f4e8;color:#1f6b3a}
+.flex-library-tags .tag.catalog{background:#eef0f2;color:#24548f}
+.flex-library-empty{margin:4px 2px;font-size:12px}
+.flex-match{border:1px solid #cfe3d5;background:#f2faf4;border-radius:8px;padding:6px 10px;font-size:12px}
+.flex-match p{margin:2px 0;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+
+/* 2.9.0 · fișa clientului ca pagină de înregistrare */
+.client-sheet{min-width:0;display:flex;flex-direction:column;gap:10px;padding:0;min-height:300px}
+.client-sheet>.muted.panel-pad{border:1px solid var(--rec-border);border-radius:var(--rec-radius);background:#fff}
+.client-head{display:block}
+.client-head h2{margin:0}
+.client-verify{display:flex;flex-wrap:wrap;gap:6px}
+.client-main{border:1px solid var(--rec-border);border-radius:var(--rec-radius);background:#fff;box-shadow:var(--rec-shadow);padding:0 12px 10px;min-width:0}
+.client-main .client-tabs{margin:0 -12px 8px;padding:0 8px;flex-wrap:wrap}
+.client-tabs button{min-height:40px;font-weight:600}
+.client-addr{font-size:13px}
+.rec-aside .portal-access{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.clients-items>button{padding:7px 10px}
+@media (max-width:767px){
+  .clients-page{display:block}
+  .clients-page.show-list .client-sheet{display:none}
+  .clients-page.show-record .clients-list{display:none}
+  .clients-list{position:static;max-height:none}
+  .clients-items>button{min-height:52px;border-bottom:1px solid var(--rec-border-soft);border-radius:0}
+  .client-main{padding:0 10px 10px}
+  .client-tabs button{flex:1 1 auto;padding:6px 8px;font-size:12.5px}
+}
+/* 2.17.0 · cererile din portal pe pagina de ofertare și în Privirea de ansamblu */
+.portal-requests-card{margin-bottom:10px;padding:0;overflow:hidden}
+.portal-requests-card.has-new{border-left:3px solid #e0b25e}
+.portal-requests-card-head{display:flex;align-items:center;gap:10px;width:100%;padding:10px 14px;text-align:left;cursor:pointer;flex-wrap:wrap}
+.portal-requests-card-head small{margin-left:auto}
+.portal-requests-card-list{display:grid;border-top:1px solid #f0f0f1}
+.portal-requests-card-row{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-bottom:1px solid #f4f4f5;align-items:flex-start}
+.portal-requests-card-row ul{margin:4px 0 0;padding-left:16px;font-size:12.5px}
+.portal-requests-card-row em{font-style:normal;color:#8a5a14}
+@media (max-width:767px){.portal-requests-card-row{flex-direction:column}}
+.portal-requests-card-row b+.chip{margin-left:6px;vertical-align:1px}
+/* 2.22.0 · Negocierea pe utilaj anume (din familia de utilaje a produsului). */
+.negotiation-machines{border:1px solid #dfe3e8;border-radius:8px;padding:6px 10px;font-size:12px;display:grid;gap:6px}
+.negotiation-machines p{margin:0}
+.negotiation-machines ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:6px}
+.negotiation-machines button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 8px;border:1px solid #d5d9de;border-radius:7px;background:#fff;text-align:left;cursor:pointer;min-height:40px}
+.negotiation-machines button:disabled{cursor:default;opacity:.6}
+.negotiation-machines button[aria-pressed=true]{border-color:#1f3b5c;box-shadow:inset 0 0 0 1px #1f3b5c;background:#f3f6fa}
+.negotiation-machines .nm-name,.negotiation-machines .nm-price{display:flex;flex-direction:column;min-width:0}
+.negotiation-machines .nm-price{align-items:flex-end;text-align:right;flex:none;white-space:nowrap}
+.negotiation-machines small{font-size:11px;color:#74777c;overflow-wrap:anywhere}
+@media (pointer:coarse){.negotiation-machines button{min-height:44px}}
+.flex-item-body .flex-price-pick select{min-width:0}
+@media (min-width:700px){.flex-item-body .flex-price-pick{grid-column:span 2}}
+.client-payment{border-top:1px solid #e8eaec;padding-top:8px}.client-payment h4{margin:0 0 2px;font-size:13px}.client-payment-grid{display:grid;grid-template-columns:minmax(140px,180px) 1fr;gap:8px 12px}@media (max-width:560px){.client-payment-grid{grid-template-columns:1fr}}

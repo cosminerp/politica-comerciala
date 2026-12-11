@@ -1,0 +1,357 @@
+/* 2.22.0 · Familii de utilaje (Costuri → Utilaje): tabel compact cu mediile, membrii și locurile unde se folosesc. */
+.machine-groups {
+  margin-bottom: 12px;
+  min-width: 0;
+}
+.machine-groups > .panel-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.machine-groups > .panel-title p {
+  max-width: 900px;
+  margin: 2px 0 0;
+}
+.mg-count {
+  font-weight: 500;
+  color: var(--rec-text-weak);
+}
+.mg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mg-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.mg-table th {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--rec-border);
+  background: var(--rec-bg-soft);
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--rec-text-weak);
+  text-align: left;
+  white-space: nowrap;
+}
+.mg-table td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--rec-border-soft);
+  font-size: 13px;
+  vertical-align: middle;
+}
+.mg-table tr.off td {
+  color: var(--rec-text-weak);
+}
+.mg-table .row-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+.mg-table .row-link span {
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.mg-val {
+  display: inline-flex;
+  flex-direction: column;
+  margin-right: 10px;
+}
+.mg-val small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.mg-missing {
+  color: #8a5a0b;
+  font-weight: 600;
+}
+.mg-use {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--rec-border-strong);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.mg-row-actions {
+  width: 1%;
+  text-align: right;
+  white-space: nowrap;
+}
+.mg-detail td {
+  background: var(--rec-bg-soft);
+}
+.mg-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.mg-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4px 9px;
+  border: 1px solid var(--rec-border-strong);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 12.5px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.mg-chip small {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--rec-text-weak);
+}
+.mg-uses {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mg-uses .row-link b {
+  font-size: 13px;
+}
+.mg-none {
+  margin: 0;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.mg-dialog {
+  max-width: 720px;
+}
+.mg-form {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.mg-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.mg-search svg {
+  position: absolute;
+  left: 9px;
+  color: var(--rec-text-weak);
+  pointer-events: none;
+}
+.mg-search [data-slot='input'] {
+  padding-left: 30px;
+}
+.mg-pick {
+  display: grid;
+  gap: 8px;
+}
+.mg-pick fieldset {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 2px 12px;
+  margin: 0;
+  padding: 6px 10px 8px;
+  border: 1px solid var(--rec-border);
+  border-radius: 8px;
+}
+.mg-pick legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--rec-text-weak);
+}
+.mg-pick legend button {
+  border: 0;
+  background: none;
+  color: var(--rec-link);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.mg-spec {
+  display: block;
+  font-size: 11px;
+  color: var(--rec-text-weak);
+}
+.mg-dialog-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+/* Familia aleasă la produs: legătura spre familie (Produse → coloana „Utilaj și producție”). */
+.mg-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--rec-link);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+.mg-link:hover {
+  text-decoration: underline;
+}
+@media (max-width: 900px) {
+  .mg-table thead {
+    display: none;
+  }
+  .mg-table,
+  .mg-table tbody {
+    display: block;
+  }
+  .mg-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 10px;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rec-border-soft);
+  }
+  .mg-table td {
+    display: block;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  .mg-table td[data-label] {
+    grid-column: 1 / -1;
+  }
+  .mg-table td[data-label='Familia'] {
+    grid-column: 1;
+  }
+  .mg-table td.mg-row-actions {
+    grid-column: 2;
+    grid-row: 1;
+    width: auto;
+  }
+  .mg-table .mg-val {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 6px;
+  }
+  .mg-table td[data-label]:not([data-label='Familia'])::before {
+    content: attr(data-label) ': ';
+    font-size: 11.5px;
+    color: var(--rec-text-weak);
+  }
+  .mg-table tr.mg-detail {
+    display: block;
+  }
+}
+@media (pointer: coarse) {
+  .mg-use,
+  .mg-chip,
+  .mg-link,
+  .mg-pick legend button {
+    min-height: 36px;
+  }
+}
+/* Fișa de calcul: reperul cu prețul din produsul la kg și prețul pe utilaj anume. */
+.psheet-from {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  border: 1px solid #d5dde8;
+  border-radius: 8px;
+  background: #f3f6fa;
+  font-size: 12.5px;
+}
+.psheet-note {
+  margin: 6px 0 0;
+  font-size: 12px;
+}
+/* 2.23.0 · Costul de producție al utilajului (calculat): în fișă și în tabelul Utilaje. */
+.machine-cost {
+  margin-top: 4px;
+}
+.machine-cost h3 {
+  margin: 0 0 6px;
+}
+.mc-rows {
+  display: grid;
+  margin: 0;
+  border: 1px solid var(--rec-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.mc-rows > div {
+  display: grid;
+  grid-template-columns: minmax(130px, 200px) minmax(0, 1fr);
+  gap: 2px 12px;
+  padding: 6px 10px;
+  border-top: 1px solid var(--rec-border-soft);
+  font-size: 13px;
+}
+.mc-rows > div:first-child {
+  border-top: 0;
+}
+.mc-rows dt {
+  color: var(--rec-text-weak);
+  font-weight: 600;
+}
+.mc-rows dd {
+  margin: 0;
+  min-width: 0;
+}
+.mc-rows dd small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--rec-text-weak);
+}
+.mc-rows .mc-total {
+  background: var(--rec-bg-soft);
+}
+.mc-rows .mc-total dt {
+  color: inherit;
+}
+.mc-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 12.5px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.mc-cell small {
+  font-size: 11px;
+  color: var(--rec-text-weak);
+  white-space: normal;
+}
+.mc-cell.mc-missing {
+  color: #8a5a0b;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .mc-rows > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.step-cost {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--rec-text-weak);
+}
+.step-cost b {
+  color: var(--rec-text, inherit);
+}
